@@ -125,20 +125,20 @@ forループを並列化
 #### yの並列化
 ##### dynamic
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_d_y.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenMP_d_y.png)
 
 最初は規則的だが処理が終わったスレッドに順次割り当てるので下に行く程バラ付く。
 
 ##### static
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_s_y.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenMP_s_y.png)
 
 等間隔で割り当てるので最後まで綺麗に分かれる。
 当たり前だが一つでもモタ付くとそのスレッドが終わるまで待ちになるので、演算量が均等な処理以外は使うべきでは無い？
 
 ##### guided
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_g_y.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenMP_g_y.png)
 
 対数的(？)に割り当てるので面白い。
 文献によると効率は最も良いが、割り当ての計算コストがかかるとか。
@@ -146,15 +146,15 @@ http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_g_y.png
 #### xの並列化
 ##### dynamic
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_d_x.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenMP_d_x.png)
 
 ##### static
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_s_x.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenMP_s_x.png)
 
 ##### guided
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/OpenMP_g_x.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenMP_g_x.png)
 
 
 ## OpenCV自体の実装
