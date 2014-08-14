@@ -22,6 +22,9 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 2.xのC++ I/Fの操作はだいたいこれで分かる。
 
 # Table of Contents
+* [[OpenCV OpenCVBlobsLib]]
+* [[OpenCV Split-Merge]]
+* [[OpenCV Thinning]]
 * [[OpenCV Windows]]
+* [[OpenCV Xcode]]
 * [[OpenCV 距離計測]]
-* [[OpenCV]]
