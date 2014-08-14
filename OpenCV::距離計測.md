@@ -58,16 +58,17 @@ cvFindStereoCorrespondenceを使う。キャリブレーション無しで使え
 [Depth Discontinuities by Pixel-to-Pixel Stereo](http://www.ces.clemson.edu/%7Estb/research/stereo_p2p/)からmeter1.jpg(左)、meter2.jpg(右)を拝借。
 
 左
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/meter1.jpg
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/meter1.jpg)
 
 右
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/meter2.jpg
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/meter2.jpg)
 
 視差画像(正規化済み)、maxDisparity=50としてパラメータは10, 5, 10, 20, 25とした。
 パラメータの調節はちゃんと論文を読んだ方が良さそうだ。
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/disparity.jpg
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/disparity.jpg)
 
 # 結果の可視化
 VTKを使うのが楽。
