@@ -6,16 +6,16 @@ Visual StudioにNuGetというパッケージ管理機能が追加され，プ�
 ###  NuGetの更新 (Visual Studio 2012)
 Visual Studioの[ツール]-[拡張機能と更新プログラム]からNuGet Package Managerを更新する
 
-![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet01.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet01.png)
 
 ###  プロジェクトへの導入
 新しいプロジェクトとしてWin32コンソールアプリケーションを作成し，ソリューションエクスプローラで右クリックして[NuGetパッケージの管理]を選択
 
-![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet02.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet02.png)
 
 OpenCVを検索してインストールボタンを押す
 
-![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet03.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet03.png)
 
 あとは普通にソースファイルに新しくC++ファイルを追加してOpenCVのプログラムを書けば動く。パス等を考えずに済んで楽。
 
