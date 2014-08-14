@@ -12,6 +12,7 @@ cvFindStereoCorrespondenceを使う。キャリブレーション無しで使え
 
 # サンプルソース
 左右の画像を読んで、原画像2枚と視差画像(算出値と正規化値)を表示し、正規化値の画像を保存する。
+
 ```C++
   #include <cv.h>
   #include <highgui.h>
@@ -54,6 +55,7 @@ cvFindStereoCorrespondenceを使う。キャリブレーション無しで使え
     return 0;
   }
 ```
+
 # 処理結果
 [Depth Discontinuities by Pixel-to-Pixel Stereo](http://www.ces.clemson.edu/%7Estb/research/stereo_p2p/)からmeter1.jpg(左)、meter2.jpg(右)を拝借。
 

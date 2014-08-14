@@ -6,16 +6,16 @@ Visual StudioにNuGetというパッケージ管理機能が追加され，プ�
 ###  NuGetの更新 (Visual Studio 2012)
 Visual Studioの[ツール]-[拡張機能と更新プログラム]からNuGet Package Managerを更新する
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/NuGet01.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet01.png
 
 ###  プロジェクトへの導入
 新しいプロジェクトとしてWin32コンソールアプリケーションを作成し，ソリューションエクスプローラで右クリックして[NuGetパッケージの管理]を選択
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/NuGet02.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet02.png
 
 OpenCVを検索してインストールボタンを押す
 
-http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/NuGet03.png
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/NuGet03.png
 
 あとは普通にソースファイルに新しくC++ファイルを追加してOpenCVのプログラムを書けば動く。パス等を考えずに済んで楽。
 
@@ -23,7 +23,7 @@ http://www.eml.ele.cst.nihon-u.ac.jp/~momma/img/NuGet03.png
 ## Ver. 2.3.1SuperPackを使った環境構築
 
 ### SuperPackの導入
-OpenCV-2.3.1-win-superpack.exeを[[http://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.3.1/][配布元]]から入手する。
+OpenCV-2.3.1-win-superpack.exeを[配布元](http://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.3.1/)から入手する。
 
 従来のインストーラと異なりSuperPackはPATHやスタートメニューの登録はしない。
 様々な環境や条件でのコンパイル済のライブラリやヘッダファイルが含まれているのでサイズが大きいが、すべてを保持する必要はない。
@@ -131,25 +131,25 @@ Debugの場合tbb_debug.dllが何故か含まれていないのでエラーが�
 
 ## ビルド環境のインストール
 ### VisualC++ 2008のインストール
-[[Windows/VisualC/2008]]を参照。
+[[VisualC 2008]]を参照。
 基本的な動作に必要なPlatform SDKは含まれている。
 
 ### VisualC++ 2005のインストール(旧情報)
-コンパイラが無いと話にならないので、持ってない場合は[[Windows/VisualC/Install]]を参照。
+コンパイラが無いと話にならないので、持ってない場合は[[VisualC Install]]を参照。
 
 ####Platform SDKのインストール(Visual C++ 2005のみ)
 highgui.hがwindows.hを必要とするので、ウィンドウを開くアプリケーションはPlatform SDKが必須となる。
 
-詳細は[[Platform SDK]]参照
+詳細は[[PlatformSDK]]参照
 
 インストール先はCustomインストールでC:\Program Files\Microsoft Visual Studio 8\VC\PlatformSDK\にしておく。
 
 ## OpenCV一式のインストール
-[[http://sourceforge.net/project/showfiles.php?group_id=22870][配布元]]からインストーラ(opencv-win)を拾ってきて実行するだけ。
+[配布元](http://sourceforge.net/project/showfiles.php?group_id=22870)からインストーラ(opencv-win)を拾ってきて実行するだけ。
 パスの指定も勝手にやってくれる。
 
 ## インクルードファイルパスの指定
-[[VCでのインクルードパスの追加]]を参照のこと
+[[VisualC インクルードパス]]を参照のこと
 
 ### 正規の方法
 以下のフォルダをインクルードファイルパスで指定する
@@ -189,9 +189,10 @@ highgui.hがwindows.hを必要とするので、ウィンドウを開くアプ�
 VCでのインクルードパスの追加を参照してC:\Program Files\OpenCV\includeを追加。
 
 ## ライブラリファイルパスの指定
-ライブラリファイルはC:\Program Files\OpenCV\libに入っているので、[[VCでのライブラリパスの追加]]を参照してC:\Program Files\OpenCV\libを追加。
+ライブラリファイルはC:\Program Files\OpenCV\libに入っているので、[[VisualC ライブラリパス]]を参照してC:\Program Files\OpenCV\libを追加。
 
 ## OpenCVを使ったアプリケーションを他のマシンで動かす場合
+
 当然だが開発した環境ではすんなり動くが、ほかの環境だとOpenCVのdllとmsvcvr90.dllが無いと言われて動かない。
 OpenCVのdllはインストール先のbinフォルダに.dllファイルがあるので作成した.exeファイルと一緒に置くと良い。
 msvcrXXはマイクロソフトで再頒布可能ファイルとして配っているので拾ってインストールする。
