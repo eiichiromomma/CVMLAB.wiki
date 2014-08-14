@@ -7,11 +7,11 @@
 
 #  サーバ運営/OS/HW別index
 * [[Android]]
-* [[DebianTips]]
+* [[Debian]]
 * [[FreeBSD]]
 * [[FreeNAS]]
 * [[Kinect]]
-* [[Mac OS X]]
+* [[Mac OS X|Mac-OS-X]]
 * [[SUSE]]
 * [[Ubuntu]]
 * [[Windows]]
