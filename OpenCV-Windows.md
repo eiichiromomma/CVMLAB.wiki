@@ -125,7 +125,7 @@ PATHは設定した後に起動したプログラムに対しては有効とな�
 
 ####tbb_debug.dllが無い
 Debugの場合tbb_debug.dllが何故か含まれていないのでエラーが出る。
-[[http://threadingbuildingblocks.org/ver.php?fid=171][TBB Download | Versions]]からtbb30_20110427oss_win.zipを入手して適切なフォルダからtbb_debug.dllをc:\local\binにコピーすると動くようになる。
+[TBB Download](http://threadingbuildingblocks.org/ver.php?fid=171)からtbb30_20110427oss_win.zipを入手して適切なフォルダからtbb_debug.dllをc:\local\binにコピーすると動くようになる。
 
 # Windowsでの開発環境構築についてのまとめ ※Ver. 1.x環境
 
