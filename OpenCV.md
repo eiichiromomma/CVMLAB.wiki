@@ -22,4 +22,6 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 2.xのC++ I/Fの操作はだいたいこれで分かる。
 
 # Table of Contents
-[[include:OpenCV_TOC]]
+* [[OpenCV Windows]]
+* [[OpenCV 距離計測]]
+* [[OpenCV]]
