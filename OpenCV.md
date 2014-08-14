@@ -20,3 +20,6 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 *  [OpenCV cheatsheet](http://docs.opencv.org/trunk/opencv_cheatsheet.pdf)
 
 2.xのC++ I/Fの操作はだいたいこれで分かる。
+
+# Table of Contents
+[[include:OpenCV_TOC.md]]
