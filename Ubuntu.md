@@ -21,6 +21,7 @@ Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポ
 * [[Ubuntu TeX]]
 * [[Ubuntu Thinkpad-i1124]]
 * [[Ubuntu TrueCrypt]]
+* [[Ubuntu UpgradeFailed]]
 * [[Ubuntu VAIO-TZ90]]
 * [[Ubuntu VAIO-Type-Z]]
 * [[Ubuntu VirtualBox]]
@@ -33,11 +34,9 @@ Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポ
 * [[Ubuntu smbmount]]
 * [[Ubuntu swat]]
 * [[Ubuntu wajig]]
+* [[Ubuntu wx300k]]
 * [[Ubuntu カナ入力]]
 * [[Ubuntu コアの認識]]
-* [[Ubuntu 京ぽん改]]
-* [[Ubuntu アップグレード失敗]]
-
 ## 便利なサイト
 
 * [非公式パッケージ集](http://www.getdeb.net/)
