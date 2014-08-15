@@ -4,9 +4,41 @@ Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポ
 
 ## Ubuntu 6.06 以降のバージョンについての話
 
-[[index:child]]
+* [[Ubuntu Bluetooth]]
+* [[Ubuntu BootRepair]]
+* [[Ubuntu BusyBox]]
+* [[Ubuntu CF-T2]]
+* [[Ubuntu Emacsキーバインド]]
+* [[Ubuntu Envy]]
+* [[Ubuntu FireGL]]
+* [[Ubuntu GPG-error]]
+* [[Ubuntu GRUB]]
+* [[Ubuntu HP-xw8400]]
+* [[Ubuntu JAVAの選択]]
+* [[Ubuntu Java5]]
+* [[Ubuntu MATLAB]]
+* [[Ubuntu NIC2枚刺し]]
+* [[Ubuntu Synaptics]]
+* [[Ubuntu TeX]]
+* [[Ubuntu Thinkpad-i1124]]
+* [[Ubuntu TrueCrypt]]
+* [[Ubuntu VAIO-Type-Z]]
+* [[Ubuntu VirtualBox]]
+* [[Ubuntu gccの切替]]
+* [[Ubuntu gnome-ppp]]
+* [[Ubuntu icc]]
+* [[Ubuntu ifort]]
+* [[Ubuntu nVidia]]
+* [[Ubuntu pdbedit]]
+* [[Ubuntu smbmount]]
+* [[Ubuntu swat]]
+* [[Ubuntu wajig]]
+* [[Ubuntu カナ入力]]
+* [[Ubuntu コアの認識]]
+* [[Ubuntu 京ぽん改]]
+* [[Ubuntu アップグレード失敗]]
 
 ## 便利なサイト
 
-* [[http://www.getdeb.net/][非公式パッケージ集]]
-* [[http://www.linuxtalkz.com/ubuntu-linux/][Ubuntu Linux Forums]]
+* [非公式パッケージ集](http://www.getdeb.net/)
+* [Ubuntu Linux Forums](http://www.linuxtalkz.com/ubuntu-linux/)
