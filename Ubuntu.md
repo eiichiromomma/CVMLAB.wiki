@@ -3,16 +3,15 @@
 Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポートも確約されているので期待できる。
 
 ## Ubuntu 6.06 以降のバージョンについての話
-
 * [[Ubuntu Bluetooth]]
 * [[Ubuntu BootRepair]]
 * [[Ubuntu BusyBox]]
 * [[Ubuntu CF-T2]]
-* [[Ubuntu Emacsキーバインド]]
+* [[Ubuntu Emacs-Keybind]]
 * [[Ubuntu Envy]]
 * [[Ubuntu FireGL]]
 * [[Ubuntu GPG-error]]
-* [[Ubuntu GRUB]]
+* [[Ubuntu GRUB-Error21]]
 * [[Ubuntu HP-xw8400]]
 * [[Ubuntu JAVAの選択]]
 * [[Ubuntu Java5]]
@@ -22,6 +21,7 @@ Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポ
 * [[Ubuntu TeX]]
 * [[Ubuntu Thinkpad-i1124]]
 * [[Ubuntu TrueCrypt]]
+* [[Ubuntu VAIO-TZ90]]
 * [[Ubuntu VAIO-Type-Z]]
 * [[Ubuntu VirtualBox]]
 * [[Ubuntu gccの切替]]
@@ -36,7 +36,7 @@ Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポ
 * [[Ubuntu カナ入力]]
 * [[Ubuntu コアの認識]]
 * [[Ubuntu 京ぽん改]]
-* [[Ubuntu-アップグレード失敗]]
+* [[Ubuntu アップグレード失敗]]
 
 ## 便利なサイト
 
