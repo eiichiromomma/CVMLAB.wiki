@@ -1,5 +1,25 @@
 # VTKの独自アプリ
-VTKを使ったアプリケーションの作成。Windows (Visual C++ 2005 Express Edition)での環境設定が完了しているのが前提となる。
+VTKを使ったアプリケーションの作成。
+
+# Makefileのひながた
+vtkはライブラリが兎に角多くて一々手打でgccを打つ気にはなれないのでMakefileを書いておく。
+
+## Makefile
+
+    CC=gcc
+    CFLAGS = -Wno-deprecated -I /usr/X11R6/include -I /usr/local/include/vtk-5.0
+    LDLIBS = -L/usr/X11R6/lib -L /usr/local/lib -lvtkRendering -lvtkIO\
+             -lvtkGraphics -lvtkImaging -lvtkftgl -lvtkfreetype -lGL -lXt -lSM\
+             -lICE -lSM -lICE -lSM -lICE -lX11 -lXext -lX11 -lXext -lX11 -lXext\
+             -lvtkFiltering -lvtkCommon -lvtksys -lpthread -lm -lvtkDICOMParser\
+             -lvtkpng -lvtktiff -lvtkzlib -lvtkjpeg -lvtkexpat -lvtkMPEG2Encode
+    
+    ターゲット名:
+
+ビルド対象ファイルは「ターゲット名.cxx」となる。
+
+# CMakeを使う場合
+
 
 ## CMakeLists.txtの作成
 
