@@ -1,4 +1,4 @@
-# (MATLAB) webcam
+# ([[MATLAB]]) webcam
 MATLAB 2014a以降からサポートされるUVC (USB Video Class)規格の所謂USBカメラの使い方
 
 Toolboxの追加無しでUSBカメラが使えるようになった。
