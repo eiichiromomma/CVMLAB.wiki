@@ -1,4 +1,4 @@
-# (MATLAB) WindowsSDKでmex
+# ([[MATLAB]]) WindowsSDKでmex
 Windows SDKでmexを使う場合の設定
 
 ※WindowsSDK7でコンパイラをすんなりインストールできないWindows8での場合
