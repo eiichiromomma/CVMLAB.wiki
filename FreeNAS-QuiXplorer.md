@@ -1,4 +1,4 @@
-# QuiXplorer
+# ([[FreeNAS]]) QuiXplorer
 FreeNASに組込まれたファイルマネージャQuiXplorerの設定
 
 fullで入れた場合には"ファイルの編集"の作業のみで良い。embeddedの場合は少々面倒。

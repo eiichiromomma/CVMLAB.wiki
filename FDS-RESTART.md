@@ -1,4 +1,4 @@
-# (FDS) RESTART
+# ([[FDS]]) RESTART
 RESTART機能について
 
 ## 中断

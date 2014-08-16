@@ -1,4 +1,4 @@
-# (FSD4) Linux
+# ([[FSD]]4) Linux
 LinuxでのFDSのセットアップ
 
 ## ファイルの入手

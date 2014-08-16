@@ -1,4 +1,4 @@
-# (FDS4) ifort
+# ([[FDS]]4) ifort
 Intel製Fortran CompilerでFDSをビルドし直す。
 
 ## Fortran Compilerの導入
