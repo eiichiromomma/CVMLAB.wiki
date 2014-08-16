@@ -1,4 +1,4 @@
-# (MATLAB) timer object
+# ([[MATLAB]]) timer object
 一定間隔で処理を繰り返す
 
 Mathworksのリファレンスは分かりにくいのでメモ。
