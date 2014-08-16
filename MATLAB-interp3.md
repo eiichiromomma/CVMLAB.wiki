@@ -1,4 +1,4 @@
-# (MATLAB) Volume Dataの補間
+# ([[MATLAB]]) Volume Dataの補間
 ボリュームデータのサブピクセル処理
 
 ## interp3
