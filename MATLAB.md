@@ -2,7 +2,7 @@
 MATLAB関係色々。Image Processing Toolbox, Computer Vision System Toolboxメインに。
 
 * [[MATLAB DICOM]]
-* [[MATLAB WindowsSDKでmex]]
+* [[MATLAB WindowsSDK-mex]]
 * [[MATLAB blockproc]]
 * [[MATLAB interp3]]
 * [[MATLAB m-file]]
