@@ -1,4 +1,4 @@
-# [[(MATLAB)]] DICOM
+# ([[MATLAB]]) DICOM
 DICOMDIR形式のボリュームデータの読込み
 
 規格等については[[DICOM-dicomdir]] 参照。
