@@ -1,4 +1,4 @@
-# MATLAB m-file
+# ([[MATLAB]]) m-file
 MATLAB Central等で配布されているmファイルの使い方
 
 ## 仕組み
