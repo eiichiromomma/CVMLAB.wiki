@@ -1,4 +1,4 @@
-# Ubuntu FeistyにGeForce8500を導入してみた
+# ([[Ubuntu]]) FeistyにGeForce8500を導入してみた
 
 ## nvでしかXが立ち上がらない
 nvidiaドライバではno screen foundと、XFree86時代ではお約束のドライバ未対応のメッセージ。

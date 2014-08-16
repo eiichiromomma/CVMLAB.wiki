@@ -1,4 +1,4 @@
-# Ubuntuでgccの切替
+# ([[Ubuntu]]) gccの切替
 gccのバージョンを必要に応じて切り替えられるようにする
 
 ## update-alternatives

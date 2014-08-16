@@ -1,4 +1,4 @@
-# Ubuntu wajig
+# ([[Ubuntu]]) wajig
 特定のパッケージについて自動更新を無視する
 
 ## wajig

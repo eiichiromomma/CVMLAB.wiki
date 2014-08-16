@@ -1,4 +1,4 @@
-# SVMMulticlass
+# ([[SVM]]) SVMMulticlass
 マルチクラス対応のSVM
 
 * [SVM-Multiclass: Multi-Class Support Vector Machine ](http://www.cs.cornell.edu/People/tj/svm_light/svm_multiclass.html)

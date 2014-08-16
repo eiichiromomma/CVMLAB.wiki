@@ -1,4 +1,4 @@
-# Ubuntuで京ぽん改ことwx300kを使ってネット接続
+# ([[Ubuntu]]) 京ぽん改ことwx300kを使ってネット接続
 
 ## /etc/ppp/options
 

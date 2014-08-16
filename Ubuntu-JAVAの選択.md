@@ -1,4 +1,4 @@
-# Ubuntuでjavaの選択
+# ([[Ubuntu]]) javaの選択
 sunかgcjか
 
 ## 変更方法

@@ -1,4 +1,4 @@
-# UbuntuとVAIO Type Z(VGN-Z92YS)に関する話
+# ([[Ubuntu]]) VAIO Type Z(VGN-Z92YS)に関する話
 
 #LCDの明るさ変更
 

@@ -1,4 +1,4 @@
-# Android VMから実機デバッグ
+# ([[Android]]) VMから実機デバッグ
 ホストOS(Windows)、ゲストOS(Ubuntu)で、USB経由の実機(HTC Tattoo)デバッグ。
 
 ## udevへの登録

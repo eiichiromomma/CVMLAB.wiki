@@ -1,4 +1,4 @@
-# UbuntuでVirtualBoxの話
+# ([[Ubuntu]]) VirtualBoxの話
 
 # 仮想マシン(Windows Guest)のHDDの容量を増やす
 

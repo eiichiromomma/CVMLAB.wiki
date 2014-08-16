@@ -1,4 +1,4 @@
-#UbuntuへのMATLABのインストール等
+# ([[Ubuntu]]) MATLABのインストール等
 
 
 ## インストール

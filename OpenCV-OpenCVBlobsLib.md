@@ -1,4 +1,4 @@
-# ラベリングとBlob解析
+# ([[OpenCV]]) ラベリングとBlob解析
 cvBlobsLib の後継プロジェクト
 
 *  [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)

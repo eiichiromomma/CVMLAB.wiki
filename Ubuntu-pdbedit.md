@@ -1,4 +1,4 @@
-# Ubuntu pdbedit
+# ([[Ubuntu]]) pdbedit
 UbuntuでWindowsドメインを管理する際のコマンド
 
 マシン名はuseradd、userdel(Ubuntuへのログイン名)は末尾に$を付ける。

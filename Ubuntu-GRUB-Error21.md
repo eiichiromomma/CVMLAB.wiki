@@ -1,4 +1,4 @@
-# UbuntuでGRUB Loading Error 21が出た場合
+# ([[Ubuntu]]) GRUB Loading Error 21が出た場合
 
 ## XPとのデュアルブートの場合
 そこら辺のやり方で問題無い

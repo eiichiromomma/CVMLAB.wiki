@@ -1,4 +1,4 @@
-# WordとInkscape
+# ([[文書作成]]) WordとInkscape
 
 Inkscapeで作成した図をMS Office用に出力する
 

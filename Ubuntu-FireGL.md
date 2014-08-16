@@ -1,4 +1,4 @@
-# UbuntuでFireGLのドライバを使う
+# ([[Ubuntu]]) FireGLのドライバを使う
 
 ## 入れるもの
 

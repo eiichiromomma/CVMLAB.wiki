@@ -1,4 +1,4 @@
-# (DICOM) dicomdir
+# ([[DICOM]]) dicomdir
 DICOM画像のスライス順等が入ったファイルを読む
 
 ## 仕様

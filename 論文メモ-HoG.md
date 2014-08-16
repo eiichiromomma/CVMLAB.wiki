@@ -1,4 +1,4 @@
-# HoG
+# ([[論文メモ]]) HoG
 "A Discriminatively Trained, Multiscale, Deformable Part Model", 
 Pedro Felzenszwalb, David McAllester and Deva Ramanan,IEEE Conference on Computer Vision and Pattern Recognition, 2008.
 

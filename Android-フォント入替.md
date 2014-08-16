@@ -1,4 +1,4 @@
-# Android フォント入替
+# ([[Android]]) フォント入替
 Eclair標準の日本語フォントはイマイチなので入れ替え。
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Eclair_xfont.png)

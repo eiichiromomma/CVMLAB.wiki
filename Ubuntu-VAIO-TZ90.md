@@ -1,4 +1,4 @@
-# UbuntuをVaioTZ90にインストールしてみた
+# ([[Ubuntu]]) VaioTZ90にインストールしてみた
 
 ## MOTION EYE
 * [ahixon / r5u87x / wiki / Source — bitbucket.org](http://bitbucket.org/ahixon/r5u87x/wiki/Source)

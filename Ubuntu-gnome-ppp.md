@@ -1,4 +1,4 @@
-# Ubuntu gnome-ppp
+# ([[Ubuntu]]) gnome-ppp
 gnome-pppで WX321J (WILLCOM) のダイヤルアップ接続
 
 ## ポイント

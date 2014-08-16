@@ -1,4 +1,4 @@
-# Ubuntuでifort
+# ([[Ubuntu]]) ifort
 Intelが非商用に限定して無償配布しているFortran95コンパイラの導入(EM64T)
 
 ## 入手

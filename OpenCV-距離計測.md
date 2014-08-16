@@ -1,4 +1,4 @@
-#ステレオマッチング(二眼カメラ)による距離計測
+# ([[OpenCV]]) ステレオマッチング(二眼カメラ)による距離計測
 
 ※[[CvCalibFilterによるステレオ視|OpenCV::CvCalibFilter]]も参照 
 

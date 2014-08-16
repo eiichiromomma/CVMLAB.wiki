@@ -1,4 +1,4 @@
-# UbuntuでNICを2枚刺し
+# ([[Ubuntu]]) NICを2枚刺し
 NICが2枚刺さっていて両者にIPを指定、あるいは自動取得する場合の設定
 
 ## default gwが2つ

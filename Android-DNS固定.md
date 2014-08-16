@@ -1,4 +1,4 @@
-# Android DNS固定
+# ([[Android]]) DNS固定
 ルータによって名前解決に失敗する問題の解決法 (要rooted)
 
 自動取得(dhcp)環境でtwidroyd等で名前解決出来ない事がある。やる事はDNSをGoogleの8.8.8.8と8.8.4.4にするだけの話

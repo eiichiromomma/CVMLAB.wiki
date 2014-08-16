@@ -1,4 +1,4 @@
-# Ubuntu apt-get で GPG errorが発生した場合の対処法
+# ([[Ubuntu]]) apt-get で GPG errorが発生した場合の対処法
 
 ## Japanese Teamのパッケージを追加できない
 amd64の場合には本家のを入れてからJapanese Teamのパッケージを入れる訳だが[ダウンロード—Ubuntu Japanese Team](http://www.ubuntulinux.jp/download)に記載されている手順を踏んでも

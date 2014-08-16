@@ -1,4 +1,4 @@
-# UbuntuをDual CoreなXeon x2 のマシン(HP xw8400)に入れてみた
+# ([[Ubuntu]]) Dual CoreなXeon x2 のマシン(HP xw8400)に入れてみた
 
 ## kernelはどれ？
 同じ疑問を抱いた人が居たようで、[Which kernel to use on a server with 2 x 64-Bit Xeon processors? [Archive]    - Ubuntu Forums](http://www.ubuntuforums.org/archive/index.php/t-197389.html)に答えが出てた。

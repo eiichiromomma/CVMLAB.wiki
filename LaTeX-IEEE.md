@@ -1,4 +1,4 @@
-# (LaTeX) IEEE対策
+# ([[LaTeX]]) IEEE対策
 
 フォントの埋め込み条件が厳しいIEEE対策のメモ
 

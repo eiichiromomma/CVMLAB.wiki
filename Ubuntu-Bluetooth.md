@@ -1,4 +1,4 @@
-# UbuntuでBluetoothを使う
+# ([[Ubuntu]]) Bluetoothを使う
 
 ## 準備
 

@@ -1,4 +1,4 @@
-# Ubuntu on Let's Note CF-T2
+# ([[Ubuntu]]) on Let's Note CF-T2
 CF-T2にEdgyを突っ込んでみた
 
 ## モニタ出力

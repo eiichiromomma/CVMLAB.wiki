@@ -1,4 +1,4 @@
-# DualHead2Go
+# ([[立体映像]]) DualHead2Go
 Matrox製DualHead2Goを利用するとVGA出力が1つしかないノートPCでも立体視が実現可能に
 
 ## DualHead2Go

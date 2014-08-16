@@ -1,4 +1,4 @@
-# (LaTeX) tex2word
+# ([[LaTeX]]) tex2word
 
 数式を含むTeXの文章をMS Word形式に変換
 

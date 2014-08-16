@@ -1,4 +1,4 @@
-# Complexity
+# ([[論文メモ]]) Complexity
 
 # "Image Contrast, Complexity, and Stability", Computer Vision, Graphics, and Image Processing, Volume 26, Issue 3, June 1984, Pages 394-399について
 

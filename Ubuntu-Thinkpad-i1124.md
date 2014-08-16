@@ -1,4 +1,5 @@
-#FDなし、CDなしのThinkPad i1124にUbuntuをインストール
+# ([[Ubuntu]]) Thinkpad i1124
+FDなし、CDなしのThinkPad i1124にUbuntuをインストール
 
 ## インストール方法
 USB-CDでもブートできないためFD起動が基本となる。

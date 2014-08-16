@@ -1,4 +1,4 @@
-# (DICOM) GDCMについて
+# ([[DICOM]]) GDCMについて
 
 * [SourceForge.net: GDCM Release 2.0 - gdcm](http://sourceforge.net/apps/mediawiki/gdcm/index.php?title=GDCM_Release_2.0) 
 

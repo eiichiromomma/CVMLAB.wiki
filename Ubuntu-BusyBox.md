@@ -1,4 +1,4 @@
-# Ubuntu インストーラのBoot時にBusyBoxに落ちる問題
+# ([[Ubuntu]]) インストーラのBoot時にBusyBoxに落ちる問題
 
 ## エラー
 SATA周りで

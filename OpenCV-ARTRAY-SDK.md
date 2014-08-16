@@ -1,4 +1,4 @@
-# ARTRAY SDK
+# ([[OpenCV]]) ARTRAY SDK
 ARTRAY Camera / Capture Module Software Developer Kitの利用
 
 

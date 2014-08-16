@@ -1,4 +1,4 @@
-# Synapticsタッチパッド
+# ([[Ubuntu]]) Synapticsタッチパッド
 10.10だとSynapticsタッチパッドが動作しない場合がある
 
 ## 確認した機種

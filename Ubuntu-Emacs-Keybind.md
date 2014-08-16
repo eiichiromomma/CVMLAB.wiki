@@ -1,4 +1,4 @@
-# UbuntuでEmacsキーバインド
+# ([[Ubuntu]]) Emacsキーバインド
 Ubuntuに限った話ではないがGnomeを使うのがUbuntu環境だけなので。
 
 ## 設定方法

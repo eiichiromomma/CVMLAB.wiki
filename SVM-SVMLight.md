@@ -1,4 +1,4 @@
-# SVM-Light
+# ([[SVM]]) SVM-Light
 
 手軽に試せるSupport Vector Machine
 

@@ -1,4 +1,4 @@
-# Ubuntuでsmbmount
+# ([[Ubuntu]]) smbmount
 ネットワーク上の共有フォルダをマウントする
 
 ## 注意点

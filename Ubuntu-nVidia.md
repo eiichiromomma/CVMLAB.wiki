@@ -1,4 +1,4 @@
-# nVidia
+# ([[Ubuntu]]) nVidia
 GeForce 6200 のAGP x8なカードを導入
 
 ## ドライバの設定

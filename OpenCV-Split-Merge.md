@@ -1,4 +1,4 @@
-# チャネルの分割 (OpenCV)
+# ([[OpenCV]]) チャネルの分割 
 カラー画像をRed, Green, Blue, (Alpha)のチャネルに分ける
 
 ##  split, merge, mixChannels (2.x)

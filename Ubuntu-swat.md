@@ -1,4 +1,4 @@
-# Ubuntu で swat
+# ([[Ubuntu]]) swat
 sambaの管理用webインターフェイス
 
 ## インストール

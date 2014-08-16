@@ -1,4 +1,4 @@
-# Stereoscopic Player
+# ([[立体映像]]) Stereoscopic Player
 安価で高機能なステレオ映像プレイヤのStereoscopic Playerで2つのAVIを同期再生する方法
 
 * [3dtv.at ](http://www.3dtv.at/)

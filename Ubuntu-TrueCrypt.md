@@ -1,4 +1,4 @@
-# UbuntuでのTrueCryptのビルドとインストール、日本語の扱い
+# ([[Ubuntu]]) TrueCryptのビルドとインストール、日本語の扱い
 
 ※[TrueCrypt - Free Open-Source On-The-Fly Disk Encryption Software for Windows Vista/XP/2000 and Linux - Downloads](http://www.truecrypt.org/downloads.php)にパッケージが用意されたのでビルド、インストールの操作は不要になった。
 

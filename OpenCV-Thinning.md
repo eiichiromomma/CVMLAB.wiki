@@ -1,4 +1,4 @@
-# OpenCVによる細線化(Thinning)
+# ([[OpenCV]]) OpenCVによる細線化(Thinning)
 白黒画像(背景が黒)の細線化。OpenCVに関数が無い(?)ので作ってみた(かなり適当)
 
 線抽出はKasvandの反復型線検出オペレータも参照。

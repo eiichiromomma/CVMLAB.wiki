@@ -1,4 +1,4 @@
-# Mac OS X (Xcode)でOpenCV使う準備のメモ
+# ([[OpenCV]]) Mac OS X (Xcode)でOpenCV使う準備のメモ
 
 ##  ソースコードの入手と展開
 

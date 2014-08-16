@@ -1,4 +1,4 @@
-# Ubuntuでアップグレード失敗
+# ([[Ubuntu]]) アップグレード失敗
 アップグレードで何故かコケて起動不能になった時の対策
 
 ## Waiting for root file system
