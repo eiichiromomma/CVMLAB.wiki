@@ -1,4 +1,4 @@
-# FDS .fds format
+# ([[FDS]]) .fds format
 .fdsファイルの作成
 
 FDS Users Guide 5からざっくり抽出。(自分の勉強用)
