@@ -1,7 +1,7 @@
 # [[MATLAB]] DICOM
 DICOMDIR形式のボリュームデータの読込み
 
-規格等については[[DICOM/dicomdir|こっち]] 参照。
+規格等については[[DICOM-dicomdir]] 参照。
 ## 使う道具
 * [MATLAB Central File Exchange - DICOMDIR Reader ](http://www.mathworks.com/matlabcentral/fileexchange/loadFile.do?objectId=7926)
 のDICOMDIR Readerを使う。
