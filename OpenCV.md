@@ -53,6 +53,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV cvCaptureFromCAM]]
 * [[OpenCV cvCvtColor]]
 * [[OpenCV cvFindStereoCorrespondance]]
+* [[OpenCV cvFitLine]]
 * [[OpenCV cvLUT]]
 * [[OpenCV cvMinEnclosingCircle]]
 * [[OpenCV cvMinMaxLoc]]
@@ -76,7 +77,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV 縮小表示]]
 * [[OpenCV 距離計測]]
 * [[OpenCV 画素値参照]]
-* [[OpenCV 直線フィッティング]]
+
 
 
 # 基本的な使い方
