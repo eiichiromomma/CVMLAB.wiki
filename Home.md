@@ -6,9 +6,7 @@
 * [[coLinux]] Windows上でLinuxを使う
 * [[FDS]] NISTが配布する火災シミュレータ
 * [[gnuplot]] 便利なプロットツール
-* [[MicroEnableIII]] CameraLink用フレームグラバーのSDKの利用
 * [[OpenOffice]] フリーのオフィススイート
-* [[Phidgets]] Phidgets Inc.の各種USBキットの利用について
 * [[PowerPoint]] PowerPointにまつわる話
 * [[MSVC]] 無料配布のVisual C++ Express Edition 日本語版を使う
 * [[VMWarePlayer]] 無料配布になったVMWareでLinuxを使う
@@ -36,6 +34,7 @@
 * [[OSG]] OpenSceneGraph: 3Dシーングラフライブラリ
 * [[ParaView]] 可視化ツール。Pythonなどでスクリプトも書ける
 * [[PCL]] Point Cloud Library: Point cloud processingのためのライブラリ
+* [[PLplot]]
 * [[POVRay]] レイトレーシング
 * [[Python]] 緩くて拡張性が高い言語。とっつき易い。
 * [[R]] 統計処理言語のSのクローン。これだけで何でも出来る。
@@ -48,9 +47,12 @@
 
 # サーバ運営/OS/HW別index
 * [[Android]]
+* [[Everun]]
 * [[FreeBSD]]
 * [[FreeNAS]]
 * [[Kinect]]
+* [[MicroEnableIII]] CameraLink用フレームグラバーのSDKの利用
+* [[Phidgets]] Phidgets Inc.の各種USBキットの利用について
 * [[SUSE]]
 * [[Ubuntu]]
 * [[Unix]]
