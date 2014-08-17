@@ -1,6 +1,31 @@
 # ([[R]]) lattice
 lattice関連いろいろ
 
+#自分で定義した関数からlatticeパッケージを呼出す時の注意
+
+## 対象
+latticeパッケージは便利な関数が多い反面クセがある。
+cloud, histogram, levelplot, splom, xyplotあたりか。
+
+## 問題点
+コンソールから関数を呼出す限りは何の問題も生じないのだが、functionで呼出すと何も出力されなくなる。
+これはlatticeパッケージの描画についてはprintで書き出すタイミングを明示しなければならないためらしい。
+
+    myfunc<-function(z)
+    {
+      ##何も出てこない
+      splom(z)
+      readline("--Hit Enter key--")
+      ##表示される
+      print(splom(z))
+      readline("--Hit Enter key--")
+    }
+
+## ファイルへの出力
+上記と同様に関数で画像への出力を行なう場合でもprintを明示する必要がある。
+
+
+
 # mfrowが効かないlatticeパッケージのプロットを複数表示する方法
 
 ## 必要なパッケージ

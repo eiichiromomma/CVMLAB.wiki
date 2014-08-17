@@ -1,4 +1,4 @@
-# WindowsからX Window System
+# ([[Windows]]) X Window System
 Windows環境からX環境のアプリを使う。
 
 ## Cygwin+ssh
