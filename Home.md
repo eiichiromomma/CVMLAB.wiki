@@ -1,6 +1,14 @@
 # momma's wiki
 プログラムやサーバ運営、研究室でのソフト利用について
 
+githubにはwikiの検索機能が無いので
+
+* [github-wik-search](https://github.com/linyows/github-wiki-search)
+* [Googleカスタム検索](https://www.google.co.jp/cse/publicurl?cx=003315026500974778899:1vmsy6krihk)
+
+を利用して下さい
+※Googleはクロール依頼中
+
 # 研究室でのソフト等の利用
 * [[3ds_max]] 3ds maxやPoserに関する話
 * [[coLinux]] Windows上でLinuxを使う
