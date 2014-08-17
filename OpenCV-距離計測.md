@@ -1,6 +1,6 @@
 # ([[OpenCV]]) ステレオマッチング(二眼カメラ)による距離計測
 
-※[[CvCalibFilterによるステレオ視|OpenCV::CvCalibFilter]]も参照 
+※[[OpenCV CvCalibFilter]]も参照 
 
 # OpenCVで使われているアルゴリズム
 [Depth Discontinuities by Pixel-to-Pixel Stereo](http://www.ces.clemson.edu/%7Estb/research/stereo_p2p/)が使われている。このサイトからサンプル画像も入手可能。
