@@ -15,5 +15,5 @@ FreeBSDいろいろ
 * [[FreeBSD imapuw]]
 * [[FreeBSD mount_smbfs]]
 * [[FreeBSD php]]
-* [[FreeBSD ハマりポイント]]
+* [[FreeBSD ハマりポイント|FreeBSD Memo]]
 

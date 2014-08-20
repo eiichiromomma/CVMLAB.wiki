@@ -8,7 +8,7 @@ OpenCV関連は[[こちら|OpenCV]]
 * [[MSVC OpenMP]]
 * [[MSVC PlatformSDK]]
 * [[MSVC WindowsSDK]]
-* [[MSVC コンソールアプリ]]
+* [[MSVC コンソールアプリ|MSVC CLIApplication]]
 
 # ヘッダファイルとライブラリファイルの追加
 ## 参照パスの追加
