@@ -290,7 +290,6 @@
 * [[_Sidebar]]
 * [[colinux]]
 * [[gnuplot]]
-* [[google19e2d70bd0a7f33c.html]]
 * [[論文メモ Complexity]]
 * [[立体映像 DualHead2Go]]
 * [[論文メモ HoG]]
