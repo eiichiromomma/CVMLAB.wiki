@@ -48,6 +48,7 @@
 * [[FreeBSD POP]]
 * [[FreeBSD Postfix]]
 * [[FreeBSD SpamAssassin]]
+* [[FreeBSD SquirrelMail]]
 * [[FreeBSD Update]]
 * [[FreeBSD dump_restore]]
 * [[FreeBSD imapuw]]
