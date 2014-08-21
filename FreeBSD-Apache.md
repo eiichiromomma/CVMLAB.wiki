@@ -8,7 +8,7 @@ httpd.confに記入。設定はネットを探す。
 注意点は
 
 1. mod_rewriteを読んだ後に設定を記述する
-1. VirtualHostを使っている場合は<VirtualHost></VirtualHost>の中に記述する
+1. VirtualHostを使っている場合は\<VirtualHost\>\</VirtualHost\>の中に記述する
 
 の2点。
 
