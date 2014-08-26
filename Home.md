@@ -65,5 +65,6 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[Phidgets]] Phidgets Inc.の各種USBキットの利用について
 * [[SUSE]]
 * [[Ubuntu]]
+* [[uEye]] iDS製のGigEカメラ
 * [[Unix]]
 * [[Windows]]
