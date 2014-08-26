@@ -2,6 +2,8 @@
 
 最近入手したHDRなGigEカメラについて
 
+
+
 ## 設定のポイント
 
 ### 補正なしの生データを得る設定
@@ -42,3 +44,22 @@ AES/AGC | センサーの自動機能をOFF
 * 呼出はParameter.Loadを使う
 * PixelFormatを変える場合、Parameter.LoadのタイミングはMemory.Allocateの前
 
+### 16bit PNG
+
+* 特に何も考えずに12bitモードにした状態でPNG形式の保存を行なえばグレー16bit画像になる
+
+```C#
+    int s32MemID;
+    m_Camera.Memory.GetActive(out s32MemID);
+    m_Camera.Image.Save("test.png",s32MemID,System.Drawing.Imaging.ImageFormat.Png);
+```
+
+といった感じで保存
+
+## サンプル (8bit化済み)
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Lamp02.png)
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Lamp04.png)
+
+定番の電球画像 (110W白熱電球を点灯中に撮影)
