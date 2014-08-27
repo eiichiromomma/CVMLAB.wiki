@@ -96,7 +96,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/%E8%AB%96%E6%96%87%E3%83%A1%E3%83%A2</loc>
-  <lastmod>2014-08-26T19:01:47+09:00</lastmod>
+  <lastmod>2014-08-27T16:47:10+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
@@ -1890,13 +1890,19 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/uEye</loc>
-  <lastmod>2014-08-26T19:01:47+09:00</lastmod>
+  <lastmod>2014-08-27T16:47:10+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/uEye-UI-5120SE-M-GL</loc>
   <lastmod>2014-08-26T19:01:47+09:00</lastmod>
+  <changefreq>always</changefreq>
+  <priority>0.4</priority>
+ </url>
+ <url>
+  <loc>https://github.com/eiichiromomma/CVMLAB/wiki/uEye-dotNetCPP</loc>
+  <lastmod>2014-08-27T16:47:10+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
