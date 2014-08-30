@@ -1,5 +1,7 @@
 # ([[OpenCV]]) OpenCV 2.xのWindows (C/C++) での開発環境の構築
 
+[ここ](http://www.buildinsider.net/small/opencv/03)が良く纏まってる。
+
 ##  NuGetを使った環境構築 (2.4.x以降, Visual Studio 2012, 2013)
 Visual StudioにNuGetというパッケージ管理機能が追加され，プロジェクト単位で任意のOSSを取り込めるようになった。
 
@@ -234,4 +236,3 @@ msvcr80の場合は下の旧情報を参考にバージョンを変えて設定�
       <file name="msvcm80.dll"/>
   </assembly>
 ```
-
