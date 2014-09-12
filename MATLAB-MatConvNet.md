@@ -3,7 +3,10 @@
 お手軽に試せるConvolutional Neural Networks(CNN)
 
 * [vlfeat/matconvnet](http://www.mathworks.com/matlabcentral/fileexchange/47811-vlfeat-matconvnet)
-
+    * Matlab Central
+* [MatConvNet](http://www.vlfeat.org/matconvnet/)
+    * vlfeat.orgのページ
+    * pre-trained modelsも配布されている
 
 ## 導入
 
