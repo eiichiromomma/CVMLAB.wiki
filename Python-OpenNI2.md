@@ -181,5 +181,81 @@ C I/F同様にストリームを指定するだけでIR画像が得られる。�
       cv2.destroyAllWindows()
 ```
 
+### depthをCSVに書き出し+フレームサイズを640x480に
+
+要望があったので追加
+
+```Python
+    # encoding: utf-8
+    # oni_ocv_sample2.py
+    # 2014-10-29
+    # Eiichiro Momma
+    __author__ = 'momma'
+    import numpy as np
+    import matplotlib.pyplot as plt
+    from primesense import openni2
+    
+    import cv2
+    
+    openni2.initialize()     # can also accept the path of the OpenNI redistribution
+    dev = openni2.Device.open_any()
+    print dev.get_sensor_info(openni2.SENSOR_DEPTH)
+    depth_stream = dev.create_depth_stream()
+    
+    vmode = depth_stream.get_video_mode()
+    vmode.resolutionX = 640
+    vmode.resolutionY = 480
+    vmode.fps = 30
+    depth_stream.set_video_mode(vmode)
+    
+    depth_stream.start()
+    
+    ir_stream = dev.create_ir_stream()
+    vmode = ir_stream.get_video_mode()
+    vmode.resolutionX = 640
+    vmode.resolutionY = 480
+    vmode.fps = 30
+    ir_stream.set_video_mode(vmode)
+    
+    ir_stream.start()
+    
+    shot_idx = 0
+    while True:
+        frame = depth_stream.read_frame()
+        frame_data = frame.get_buffer_as_uint16()
+        depth_array = np.ndarray((frame.height,frame.width),dtype=np.uint16,buffer=frame_data)/10000. #0-10000mm to 0.-1.
+        depth_array_mm = np.ndarray((frame.height,frame.width),dtype=np.uint16,buffer=frame_data) #0-10000mm
+        cv2.imshow('Depth',depth_array)
+        
+        ir_frame = ir_stream.read_frame()
+    #Kinect
+    #    ir_frame_data = ir_frame.get_buffer_as_uint8()
+    #    ir_array = np.ndarray((ir_frame.height,ir_frame.width),dtype=np.uint8, buffer = ir_frame_data).astype(np.float32)
+    #Xtion Pro
+        ir_frame_data = ir_frame.get_buffer_as_uint16()
+        ir_array = np.ndarray((ir_frame.height,ir_frame.width),dtype=np.uint16, buffer = ir_frame_data).astype(np.float32)
+    
+        cv2.imshow('IR',ir_array/ir_array.max())
+    
+        ch = 0xFF & cv2.waitKey(500)
+        if ch == 27:
+            break
+        if ch == ord(' '):
+    #    if True:
+            fn = 'depth_shot_%03d.png' % shot_idx
+            cv2.imwrite(fn, (depth_array*255).astype(np.uint8))
+            print fn, 'depth saved'
+            fn = 'ir_shot_%03d.png' % shot_idx
+            cv2.imwrite(fn, (ir_array/ir_array.max()*255).astype(np.uint8))
+            print fn, 'ir saved'
+            fn = 'depth_mm_%03d.csv' % shot_idx
+            np.savetxt(fn,depth_array_mm,'%d',delimiter=',')
+            shot_idx += 1
+    depth_stream.stop()
+    ir_stream.stop()
+    openni2.unload()
+    cv2.destroyAllWindows()
+
+
 ##    NiTE2の利用
 普通にinitializeするとエラーが発生する。site-packages内にインストールされた_nite2.pyからniteDumpUserTrackerCalibrationDataToFile関連をコメントアウトするとinitializeに成功するが、使い方が不明。
