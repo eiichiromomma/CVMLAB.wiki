@@ -255,6 +255,7 @@ C I/F同様にストリームを指定するだけでIR画像が得られる。�
     ir_stream.stop()
     openni2.unload()
     cv2.destroyAllWindows()
+```
 
 
 ##    NiTE2の利用
