@@ -126,8 +126,12 @@ Python(x,y)のOpenCVのGUIはQtベースで，拡大するとMATLABのように
 
 ### HTML
 
-Webサーバを持っている場合はFile-Download as-HTMLでHTML形式に変換可能らしい
-(Pandocが必要で未テスト)
+Webサーバを持っている場合はFile-Download as-HTMLでHTML形式に変換可能。
+
+[Pandocのサイト](http://johnmacfarlane.net/pandoc/)からWindows用インストーラをダウンロードし，
+インストールした後に一回ログアウトか再起動してPATHを有効にしてから利用可能。
+
+画像ファイルもBASE64エンコードしたものが埋め込まれるので.htmlファイル一つで公開できる。ソースは結構強烈だが気にしない。
 
 ### [IPython Notebook Viewer](http://nbviewer.ipython.org/)
 
