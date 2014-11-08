@@ -15,6 +15,5 @@ Pythonに関して色々
 
 
 
-* [[OpenNI/Python]] PythonからOpenNIを使う 
 
 
