@@ -1224,7 +1224,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python</loc>
-  <lastmod>2014-08-17T12:43:34+09:00</lastmod>
+  <lastmod>2014-11-08T21:16:51+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
@@ -1249,6 +1249,12 @@
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python-PyScripter</loc>
   <lastmod>2014-08-17T12:43:34+09:00</lastmod>
+  <changefreq>always</changefreq>
+  <priority>0.4</priority>
+ </url>
+ <url>
+  <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python-Pythonxy</loc>
+  <lastmod>2014-11-08T21:16:50+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
