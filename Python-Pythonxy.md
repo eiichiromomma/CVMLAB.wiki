@@ -30,13 +30,13 @@ New Notebookとするとプロセスが起動するのであとは普通のIPyth
 
 ### 主なスペシャルコマンド
 
-|コマンド|説明|
-|-|-|
-|ls|現在居るフォルダの中身を表示|
-|pwd|現在居るフォルダを表示|
-|cd FolderName| FolderNameに移動|
-|hist|履歴の表示|
-|run ファイル名|.pyスクリプトの実行|
+コマンド | 説明
+--- | ---
+ls | 現在居るフォルダの中身を表示
+pwd | 現在居るフォルダを表示
+cd FolderName | FolderNameに移動
+hist | 履歴の表示
+run ファイル名 | .pyスクリプトの実行
 
 cdコマンドのFolderNameで最初の1文字を\(円マークの場合もあり)がユーザ領域のトップフォルダ(c:\Users\UserName)，
 /がシステム領域のトップフォルダ(通常c:\)を示す。
@@ -68,19 +68,19 @@ Markdown記法で入力してAlt+Enterすると清書してくれる。ダブル
 詳細はHelp-Keyboard shortcuts参照だが，Cellを選択した状態のCommand Modeと編集のEdit Mode
 がある。Command ModeにするにはESCキー。要するにviっぽい動作。
 
-|キー|動作|Mode|
-|-|-|-|
-|ESC|Command Modeへ|Edit|
-|j|下のCellを選択|Command|
-|k|上のCellを選択|Command|
-|dd(dを2回)|Cellを削除|Command|
-|z|直前の削除の取消|Command|
-|Enter|Cell内での改行。実行はされないので纏めて処理を書く時に使う|Edit|
-|Ctrl+Enter|Cell内のソースを実行して現在のCellを選択(入力待機ではない)|Edit & Command|
-|Shift+Enter|Cell内のソースを実行して次のCellを選択(入力待機ではない)|Edit & Command|
-|Alt+Enter|Cell内のソースを実行して下にCellを挿入|Edit & Command|
-|Tab|入力内容の補完|Edit|
-|Shift+Tab|Tooltipの表示|Edit|
+キー|動作|Mode|
+---|---|---|
+ESC|Command Modeへ|Edit|
+j|下のCellを選択|Command|
+k|上のCellを選択|Command|
+dd(dを2回)|Cellを削除|Command|
+z|直前の削除の取消|Command|
+Enter|Cell内での改行。実行はされないので纏めて処理を書く時に使う|Edit|
+Ctrl+Enter|Cell内のソースを実行して現在のCellを選択(入力待機ではない)|Edit & Command|
+Shift+Enter|Cell内のソースを実行して次のCellを選択(入力待機ではない)|Edit & Command|
+Alt+Enter|Cell内のソースを実行して下にCellを挿入|Edit & Command|
+Tab|入力内容の補完|Edit|
+Shift+Tab|Tooltipの表示|Edit|
 
 
 
