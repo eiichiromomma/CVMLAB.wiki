@@ -34,5 +34,11 @@ MATLABやOpenCV等で処理と関数を結び付けて利用可能となるレ�
 
 画像処理やコンピュータビジョンが「どこで」「どのように」使われているかを分かり易く解説した本。タイトル通り，光学的要素が多め。画像を研究で扱うにはどのように画像が撮られるかの知識も重要。
 
+## Python
+
+### [IPython Interactive Computing and Visualization Cookbook](http://www.amazon.co.jp/gp/product/B00NXWI0PY/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=247&creative=1211&creativeASIN=B00NXWI0PY&linkCode=as2&tag=eiimo0001-22)
+
+洋書。前半はIPythonの導入だけでなく，プロファイリング，最適化手法，OpenMPやGPGPUによるHPC，D3.jsとの連携と手広く解説。後半はPythonによる標準的な事例紹介として，統計解析，機械学習，数値演算，信号処理，画像処理，Deterministic/Stochastic dynamical systemsなどについて解説。
+
 ※試しにアフィリエイトリンクを入れてます
 
