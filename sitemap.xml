@@ -162,7 +162,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Books</loc>
-  <lastmod>2014-11-09T20:47:21+09:00</lastmod>
+  <lastmod>2014-12-21T09:05:48+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
@@ -1224,7 +1224,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python</loc>
-  <lastmod>2014-11-09T07:16:29+09:00</lastmod>
+  <lastmod>2014-12-21T09:20:50+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
@@ -1266,7 +1266,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python-Windows</loc>
-  <lastmod>2014-08-17T12:43:34+09:00</lastmod>
+  <lastmod>2014-12-21T09:17:29+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
@@ -1285,6 +1285,12 @@
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python-pyglet</loc>
   <lastmod>2014-08-17T12:43:34+09:00</lastmod>
+  <changefreq>always</changefreq>
+  <priority>0.4</priority>
+ </url>
+ <url>
+  <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Python-pylearn2</loc>
+  <lastmod>2014-12-21T09:05:48+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>

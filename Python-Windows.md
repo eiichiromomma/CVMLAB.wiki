@@ -1,6 +1,48 @@
 # ([[Python]]) Windows
 WindowsでIPython(のpylab)を使えるように
 
+※ WindowsでのIPython環境の構築は現状だと[[Python(x,y)の導入]]が一番楽なのでそっち推奨
+
+## IPythonからnotepad以外のエディタを呼び出す
+
+ユーザの.ipythonフォルダのprofile_default/ipython_config.pyを編集する。
+通常
+
+  C:\Users\USERNAME\.ipython\profile_default\ipython_config.py
+
+に置く(最初は存在しない)。
+
+問題は"Program Files"という空白を含むパス名。おまけに64bit版だと"Program Files (x86)"と括弧まで付いてくる。
+
+Pythonの文字列はシングルクォート(')で良いのだが，そのままだと空白で引っ掛かる
+
+例えば'c:/Program Files (x86)/sakura/sakura.exe'を実行させようとすると
+
+```Python
+import os
+os.system('c:/Program Files (x86)/sakura/sakura.exe')
+```
+
+起動しない。(エラーコード1が返る)
+
+が，Windowsの場合ダブルクォートで括った物を渡すとそのまま解釈されて動く。
+
+```Python
+import os
+os.system('"c:/Program Files (x86)/sakura/sakura.exe"')
+```
+
+という訳で，上記のipython_config.pyに以下のように書いておくと，スペシャルコマンド %ed または %edit で任意のエディタを呼び出せる。
+
+```Python
+  c = get_config()
+  app = c.InteractiveShellApp
+  c.IPythonWidget.editor = '"c:/Program Files (x86)/sakura/sakura.exe"'
+  c.TerminalInteractiveShell.editor = '"c:/Program Files (x86)/sakura/sakura.exe"'
+```
+
+
+
 ## 非公式インストーラ
 [ここ](http://www.lfd.uci.edu/~gohlke/pythonlibs/)で様々なモジュールが公開されている。
 ※環境によってはVC2008の再頒布パッケージが必要なので，Microsoftのページからx86あるいはx64を入手してインストール。Numpy-MKLも自環境に合わせたものを使用する。

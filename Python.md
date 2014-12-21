@@ -11,6 +11,7 @@ Pythonに関して色々
 * [[Python argv]]
 * [[Python enumerate]]
 * [[Python pyglet]]
+* [[Python pylearn2]]
 * [[Python sort]]
 
 
