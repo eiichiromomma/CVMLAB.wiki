@@ -1,7 +1,7 @@
 # ([[Python]]) Windows
 WindowsでIPython(のpylab)を使えるように
 
-※ WindowsでのIPython環境の構築は現状だと[[Python(x,y)の導入]]が一番楽なのでそっち推奨
+※ WindowsでのIPython環境の構築は現状だと[[Python Pythonxy]]が一番楽なのでそっち推奨
 
 ## IPythonからnotepad以外のエディタを呼び出す
 
@@ -121,4 +121,3 @@ C:\Python2?\Lib\site-packages\IPython\zmq\\__init__.pyで比較に失敗して�
 パッケージ配布されているopencv2.4だとhighgui周りが怪しく画像が表示できない。2.4については今のところ[本家 ](http://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.0/)で配布されているOpenCV-2.4.0.exeを使う。
 
 buildにあるpythonモジュールのcv2.pydとbuild/x86/vc10/binのdll, build/common/tbb/ia32/vc10のdllをPythonのLib/site-packagesへコピーすれば直ぐに使える。
-
