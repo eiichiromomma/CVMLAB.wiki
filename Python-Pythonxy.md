@@ -100,7 +100,7 @@ priあたりでTabキーを押すと入力候補も出てくるので便利。
 
 ### OpenCVのテスト
 
-デフォルトの起動フォルダはc:\Users\"UserName"。ひとまずそこにlena.jpgを置いておく。
+デフォルトの起動フォルダはc:\Users\"UserName"。ひとまずそこに[lena.jpg](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/lena.jpg)を置いておく。
 
 ```Python
 import cv2
