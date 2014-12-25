@@ -2,6 +2,7 @@
 
 Windows向けのPython(x,y)を使ったPython環境(特にIPython notebook)構築について
 
+* [公式ページ](https://code.google.com/p/pythonxy/)
 ## インストール
 
 1. 他のPythonの環境を入れている場合はアンインストールが推奨されているので注意
