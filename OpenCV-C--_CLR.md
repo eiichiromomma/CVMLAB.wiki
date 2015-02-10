@@ -5,7 +5,7 @@ C++/CLRのmanaged extensionsを使った.NET GUIとOpenCVを共存させる
 ※.NET等のWindowsアプリの作成についてはド素人なのでメモ程度のつもりで参照のこと
 
 ## 準備
-[[Windows/VisualC/DirectX/準備)DirectXの時 と同様に小細工が必要。
+DirectXの時 と同様に小細工が必要。
 
 ## プロジェクト
 CLRのWindowsフォームアプリケーションのプロジェクトにする。
@@ -51,7 +51,7 @@ AutoScrollをtrueにしたパネルコンテナにPictureBoxを作成するの�
 
 ※bmpImg_をdeleteしないとメモリを食い潰す状態だったので修正。
 
-* [[![](https://github.com/eiichiromomma/CVMLAB/blob/master/other/CLR_OpenCV_Template.zip))CLR_OpenCV_Template.zip 
+* ![](https://github.com/eiichiromomma/CVMLAB/blob/master/other/CLR_OpenCV_Template.zip))CLR_OpenCV_Template.zip 
 
 Panelのお陰で何も考えずにスクロールバーが使える。
 
