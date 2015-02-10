@@ -45,7 +45,7 @@ for (int y = 0; y < chkMask->Rows; y++){
 5. 実部は(-1)^(x+y)が乗算された状態なので再度(-1)^(x+y)を乗算
 
 ## 結果
-原画像
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/CLIDFT1.png)
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/CLIDFT2.png)
 
