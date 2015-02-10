@@ -40,6 +40,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[MATLAB]] 商用数値計算ソフト。最近は何でもアリ
 * [[Mono]] Linux上でWindows.Formsアプリケーションを動かす
 * [[OpenCV]] Open Sourceな画像処理ライブラリ。
+* [[OpenCVSharp]] OpenCVの.Net Frameworkラッパー
 * [[ODE]] OpenDynamicsEngine: Open Sourceな物理計算エンジン
 * [[OSG]] OpenSceneGraph: 3Dシーングラフライブラリ
 * [[ParaView]] 可視化ツール。Pythonなどでスクリプトも書ける

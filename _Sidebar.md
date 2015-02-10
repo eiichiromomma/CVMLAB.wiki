@@ -29,6 +29,7 @@
 * [[MSVC]]
 * [[ODE]]
 * [[OpenCV]]
+* [[OpenCVSharp]]
 * [[OpenOffice]]
 * [[OSG]]
 * [[ParaView]]
