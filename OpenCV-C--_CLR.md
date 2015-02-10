@@ -51,7 +51,7 @@ AutoScrollをtrueにしたパネルコンテナにPictureBoxを作成するの�
 
 ※bmpImg_をdeleteしないとメモリを食い潰す状態だったので修正。
 
-* ![](https://github.com/eiichiromomma/CVMLAB/blob/master/other/CLR_OpenCV_Template.zip))CLR_OpenCV_Template.zip 
+* [CLR_OpenCV_Template.zip](https://github.com/eiichiromomma/CVMLAB/blob/master/other/CLR_OpenCV_Template.zip) 
 
 Panelのお陰で何も考えずにスクロールバーが使える。
 
