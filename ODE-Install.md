@@ -22,7 +22,7 @@
 * ソリューションエクスプローラのode-include-ode-config.hを開き、以下のように編集し保存
 
 
-```
+```C
     //#define dSINGLE
     #define dDOUBLE 
 ```
@@ -35,13 +35,13 @@
 ## 自作プログラムのビルドに必要な設定
 * Win32コンソールアプリケーションで中身が空のプロジェクトを作成する。([[Windows/VisualC/ConsoleApplication)ConsoleApplication を参照)
 * 以下のinclude行をソースに書く
-
+```C
     #include <ode/ode.h>
     #include <drawstuff/drawstuff.h>
-
+```
 * [プロジェクト]-[xxxのプロパティ]を開き、[構成プロパティ]-[リンカ]-[入力]の[追加の依存ファイル]に以下を記入
-
+```
     ode.lib drawstuff.lib
-
+```
 インクルードパス等については[[Windows/VisualC)VisualC++ のトピックを参照。
 あとは本やサンプルプログラム等を参考にプログラミングを行なう。
