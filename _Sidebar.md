@@ -40,6 +40,7 @@
 * [[PowerPoint]]
 * [[Python]]
 * [[R]]
+* [[RaspberryPi]]
 * [[RSJ2011]]
 * [[Ruby]]
 * [[Scilab]]
