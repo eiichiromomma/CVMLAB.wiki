@@ -22,10 +22,10 @@
 * ソリューションエクスプローラのode-include-ode-config.hを開き、以下のように編集し保存
 
 
-
+```
     //#define dSINGLE
     #define dDOUBLE 
-
+```
 * [ビルド]-[ソリューションのビルド]を選択すると構築が始まるので暫く待つ
 * C:\local\ode\lib\debugdllにode.dll、drawstuff.dllおよびode.lib、drawstuff.libがあるのでそれぞれ以下に移動(※この操作はバージョンアップするごとに必ず行なうこと)
 
