@@ -202,19 +202,12 @@ C I/F同様にストリームを指定するだけでIR画像が得られる。�
     print dev.get_sensor_info(openni2.SENSOR_DEPTH)
     depth_stream = dev.create_depth_stream()
     
-    vmode = depth_stream.get_video_mode()
-    vmode.resolutionX = 640
-    vmode.resolutionY = 480
-    vmode.fps = 30
-    depth_stream.set_video_mode(vmode)
+    depth_stream.set_video_mode(openni2.c_api.OniVideoMode(pixelFormat = openni2.c_api.OniPixelFormat.ONI_PIXEL_FORMAT_DEPTH_1_MM, resolutionX = 640, resolutionY = 480, fps = 30))
     
     depth_stream.start()
     
     ir_stream = dev.create_ir_stream()
-    vmode = ir_stream.get_video_mode()
-    vmode.resolutionX = 640
-    vmode.resolutionY = 480
-    vmode.fps = 30
+	ir_stream.set_video_mode(openni2.c_api.OniVideoMode(pixelFormat = openni2.c_api.OniPixelFormat.ONI_PIXEL_FORMAT_GRAY16, resolutionX = 640, resolutionY = 480, fps = 30))
     ir_stream.set_video_mode(vmode)
     
     ir_stream.start()
