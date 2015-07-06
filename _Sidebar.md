@@ -10,6 +10,7 @@
 * [[DICOM]]
 * [[Everun]]
 * [[Excel]]
+* [[EyeX]]
 * [[FANN]]
 * [[FDS]]
 * [[Felica]]

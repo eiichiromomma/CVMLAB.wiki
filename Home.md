@@ -58,6 +58,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 
 # サーバ運営/OS/HW別index
 * [[Android]]
+* [[EyeX]] tobiiのアイトラッカー
 * [[Everun]]
 * [[FreeBSD]]
 * [[FreeNAS]]
