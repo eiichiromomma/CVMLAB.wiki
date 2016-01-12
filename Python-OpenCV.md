@@ -6,10 +6,14 @@ PythonでOpenCV
 
 ## インストール
 ### Windows
-[[Python/IPython/Windows環境]]を参考にインストールする。OpenCVもインストーラがあるのでそっちを使う。
+[[Python/Windows]]を参考にインストールする。OpenCVもインストーラがあるのでそっちを使う。
 
 ### Mac OS X
-[[Python/Numpy Scipy/Mac OS X]]にあるSuperpackを使うとNumpyやipython関係が一気に整う。あとは[[OpenCV/Mac OSX環境/SVN版のインストール]]を参照。
+
+必要なライブラリはpipを使うのが手っ取り早い。OpenCVはHomebrewを使う。(後日追記)
+
+#### 旧
+[[Python/MacOSX]]にあるSuperpackを使うとNumpyやipython関係が一気に整う。あとは[[OpenCV/Mac OSX環境/SVN版のインストール]]を参照。
 
 ## 確認
 IPythonのpylabを起動して
@@ -90,7 +94,7 @@ IPythonを使っている場合、
 
 ### コマンドラインオプション
 
-[[Python/sys.argv)sys.argv]]と[[Python/PyScripter][PyScripter を参照
+[[Python/argv]]と[[Python/PyScripter]] を参照
 
 
 ## 旧情報
