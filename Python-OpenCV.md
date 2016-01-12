@@ -2,7 +2,7 @@
 
 PythonでOpenCV
 
-[[OpenCV/Python]]も参照
+[[OpenCV]]も参照
 
 ## インストール
 ### Windows
