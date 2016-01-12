@@ -3,6 +3,7 @@ Pythonに関して色々
 
 * [[Python MacOSX]]
 * [[Python OpenCV]]
+* [[Python OpenCV3]]
 * [[Python OpenNI2]]
 * [[Python PyScripter]]
 * [[Python Pythonxy]]
