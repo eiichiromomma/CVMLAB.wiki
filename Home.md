@@ -30,6 +30,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[RSJ2011]] RSJ2011資料
 
 # プログラミング
+* [[Chainer]] いわゆるDeepLearning
 * [[DICOM]] 昔作ったDICOM関係のソース
 * [[Excel]]
 * [[FANN]] Neural Networkのライブラリ。処理が高速。
