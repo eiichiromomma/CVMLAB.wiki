@@ -173,6 +173,18 @@
   <priority>0.4</priority>
  </url>
  <url>
+  <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Chainer</loc>
+  <lastmod>2016-01-21T08:00:39+09:00</lastmod>
+  <changefreq>always</changefreq>
+  <priority>0.4</priority>
+ </url>
+ <url>
+  <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Chainer-Mac</loc>
+  <lastmod>2016-01-21T08:00:39+09:00</lastmod>
+  <changefreq>always</changefreq>
+  <priority>0.4</priority>
+ </url>
+ <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/DICOM</loc>
   <lastmod>2014-08-16T13:47:06+09:00</lastmod>
   <changefreq>always</changefreq>
@@ -504,7 +516,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/Home</loc>
-  <lastmod>2016-01-08T21:21:39+09:00</lastmod>
+  <lastmod>2016-01-21T08:00:39+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
@@ -1938,7 +1950,7 @@
  </url>
  <url>
   <loc>https://github.com/eiichiromomma/CVMLAB/wiki/_Sidebar</loc>
-  <lastmod>2016-01-08T21:21:39+09:00</lastmod>
+  <lastmod>2016-01-21T08:00:39+09:00</lastmod>
   <changefreq>always</changefreq>
   <priority>0.4</priority>
  </url>
