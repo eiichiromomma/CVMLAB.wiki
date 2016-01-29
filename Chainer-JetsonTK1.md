@@ -4,7 +4,7 @@ nVidia Jetson TK1でのChainer。ほとんど勝手にやってくれる。
 
 ## 環境構築
 
-1. Ubuntuの別環境からToolkitで焼き込む。デフォルトだとTK1じゃないので注意。
+1. Ubuntuの別環境からJetPackで焼き込む。デフォルトだとTK1じゃないので注意。
 2. TK1を起動してuser: ubuntu, pass: ubuntu でログイン。
 3. apt-get updateとupgrade。ここらへんはubuntu(というかDebian)の勉強をしておく。
 4. python-pip, python-dev, build-essentialをインストール。pipはupgradeしてしまった。
@@ -24,7 +24,7 @@ sudo pip-review --auto
 sudo -H pip install "ipython[all]" jupyter
 ```
 
-## cuDNN
+## cuDNN (通常はJetPackでインストールされるので作業は不要)
 
 nVidiaのサイトからcuDNN v2 Library for L4T(ARM)を持ってきて(要ログイン)適当な場所で展開し、
 
