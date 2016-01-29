@@ -64,4 +64,10 @@ git clone https://github.com/pfnet/chainer.git
 python chainer/examples/mnist/train_mnist.py --gpu 0
 ```
 
-でGPUが使える筈。
+でGPUが使える筈。下記が結果(コンバート等含まない2度目の実行)
+
+```
+real 9m52.020s
+user 4m36.337s
+sys  0m38.038s
+```
