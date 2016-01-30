@@ -7,6 +7,7 @@ Chainerについて色々
 ## 作業メモ
 * [[Chainer Mac]]
 * [[Chainer JetsonTK1]]
+* [[Chainer Windows]]
 
 
 
