@@ -1,6 +1,7 @@
 # ([[Python]]) Anaconda
 
-Jupyter(旧IPython Notebook)やSpyderも入っているのでPython(x,y)と遜色ない。
+Jupyter(旧IPython Notebook)やSpyderも入っているので[[Python(x,y)|Python-Pythonxy]]と遜色ない。
+IPython Notebookについては[[Python(x,y)|Python-Pythonxy]]の方を参照。
 
 ## インストール
 [配布サイト](https://www.continuum.io/downloads)から拾ってくる。何かあった時に他の環境との干渉が避けられるので、インストール時にPATHと標準のPythonにするか否かはチェックを外して使っている。
