@@ -2,9 +2,7 @@
 
 Windowsでの作業メモ
 
-一応作業工程は記録しておくが、[windowsで開発環境を整える](http://chainernlpman.hatenablog.com/entry/2015/11/28/023126)の方が楽そう。
-
-## セットアップ (Anacondaで自分だけ使う場合)
+## セットアップ (Anacondaで自分だけ使う場合。参考サイト:[windowsで開発環境を整える](http://chainernlpman.hatenablog.com/entry/2015/11/28/023126))
 Visual Studio, CUDAは入れておく。cuDNNも配布サイトから持ってきて、Program Files内のCUDAのところに配布ファイルの構成でコピーする(cudnn関係のファイルが、bin, include, lib/x64に入っていれば大丈夫)。
 
 ### Anaconda
@@ -27,7 +25,7 @@ Anaconda Promptで
 ```
 cd c:\
 git clone https://github.com/pfnet/chainer
-```
+cd chainer
 python examples\mnist\train_mnist.py
 ```
 が完走すれば導入成功。
@@ -42,7 +40,7 @@ CUDA関係を使うならPATHにVisual Studioのbinを加えるか、
 ```
 を毎度実行する必要がある。
 
-## セットアップ (Python等地道に入れる方法。多人数で使うとき)
+## セットアップ (Python等地道に入れる方法。多人数で使うとき。参考サイト[Windows 7 64bitにChainerをインストール](http://d.hatena.ne.jp/IT7C/20150701/1435758767))
 
 Visual Studio, CUDAは入れておく。cuDNNも配布サイトから持ってきて、Program Files内のCUDAのところに配布ファイルの構成でコピーする(cudnn関係のファイルが、bin, include, lib/x64に入っていれば大丈夫)。
 
