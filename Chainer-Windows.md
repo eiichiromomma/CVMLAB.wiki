@@ -4,7 +4,45 @@ Windowsでの作業メモ
 
 一応作業工程は記録しておくが、[windowsで開発環境を整える](http://chainernlpman.hatenablog.com/entry/2015/11/28/023126)の方が楽そう。
 
-## セットアップ
+## セットアップ (Anacondaで自分だけ使う場合)
+Visual Studio, CUDAは入れておく。cuDNNも配布サイトから持ってきて、Program Files内のCUDAのところに配布ファイルの構成でコピーする(cudnn関係のファイルが、bin, include, lib/x64に入っていれば大丈夫)。
+
+### Anaconda
+
+[配布サイト](https://www.continuum.io/downloads#_windows)から64bitインストーラを持ってきて実行。Advancedのところで、PATHと標準の両方のチェックを外す。これでAnaconda Promptからしか使えない。
+
+Anaconda Promptを起動して
+```
+conda update conda
+conda update anaconda
+set LIB=%LIB%;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\lib\x64
+set INCLUDE=%INCLUDE%;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\include
+"\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
+pip install chainer
+```
+で完了。あとはサンプルでテスト。
+
+### 動作確認
+Anaconda Promptで
+```
+cd c:\
+git clone https://github.com/pfnet/chainer
+```
+python examples\mnist\train_mnist.py
+```
+が完走すれば導入成功。
+```
+python examples\mnist\train_mnist.py --gpu 0
+```
+が完走すればGPGPU環境も導入成功。
+
+CUDA関係を使うならPATHにVisual Studioのbinを加えるか、
+```
+"\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
+```
+を毎度実行する必要がある。
+
+## セットアップ (Python等地道に入れる方法。多人数で使うとき)
 
 Visual Studio, CUDAは入れておく。cuDNNも配布サイトから持ってきて、Program Files内のCUDAのところに配布ファイルの構成でコピーする(cudnn関係のファイルが、bin, include, lib/x64に入っていれば大丈夫)。
 
