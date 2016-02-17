@@ -3,6 +3,7 @@ MATLAB関係色々。Image Processing Toolbox, Computer Vision System Toolboxメ
 
 * [[MATLAB DICOM]]
 * [[MATLAB MatConvNet]]
+* [[MATLAB OpenMP]]
 * [[MATLAB WindowsSDK-mex]]
 * [[MATLAB blockproc]]
 * [[MATLAB interp3]]
