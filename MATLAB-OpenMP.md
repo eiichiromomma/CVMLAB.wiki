@@ -54,7 +54,6 @@ void mexFunction(int nlhs, mxArray* plhs[], int nrhs, const mxArray* prhs[])
 ```
 >>setenv('DYLD_LIBRARY_PATH',['/usr/local/opt/libiomp/lib:' getenv('DYLD_LIBRARY_PATH')])
 >>mex -v CC='/usr/local/bin/clang-omp' CFLAGS='$CFLAGS -fopenmp' -I/usr/local/opt/libiomp/include/libiomp '-L/usr/local/opt/libiomp/lib/' -liomp5 testmexomp.c
->>testmexomp
 >> testmexomp
 Hello from thread 0, nthreads 4
 Hello from thread 3, nthreads 4
