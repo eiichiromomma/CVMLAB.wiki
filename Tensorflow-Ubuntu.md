@@ -82,7 +82,7 @@ Result = PASS
 
 あとcudnnもnVIDIAから持ってきて/usr/local/cudaに入れておく。
 
-## [[Anaconda]]
+## [Anaconda](Python Anaconda)
 
 Linux用のシェルスクリプトをダウンロードして実行すればよい。
 
