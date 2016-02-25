@@ -49,6 +49,7 @@
 * [[SHOGUN]]
 * [[SUSE]]
 * [[SVM]]
+* [[Tensorflow]]
 * [[TrueCrypt]]
 * [[Ubuntu]]
 * [[uEye]]
