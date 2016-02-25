@@ -179,4 +179,7 @@ I tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:53] Creating bin of ma
 I tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:107] Allocating 1.75GiB bytes.
 I tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:118] GPU 0 memory begins at 0x902780000 extends to 0x97298f000
 ```
-のような感じになる。
+のような感じになる。仮想環境から抜けるときは
+```
+$ source deactivate
+```
