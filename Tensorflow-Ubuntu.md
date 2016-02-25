@@ -1,6 +1,6 @@
 # ([[Tensorflow]]) [[Ubuntu]]
 
-[[Ubuntu]] LTS(14.04)での[[Anaconda]]用Tensorflow導入メモ
+[[Ubuntu]] LTS(14.04)での[Anaconda](Python Anaconda)用Tensorflow導入メモ
 
 ## CUDA
 nVIDIAの解説通り
