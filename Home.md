@@ -55,6 +55,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[Shogun]] 様々な言語に対応した機械学習ツール
 * [[SVM]] 優れた分類器のSupport Vector Machineについて
 * [[Tensorflow]] いわゆるGoogleのDeep Learning
+* [[Vim]] vi系エディタ
 * [[VTK]] 可視化ライブラリ
 * [[Memo]] 雑多なメモ
 
