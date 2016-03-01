@@ -55,6 +55,7 @@
 * [[uEye]]
 * [[Unix]]
 * [[VMWarePlayer]]
+* [[Vim]]
 * [[VTK]]
 * [[Windows]]
 * [[文書作成]]
