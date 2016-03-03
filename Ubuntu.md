@@ -9,6 +9,7 @@ Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポ
 * [[Ubuntu CF-T2]]
 * [[Ubuntu Emacs-Keybind]]
 * [[Ubuntu Envy]]
+* [[Ubuntu fbterm]] コンソールで日本語を使う
 * [[Ubuntu FireGL]]
 * [[Ubuntu GPG-error]]
 * [[Ubuntu GRUB-Error21]]
