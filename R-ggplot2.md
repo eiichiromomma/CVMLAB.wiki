@@ -12,7 +12,7 @@ ggsave("filename.pdf",width=24,height=15,units="cm",ml,family="Japan1GothicBBB")
 Wordに貼り付ける場合はdpiとサイズを決め打ちしてPNGで保存した方がトラブルが少ない。ただし下記の指定をするとPDFで表示されないので注意。
 
 ### 軸等のthemeで指定できるタイトル
-Macで使えるフォントを指定すれば良い。表示も有効になる。theme_greyが嫌だったら他のtheme。
+Macで使えるフォントを指定すれば良い。表示も有効になる。theme_greyが嫌だったら他のthemeを選ぶ。ちなみにtheme()を同居させたい場合にはtheme_greyはthemeの前に入れる。
 ```R
 theme_grey(base_family = "HiraKakuProN-W3")
 ```
