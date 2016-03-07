@@ -15,6 +15,7 @@ The R Bookに詳しく載っている。
 * [[R colorspace]]
 * [[R dataframe]]
 * [[R eps]]
+* [[R ggplot2]] 主に日本語
 * [[R lattice]]
 * [[R rggobi]]
 * [[R rgl]]
