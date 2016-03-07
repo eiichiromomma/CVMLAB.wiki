@@ -32,3 +32,14 @@ familyでフォントを指定する
 ```R
 ggsave("filename.png",width=15,height=15,units="cm",dpi=300,family="HiraKakuProN-W3")
 ```
+## 縦書き
+
+そんなグラフ書くなというのが正解なのだが[Qiita](http://qiita.com/dichika/items/0366a282347712ae978a)にあった関数を借用。やることは一文字ずつ改行を入れるだけ。これ以外の方法は見付からなかった。
+
+```R
+convertTXT <- function(x){
+  res <- paste(collapse="\n", unlist(strsplit(split="", x)))
+  return(res)
+}
+```
+を定義しておいて，軸タイトルのリストをlapplyでconvertTXTに食わせる。
