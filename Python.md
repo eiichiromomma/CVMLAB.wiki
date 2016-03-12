@@ -2,6 +2,7 @@
 Pythonに関して色々
 
 * [[Python Anaconda]]
+* [[Python Jupyter]]
 * [[Python MacOSX]]
 * [[Python OpenCV]]
 * [[Python OpenCV3]]
