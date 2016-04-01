@@ -61,6 +61,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 
 # サーバ運営/OS/HW別index
 * [[Android]]
+* [[Cygwin]] Windows上でUnixっぽい事
 * [[EyeX]] tobiiのアイトラッカー
 * [[Everun]]
 * [[FreeBSD]]
