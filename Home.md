@@ -3,7 +3,7 @@
 
 githubにはwikiの検索機能が無いので
 
-* [github-wik-search](https://github.com/linyows/github-wiki-search)
+* [github-wiki-search](https://github.com/linyows/github-wiki-search)
 * [Googleカスタム検索](https://www.google.co.jp/cse/publicurl?cx=003315026500974778899:1vmsy6krihk)
 
 を利用して下さい
