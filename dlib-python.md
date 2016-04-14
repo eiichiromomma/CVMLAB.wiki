@@ -1,10 +1,10 @@
 # ([[dlib]]) [[Python]]
 
-[[Anaconda]]で導入してFace landmarks抽出のテスト
+[[Anaconda|Python-Anaconda]]で導入してFace landmarks抽出のテスト
 
 ## インストール
 
-[[Anaconda]]で入れる
+[[Anaconda|Python-Anaconda]]で入れる
 
 ```bash
 conda install --channel https://conda.anaconda.org/menpo dlib
