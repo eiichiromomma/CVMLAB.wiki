@@ -10,6 +10,7 @@
 * [[Chainer]]
 * [[Cygwin]]
 * [[DICOM]]
+* [[dlib]]
 * [[Everun]]
 * [[Excel]]
 * [[EyeX]]
