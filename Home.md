@@ -32,6 +32,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 # プログラミング
 * [[Chainer]] いわゆるDeepLearning
 * [[DICOM]] 昔作ったDICOM関係のソース
+* [[dlib]] Computer Vision関係のライブラリC++やPython
 * [[Excel]]
 * [[FANN]] Neural Networkのライブラリ。処理が高速。
 * [[Felica]] Felicaポートの利用
