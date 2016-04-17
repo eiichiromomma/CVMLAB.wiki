@@ -35,6 +35,7 @@ dets = detector(img, 1)
 plt.imshow(img)
 ax = plt.gca()
 ax.add_patch(Rectangle((dets[0].top(),dets[0].left()),dets[0].width(),dets[0].height(),fill=False))
+shape = predictor(img, dets[0])
 for i in range(shape.num_parts):
     ax.add_patch(Circle((shape.part(i).x,shape.part(i).y), radius=1.0, fc='y'))
 plt.show()
