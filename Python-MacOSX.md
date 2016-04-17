@@ -1,6 +1,9 @@
 # ([[Python]]) Mac OS X
 
-Macでの環境構築
+Macでの環境構築(旧)
+
+今は[[Anaconda|Python Anaconda]]推奨
+
 
 # Superpack
 
