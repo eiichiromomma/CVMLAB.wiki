@@ -43,4 +43,11 @@ $ git submodule update --init
 
 で完了。PythonについてもC-n, C-pでimportしたパッケージの補完もしてくれるようになる。
 
+#### anacondaとの問題(Mac OS X)
+
+anacondaを参照させたい場合，anacondaが優先される状態でbrewのMacVimを入れると回避できるがその前に
+```bash
+conda install python=2.7.10
+```
+をしておかないと2.7.11のバグで"Symbol not found: __PyCodecInfo_GetIncrementalDecoder"が出る。
 
