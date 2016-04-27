@@ -14,6 +14,11 @@
 ```Bash
 hg clone https://vim.googlecode.com/hg/ vim
 ```
+または
+```Bash
+git clone https://github.com/vim/vim.git
+```
+
 2. configureしてmake。そのままだと/usr/localにインストールされるので，パーミッションの問題がある場合は--prefix=$HOME/とでもすれば$HOME/binにvimが入る(雑)
 ```Bash
 ./configure --enable-multibyte  --enable-pythoninterp=yes --enable-cscope
