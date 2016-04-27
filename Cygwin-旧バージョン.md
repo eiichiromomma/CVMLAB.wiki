@@ -14,4 +14,4 @@
 ```
 setup-x86_64.exe -X
 ```
-* パッケージ配布のサイト一覧でCygwin Timemachineの[バージョン一覧](ftp://www.fruitbat.org/pub/cygwin/64bit) (32bitは[こっち](ftp://www.fruitbat.org/pub/cygwin) )から欲しいバージョンのftpサイトのURLをコピーしてAddする
+* パッケージ配布のサイト一覧でCygwin Timemachineの[バージョン一覧](ftp://www.fruitbat.org/pub/cygwin/circa/64bit/index.html) (32bitは[こっち](ftp://www.fruitbat.org/pub/cygwin/circa/index.html) )から欲しいバージョンのftpサイトのURLをコピーしてAddする
