@@ -1,6 +1,6 @@
 #### 門馬 英一郎 Eiichiro Momma
 * 日本大学理工学部 電気工学科 専任講師
-* [研究室のページ](https://www.cvm.ele.cst.nihon-u.ac.jp/wp/) 
+* [研究室のページ](http://www.cvm.ele.cst.nihon-u.ac.jp/wp/) 
 * [学科のページ ](http://www.ele.cst.nihon-u.ac.jp/)
 
 #### このWikiについて
