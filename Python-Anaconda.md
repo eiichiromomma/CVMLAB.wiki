@@ -37,3 +37,14 @@ conda install -c https://conda.anaconda.org/menpo opencv3
 ```
 でインストールが完了する。
 
+## アップデート
+
+```
+conda update conda
+conda update anaconda
+```
+Macの場合(?)
+```
+conda update conda
+conda update --all
+```
