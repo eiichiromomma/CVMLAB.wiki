@@ -55,6 +55,7 @@ ksizeがカーネルサイズのtupleな点と角度はラジアン表記な点�
 # gabor.py
 # 2012-3-8
 # 2013-8-30 getGaborKernel
+# 2016-6-19 fixed bugs
 # Eiichiro Momma
 __author__ = 'momma'
 import numpy as np
@@ -112,10 +113,10 @@ def cb_gam(pos):
     Process()
 
 if __name__ == '__main__':
-    image = cv.imread("cat.jpg)",1);
+    image = cv.imread('cat.jpg',1)
     cv.imshow('Src',image)
     src = cv.cvtColor(image, cv.COLOR_BGR2GRAY)
-    #global src_f
+    global src_f
     src_f = np.array(src, dtype=np.float32)
     src_f /= 255.
     if not kernel_size%2:
