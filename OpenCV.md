@@ -35,6 +35,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV GLCM]]
 * [[OpenCV GaborFilter]]
 * [[OpenCV HSVtoRGB]]
+* [[OpenCV Jetson TK1]]
 * [[OpenCV Labeling]]
 * [[OpenCV Memo]]
 * [[OpenCV Multi-view]]
