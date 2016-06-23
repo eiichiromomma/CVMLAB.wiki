@@ -51,7 +51,20 @@ conda install python=2.7.10
 ```
 をしておかないと2.7.11のバグで"Symbol not found: __PyCodecInfo_GetIncrementalDecoder"が出る。
 
-## 色々弄った結果
+#### 入れたNeoBundle関係
+
+```
+NeoBundle 'Shougo/neosnippet.vim'
+NeoBundle 'Shougo/neosnippet-snippets'
+NeoBundle 'tpope/vim-fugitive'
+NeoBundle 'ctrlpvim/ctrlp.vim'
+NeoBundle 'flazz/vim-colorschemes'
+NeoBundle 'davidhalter/jedi-vim'
+NeoBundle 'tomasr/molokai'
+NeoBundle 'altercation/solarized'
+```
+
+### 色々弄った結果
 
 NeoBundle関係は除いてある。
 
