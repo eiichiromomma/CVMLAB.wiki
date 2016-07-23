@@ -18,6 +18,7 @@ sudo make install
 
 * ON: WITH_OPENGL, WITH_OPENMP, WITH_VTK
 * OFF: BUILD_TESTS, BUILD_PREF_TESTS
+*  OPENCV_EXTRA_MODULES_PATH: /home/ubuntu/opencv_contrib/modules
 
 ## opencv/samples/gpu/CMakeLists.txt 
 
