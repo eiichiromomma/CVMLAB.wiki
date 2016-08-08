@@ -62,6 +62,7 @@ NeoBundle 'flazz/vim-colorschemes'
 NeoBundle 'davidhalter/jedi-vim'
 NeoBundle 'tomasr/molokai'
 NeoBundle 'altercation/solarized'
+NeoBundle 'Shougo/neocomplcache'
 ```
 
 ### 色々弄った結果
@@ -69,6 +70,24 @@ NeoBundle 'altercation/solarized'
 NeoBundle関係は除いてある。
 
 ```
+" Plugin key-mappings.
+imap <C-k>     <Plug>(neosnippet_expand_or_jump)
+smap <C-k>     <Plug>(neosnippet_expand_or_jump)
+xmap <C-k>     <Plug>(neosnippet_expand_target)
+
+" SuperTab like snippets behavior.
+"imap <expr><TAB>
+" \ pumvisible() ? "\<C-n>" :
+" \ neosnippet#expandable_or_jumpable() ?
+" \    "\<Plug>(neosnippet_expand_or_jump)" : "\<TAB>"
+smap <expr><TAB> neosnippet#expandable_or_jumpable() ?
+\ "\<Plug>(neosnippet_expand_or_jump)" : "\<TAB>"
+
+" For conceal markers.
+if has('conceal')
+  set conceallevel=2 concealcursor=niv
+endif
+
 " スワップファイルは使わない(ときどき面倒な警告が出るだけで役に立ったことがない)
 set noswapfile
 " " カーソルが何行目の何列目に置かれているかを表示する
