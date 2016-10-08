@@ -35,7 +35,7 @@ PATHを$HOME/binに通し，MANPATHに$HOME/share/manを加える。
 ```bash
 echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 echo 'export MANPATH=$HOME/share/man:$MANPATH' >> ~/.bashrc
-cp ~/share/nano/nanorc.nanorc .nanorc
+cp ~/share/nano/nanorc.nanorc ~/.nanorc
 ```
 
 json.nanorcでエラーが出るので削除
@@ -47,7 +47,7 @@ rm ~/share/nano/json.nanorc
 各言語のシンタックスを読み込ませる。
 
 ```bash
-echo 'include "~/share/nano/*.nanorc"' >> .nanorc
+echo 'include "~/share/nano/*.nanorc"' >> ~/.nanorc
 ```
 
 以上で設定完了。
@@ -90,7 +90,7 @@ man nanorc
 で色々と機能がある。
 
 ```bash
-nano ~.nanorc
+nano ~/.nanorc
 ```
 
 で.nanorcを編集できるので，最後に
