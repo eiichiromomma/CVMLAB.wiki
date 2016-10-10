@@ -35,6 +35,7 @@ PATHを$HOME/binに通し，MANPATHに$HOME/share/manを加える。
 ```bash
 echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 echo 'export MANPATH=$HOME/share/man:$MANPATH' >> ~/.bashrc
+source ~/.bashrc
 cp ~/share/nano/nanorc.nanorc ~/.nanorc
 ```
 
