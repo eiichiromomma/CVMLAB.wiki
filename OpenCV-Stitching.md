@@ -6,7 +6,7 @@ Pythonモジュールでは[[エラー|OpenCV 謎エラー]]が発生するの�
 
 1. 画像一覧をtuppleのimgsに取得(例ではbmpsディレクトリ内の全bmpファイル)
 2. createStitcherで作ったsを使ってs.stitchにimgsを渡す
-3. 帰りちは成否フラグと画像なのでリストで受け取るか分けて受け取る
+3. 返り値は成否フラグと画像なのでリストで受け取るか分けて受け取る
 
 ```Python
 import cv2
