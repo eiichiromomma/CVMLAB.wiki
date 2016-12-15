@@ -45,6 +45,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV Photron]]
 * [[OpenCV ROI]]
 * [[OpenCV SIFT_SURF]]
+* [[OpenCV Stitching]]
 * [[OpenCV SVM]]
 * [[OpenCV Skeletonization]]
 * [[OpenCV Split-Merge]]
