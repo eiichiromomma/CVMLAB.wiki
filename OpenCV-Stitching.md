@@ -1,5 +1,7 @@
 # ([[OpenCV]]) Stitching
 
+Pythonモジュールでは[[エラー|OpenCV 謎エラー]]が発生するのでモジュールの再コンパイルが必要になるケースが多い(ver.3.1)。
+
 ## Python
 
 1. 画像一覧をtuppleのimgsに取得(例ではbmpsディレクトリ内の全bmpファイル)
