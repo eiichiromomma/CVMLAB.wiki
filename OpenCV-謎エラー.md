@@ -7,7 +7,7 @@ opencv-3.1.0/modules/python/src2/cv2.cpp:163: error: (-215) The data should norm
 ```
 というエラーの対処法
 
-FlannBasedMatcherやらStitcherやらで上記のエラーが発生する。
+FlannBasedMatcherやら[[Stitcher|OpenCV Stitching]]やらで上記のエラーが発生する。
 
 ### 対処法
 
