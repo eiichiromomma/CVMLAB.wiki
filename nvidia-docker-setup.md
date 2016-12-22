@@ -46,7 +46,25 @@ nouveauの無効化
 ```bash
 cd /etc/modprobe.d/
 sudo vim blacklist-nouveau.conf
+```
+で中身を
+```
+blacklist nouveau
+blacklist lbm-nouveau
+options nouveau modeset=0
+alias nouveau off
+alias lbm-nouveau off
+```
+とする。
+```bash
 sudo vim blacklist-kms.conf
+```
+で中身を
+```
+options nouveau modeset=0
+```
+とする。
+```bash
 sudo update-initramfs -u
 ```
 
