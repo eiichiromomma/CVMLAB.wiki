@@ -71,6 +71,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[Kinect]]
 * [[MacOSX]]
 * [[MicroEnableIII]] CameraLink用フレームグラバーのSDKの利用
+* [[nvidia-docker]] GPUが楽に使えるDocker
 * [[Phidgets]] Phidgets Inc.の各種USBキットの利用について
 * [[RaspberryPi]] ラズパイ関連
 * [[SUSE]]
