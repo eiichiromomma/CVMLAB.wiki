@@ -76,6 +76,19 @@ sudo cp cuda/include/cudnn.h /usr/local/cuda/include/
 sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
 ```
 
+環境変数の設定
+
+```bash
+vim ~/.bashrc
+```
+で最後に
+
+```
+export PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:$PATH
+export LD_LIBRARY_PATH=/usr/local/nvidia/lib:/usr/local/nvidia/lib64
+```
+を追加する。
+
 CUDAのサンプルをビルドして動作確認
 ```bash
 cp -r /usr/local/cuda/samples ./
