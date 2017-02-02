@@ -58,7 +58,7 @@ SIFT, SURFはxfeatures2dに移動しコンストラクタもSURF()からSURF_cre
       x = np.ones(len(y))*i
       pt =  np.c_[x,y]
       pts = np.r_[pts, pt]
-  kp = cv2.KeyPoint_convert(pt.reshape(-1,1,2))
+  kp = cv2.KeyPoint_convert(pts.reshape(-1,1,2))
   # compute keypoints and descriptors
   kp_des = [surf.compute(x, kp) for x in X]
 ```  
