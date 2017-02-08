@@ -16,8 +16,8 @@ sh ./install.sh
 
 画面に''NeoBundle Scripts----から''End NeoBundle Scripts----で終わるスクリプトが表示されるので，自分の$HOME/.vimrcに貼り付ける。
 
-```
-$ vim
+```bash
+vim
 ```
 でVimを起動すると，上記のスクリプトにAdd or remove your Bundles hereと書かれた箇所のプラグインをインストールするか聞いてくるのでYとして，暫く待ってるとインストールが完了。
 
@@ -36,9 +36,9 @@ NeoBundle 'davidhalter/jedi-vim'
 
 を追記してvimを起動するとインストールするか聞いてくるのでY。一旦終了して
 
-```
-$ cd ~/.vim/bundle/jedi-vim
-$ git submodule update --init
+```bash
+cd ~/.vim/bundle/jedi-vim
+git submodule update --init
 ```
 
 で完了。PythonについてもC-n, C-pでimportしたパッケージの補完もしてくれるようになる。
