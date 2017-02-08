@@ -9,9 +9,9 @@
 ### 1. NeoBundle
 [配布サイト](https://github.com/Shougo/neobundle.vim)を参考に作業する (もうディスコンで[Dein](https://github.com/Shougo/dein.vim)に移るらしい)
 
-```
-$ curl https://raw.githubusercontent.com/Shougo/neobundle.vim/master/bin/install.sh > install.sh
-$ sh ./install.sh
+```bash
+curl https://raw.githubusercontent.com/Shougo/neobundle.vim/master/bin/install.sh > install.sh
+sh ./install.sh
 ```
 
 画面に''NeoBundle Scripts----から''End NeoBundle Scripts----で終わるスクリプトが表示されるので，自分の$HOME/.vimrcに貼り付ける。
