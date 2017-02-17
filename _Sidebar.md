@@ -31,6 +31,7 @@
 * [[MicroEnableIII]]
 * [[Mono]]
 * [[MSVC]]
+* [[nvidia-docker]]
 * [[ODE]]
 * [[OpenCV]]
 * [[OpenCVSharp]]
