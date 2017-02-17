@@ -159,6 +159,9 @@ HOST='172.17.0.2'
 
 あとはホスト側で http://localhost:8000 にアクセスすれば良い
 
+[[https://github.com/eiichiromomma/CVMLAB/blob/master/img/CSLAIER.png]]
+
+[[https://github.com/eiichiromomma/CVMLAB/blob/master/img/CSLAIER2.png]]
 ### 注意点
 
 データセットもフォルダのクラス名+その中の画像。という構成で使えるので便利だが，登録する際にPath指定で登録すると，CSLAIER上でデータセットをDeleteした時にそのPathごと削除されるので要注意。
