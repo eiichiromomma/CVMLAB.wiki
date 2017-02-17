@@ -1,0 +1,164 @@
+# ([[PCL]]) Docker
+
+Docker Hubを探せばあるがPCL環境の構築作業メモ
+
+## セットアップ
+
+### Mac版の罠(docker)
+
+#### -pオプション
+コンテナ内でsshdを起動してもホスト側からログインできない。(Linuxはできる)
+あらかじめポート転送の設定 -p 2022:22 (外向けport 2022コンテナport 22)が必要。これを忘れるとX転送が使えない。
+
+glxがどうにもならない対策として-p 5901:5901を指定してVNC接続する。
+
+ある程度進めてから誤りに気付いた場合にはdocker commitを使ってどうにかする(一番下参照)
+
+#### CPUとメモリ制限
+
+メニューに表示されるアイコンからPreferencesを選び，AdvancedでCPUとメモリを確保する必要がある。デフォルトだとCPU2個，メモリ2GBなのでビルドでコケる。
+makeで-j指定する数はこのCPU数が限界。
+
+### 続き
+
+とりあえずコンテナを作る。--security-opt seccomp=unconfinedオプションを付けないとgdbが動かない(セキュリティレベルを下げることになるので他の用途に使わない)
+
+#### dockerの場合
+```bash
+docker run -it --name ub_pcl --security-opt seccomp=unconfined -v$HOME/dockermount:/mnt ubuntu /bin/bash
+```
+#### macOSの場合
+
+```bash
+docker run -it --name ub_pcl --security-opt seccomp=unconfined -p 2022:22 -v$HOME/dockermount:/mnt ubuntu /bin/bash
+```
+
+#### nvidia-dockerの場合
+```bash
+nvidia-docker run -it --name ub_pcl --security-opt seccomp=unconfined -v$HOME/dockermount:/mnt nvidia/cuda /bin/bash
+```
+
+### コンテナでの作業
+```bash
+apt update
+apt install -y vim
+vim /etc/src/source.lst
+```
+として
+```
+:%s/\/arc/\/jp\.arc/g
+```
+で日本のサイトに振る。
+
+```bash
+apt update
+apt upgrade -y
+apt install -y zlib1g-dev libbz2-dev build-essential \
+libgl1-mesa-dev mesa-utils libglew-dev \
+libsdl2-dev libsdl2-image-dev libglm-dev \
+libfreetype6-dev aptitude git \
+libqt5opengl5-dev libvtk6-dev  libeigen3-doc \
+libeigen3-dev libflann-dev libqhull-dev \
+libqhull-doc libqwt5-qt4-dev libopenni2-dev \
+libopenni2-0 openni2-doc cmake \
+cmake-qt-gui cmake-curses-gui python-dev \
+python-sphinx python-sphinxcontrib-docbookrestapi \
+openssh-server libproj-dev libboost-all-dev \
+net-tools vnc4server xfce4 curl
+```
+
+### (オプション: boostを最新にしたかったら)boostを持ってきて手動でインストール
+
+```bash
+tar xvjf /mnt/boost_1_62_0.tar.bz2
+cd boost_1_62_0
+./bootstrap.sh
+./b2 install
+```
+
+### Eigen3.2のインストール
+
+Eigen3.3由来のバグでfeaturesの一部でコケる。computeするタイミングをデバッガで追ってみてEigen周りで
+```
+AssignEvaluator.h:xxx
+```
+なメッセージが出てきたら当たり。Ubuntu 14.xでは発生せずEigen3.3なUbuntu 16.xで発生する。その問題を踏んでしまった場合にはソースからのビルドが必要。
+
+
+### pclのソースからビルド
+
+```bash
+cd /tmp
+git clone https://github.com/PointCloudLibrary/pcl.git
+cd pcl
+mkdir build
+cd build
+ccmake ..
+```
+
+適当にオプションをオンにする。Eigenの場所は[t]で詳細を表示すると出てくる。
+[[nvidia-docker]]だとCUDAも使えるようになる。
+
+```bash
+make -j8
+make install
+```
+
+## 運用
+
+コンテナ上で
+```bash
+ifconfig
+```
+か，ホスト側で
+```bash
+docker inspect (ContainerID)
+```
+でIPを控えておく。コンテナ上でsshdを起動
+
+```bash
+service ssh start
+```
+
+ユーザを作成
+```bash
+adduser (USERNAME)
+```
+
+ホスト側から-Yオプション付きのssh接続でウィンドウも開く(WindowsだとXサーバが必要)
+```bash
+ssh -Y (USERNAME)@(IP)
+```
+
+port転送した場合は
+```bash
+ssh -Y -p 2022 localhost
+```
+で接続できる。
+
+### vncserverの場合
+
+```bash
+vncserver
+```
+
+でホスト側で
+```
+localhost:5901
+```
+を指定すれば良い。
+
+## docker commitで後付けマウント・ポート転送
+
+現在のコンテナの状態をcommitでイメージ化して，それをコンテナにする。当然容量を食うので注意
+
+```bash
+docker commit [-m "(説明)"] (ContainerID) (NewImageName)
+docker images
+```
+
+commitをやると結構時間がかかる。その後でimagesでNewImageNameが並ぶか確認し，成功してたらコンテナはdocker rmで消して良い(怖いなら後で)。あとは新しいイメージでrunする。
+
+```bash
+docker run -it --name ub_pcl -p 2022:22 -v$HOME/dockermount:/mnt (NewImageName) /bin/bash
+```
