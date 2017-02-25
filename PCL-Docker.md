@@ -57,7 +57,7 @@ apt install -y zlib1g-dev libbz2-dev build-essential \
 libgl1-mesa-dev mesa-utils libglew-dev \
 libsdl2-dev libsdl2-image-dev libglm-dev \
 libfreetype6-dev aptitude git \
-libqt5opengl5-dev libvtk6-dev  libeigen3-doc \
+libqt5opengl5-dev libvtk6-dev libvtk6-qt-dev libeigen3-doc \
 libeigen3-dev libflann-dev libqhull-dev \
 libqhull-doc libqwt5-qt4-dev libopenni2-dev \
 libopenni2-0 openni2-doc cmake \
