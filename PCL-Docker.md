@@ -57,7 +57,7 @@ apt install -y zlib1g-dev libbz2-dev build-essential \
 libgl1-mesa-dev mesa-utils libglew-dev \
 libsdl2-dev libsdl2-image-dev libglm-dev \
 libfreetype6-dev aptitude git \
-libqt5opengl5-dev libvtk6-dev libvtk6-qt-dev libeigen3-doc \
+libqt5opengl5-dev libvtk5-dev libvtk5.8-qt4 libeigen3-doc \
 libeigen3-dev libflann-dev libqhull-dev \
 libqhull-doc libqwt5-qt4-dev libopenni2-dev \
 libopenni2-0 openni2-doc cmake \
@@ -65,6 +65,13 @@ cmake-qt-gui cmake-curses-gui python-dev \
 python-sphinx python-sphinxcontrib-docbookrestapi \
 openssh-server libproj-dev libboost-all-dev \
 net-tools vnc4server xfce4 curl
+```
+
+※VTKは5じゃないとQtが使えない。正しく指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
+
+```
+ QVTK_INCLUDE_DIR                 /usr/include/vtk-5.8                                                                                                          
+ QVTK_LIBRARY                     /usr/lib/libQVTK.so.5.8
 ```
 
 ### (オプション: boostを最新にしたかったら)boostを持ってきて手動でインストール
