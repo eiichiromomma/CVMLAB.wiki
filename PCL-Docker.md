@@ -67,12 +67,14 @@ openssh-server libproj-dev libboost-all-dev \
 net-tools vnc4server xfce4 curl
 ```
 
-※VTKは5じゃないとQtが使えない。正しく指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
+※VTKは5.8だとTutorialのQtが使えそうな感じがする。指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
 
 ```
  QVTK_INCLUDE_DIR                 /usr/include/vtk-5.8                                                                                                          
  QVTK_LIBRARY                     /usr/lib/libQVTK.so.5.8
 ```
+
+※ Tutorialの内容を諦めてQGLWidgetの方を使うのならlibvtk6.xで良さそう。
 
 ### (オプション: boostを最新にしたかったら)boostを持ってきて手動でインストール
 
