@@ -105,7 +105,7 @@ qttools5-dev qttools5-private-dev qtxmlpatterns5-dev-tools qtsystems5-dev qtquic
 mkdir VTK-7.x.x/build
 cd VTK-7.x.x/build
 ccmake ..
-``
+```
 
 でVTK_Group_QtをON、VTK_QT_VERSIONを5、VTK_RENDERING_BACKENDをOpenGLにしてConfigure->Generate
 
