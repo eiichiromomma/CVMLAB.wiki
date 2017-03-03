@@ -50,6 +50,8 @@ vim /etc/src/source.lst
 ```
 で日本のサイトに振る。
 
+#### Qt4のQVTKを使う場合
+
 ```bash
 apt update
 apt upgrade -y
@@ -67,14 +69,56 @@ openssh-server libproj-dev libboost-all-dev \
 net-tools vnc4server xfce4 curl
 ```
 
-※VTKは5.8だとTutorialのQtが使えそうな感じがする。指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
+※VTKは5.8だとTutorialのQtが使える。指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
 
 ```
  QVTK_INCLUDE_DIR                 /usr/include/vtk-5.8                                                                                                          
  QVTK_LIBRARY                     /usr/lib/libQVTK.so.5.8
 ```
 
-※ Tutorialの内容を諦めてQGLWidgetの方を使うのならlibvtk6.xで良さそう。
+#### Qt5+VTK(要ビルド)
+
+[UnaNancyOwen氏のサイト](http://unanancyowen.com/pcl-with-qt/)の方法を使うとQt5だけでTutorialのQVTKが使えるようになる。
+
+```bash
+apt update
+apt upgrade -y
+apt install -y zlib1g-dev libbz2-dev build-essential \
+libgl1-mesa-dev mesa-utils libglew-dev \
+libsdl2-dev libsdl2-image-dev libglm-dev \
+libfreetype6-dev aptitude git \
+libqt5opengl5-dev  libeigen3-doc \
+libeigen3-dev libflann-dev libqhull-dev \
+libqhull-doc libopenni2-dev \
+libopenni2-0 openni2-doc cmake \
+cmake-qt-gui cmake-curses-gui python-dev \
+python-sphinx python-sphinxcontrib-docbookrestapi \
+openssh-server libproj-dev libboost-all-dev \
+net-tools vnc4server xfce4 curl \
+libqt5x11extras5-dev  libqt5designercomponents5 qttools5-dev-tools \
+qttools5-dev qttools5-private-dev qtxmlpatterns5-dev-tools qtsystems5-dev qtquick1-5-dev
+```
+
+[Kitwareのサイト](http://www.vtk.org/download/)からVTK7.xのソースを持ってきて展開し、
+
+```bash
+mkdir VTK-7.x.x/build
+cd VTK-7.x.x/build
+ccmake ..
+``
+
+でVTK_Group_QtをON、VTK_QT_VERSIONを5、VTK_RENDERING_BACKENDをOpenGLにしてConfigure->Generate
+
+```bash
+make -j8
+make install
+```
+
+で下のPCLのビルドへ。QVTK_INCLUDE_DIRが/usr/local/include/vtk-7.x、QVTK_LIBRARYが/usr/local/plugins/designer/libQVTKWidgetPlugin.soに、VTK_DIRが/usrlocal/lib/cmake/vtk-7.1になる。
+
+#### 確認
+[qt_visualizerのサンプル](https://github.com/UnaNancyOwen/qt_visualizer)をcloneしてcmakeしてmakeすると確認できる。
+CMakeLists.txtのCMakeのバージョン指定を消さないとエラーになる(UbuntuのCMakeはバージョンが古い)。
 
 ### (オプション: boostを最新にしたかったら)boostを持ってきて手動でインストール
 
