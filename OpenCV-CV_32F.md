@@ -1,4 +1,4 @@
-# (OpenCV) CV_32F
+# ([[OpenCV]]) CV_32F
 CV_32Fで定義されるfloat画像の表示について
 
 ## 表示される画素値
