@@ -17,15 +17,18 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 
 
 ##  OpenCV cheatsheet
-*  [OpenCV cheatsheet](http://docs.opencv.org/trunk/opencv_cheatsheet.pdf)
+*  [OpenCV cheatsheet](http://docs.opencv.org/3.0-last-rst/opencv_cheatsheet.pdf)
 
 2.xのC++ I/Fの操作はだいたいこれで分かる。
 
-# Table of Contents
+## Pythonの記述もあるコンテンツ
+
 * [[OpenCV 16bitImage]]
+* [[OpenCV CV_32F]]
+
+## Table of Contents
 * [[OpenCV ARTRAY-SDK]]
 * [[OpenCV C++_CLR]]
-* [[OpenCV CV_32F]]
 * [[OpenCV CvCalibFilter]]
 * [[OpenCV CvHistogram]]
 * [[OpenCV CvPoint]]
