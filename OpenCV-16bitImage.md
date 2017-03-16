@@ -33,6 +33,26 @@ IrfanViewなどで画像情報を確認すると16Bitになっている事が分
 
 ※↑の画像は8Bitに階調を落としてある
 
+### Python
+
+```Python
+import cv2
+import numpy as np
+
+src = np.array([[c * r for c in range(256)] for r in range(256)], dtype=np.uint16)
+cv2.imshow('src', src)
+cv2.waitKey(0)
+cv2.imwrite('16pngtest.png', src)
+
+src2 = cv2.imread('16pngtest.png', cv2.IMREAD_ANYDEPTH | cv2.IMREAD_ANYCOLOR)
+src2 = cv2.flip(src2, 1)
+cv2.imshow('src2', src2)
+cv2.waitKey(0)
+print(src[:, 255])
+print("Depth: ", src.dtype)
+```
+
+### 旧C I/F
 ```C++
     #include <cv.h>
     #include <highgui.h>
