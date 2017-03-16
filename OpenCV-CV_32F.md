@@ -10,6 +10,19 @@ CV_32Fで定義されるfloat画像の表示について
 
 ## サンプルソース
 
+```Python
+import cv2
+import numpy as np
+
+srcimage = np.array([[r for c in range(50)] for r in range(400)], dtype=np.float32)
+srcimage -= 200.0
+srcimage /= 100.0
+cv2.imshow('src', srcimage)
+cv2.waitKey(0)
+
+```
+
+```C++
     /*
      * show32F.cpp
      *
@@ -35,7 +48,7 @@ CV_32Fで定義されるfloat画像の表示について
       waitKey(0);
       return 0;
     }
-
+```
 ## 結果
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/32fImg.png)
