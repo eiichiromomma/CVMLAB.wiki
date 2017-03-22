@@ -93,3 +93,27 @@ set (CMAKE_EXPORT_COMPILE_COMMANDS ON)
 ```
 
 を書いてからcmakeすると、ビルドオプションを書き出してくれる。YouCompleteMeはそれを勝手に使ってくれる。
+
+## .vimrcに加えたオプション
+
+最初のはjedi-vimを使うため。次がC++でusing namespaceでも補完できるようにする設定。最後はビルドオプションが不定のときの振舞。
+
+```vim
+let g:ycm_filetype_specific_completion_to_disable = {
+    \ 'python': 1
+    \}
+let g:ycm_semantic_triggers =  {
+  \   'c' : ['->', '.','re![_a-zA-z0-9]'],
+  \   'objc' : ['->', '.', 're!\[[_a-zA-Z]+\w*\s', 're!^\s*[^\W\d]\w*\s',
+  \             're!\[.*\]\s'],
+  \   'ocaml' : ['.', '#'],
+  \   'cpp,objcpp' : ['->', '.', '::','re![_a-zA-Z0-9]'],
+  \   'perl' : ['->'],
+  \   'php' : ['->', '::'],
+  \   'cs,java,javascript,typescript,d,python,perl6,scala,vb,elixir,go' : ['.'],
+  \   'ruby' : ['.', '::'],
+  \   'lua' : ['.', ':'],
+  \   'erlang' : [':'],
+  \ }
+let g:ycm_confirm_extra_conf = 0
+```
