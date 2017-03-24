@@ -208,10 +208,11 @@ L135 = np.array(
 -1,-1, 0, 2, 0,
 0,-1,-1, 0, 2], np.float32).reshape(5,5)
 
-img1 = cv2.imread('OpenCVKasvandTest.png)', cv2.IMREAD_GRAYSCALE)
+
+img1 = cv2.imread('sandbox/lena.jpg', cv2.IMREAD_GRAYSCALE)
 cv2.imshow('Src',img1)
 th, img2 = cv2.threshold(img1, 128, 255, cv2.THRESH_BINARY)
-dimage = cv2.distanceTransform(img2, cv2.cv.CV_DIST_L2,5)
+dimage = cv2.distanceTransform(img2, cv2.DIST_L2,5)
 dimage = dimage/dimage.max()
 cv2.imshow('dist',dimage)
 R00 = cv2.filter2D(dimage, cv2.CV_32F, L0)
@@ -219,6 +220,68 @@ R45 = cv2.filter2D(dimage, cv2.CV_32F, L45)
 R90 = cv2.filter2D(dimage, cv2.CV_32F, L90)
 R135= cv2.filter2D(dimage, cv2.CV_32F, L135)
 cv2.imshow('Result', R00+R45+R90+R135)
+#MultiView
+canvas = np.zeros([x*2 for x in img1.shape], dtype=np.float32 )
+canvas[0:int(canvas.shape[0]/2), 0:int(canvas.shape[1]/2)] = img1/255.0
+canvas[0:int(canvas.shape[0]/2), int(canvas.shape[1]/2):] = img2/255.0
+canvas[int(canvas.shape[0]/2):, 0:int(canvas.shape[1]/2)] = dimage
+canvas[int(canvas.shape[0]/2):, int(canvas.shape[1]/2):] = R00+R45+R90+R135
+cv2.imshow('multi',canvas)
 cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
+### 動画像の場合 (Python)
+特にやることは変わらない
+
+```Python
+import cv2
+import numpy as np
+
+L0 = np.array(
+[-1,-1,-1,-1,-1,
+0, 0, 0, 0, 0,
+2, 2, 2, 2, 2,
+0, 0, 0, 0, 0,
+-1,-1,-1,-1,-1], np.float32).reshape(5,5)
+L45 = np.array(
+[0,-1,-1, 0, 2,
+-1,-1, 0, 2, 0,
+-1, 0, 2, 0,-1,
+0, 2, 0,-1,-1,
+2, 0,-1,-1, 0], np.float32).reshape(5,5)
+L90 = np.array(
+[-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1], np.float32).reshape(5,5)
+L135 = np.array(
+[ 2, 0,-1,-1, 0,
+0, 2, 0,-1,-1,
+-1, 0, 2, 0,-1,
+-1,-1, 0, 2, 0,
+0,-1,-1, 0, 2], np.float32).reshape(5,5)
+
+cap = cv2.VideoCapture(0)
+key = 0
+while key!=27:
+    t, img1 = cap.read()
+    img1 = cv2.cvtColor(img1, cv2.COLOR_BGR2GRAY)
+    th, img2 = cv2.threshold(img1, 128, 255, cv2.THRESH_BINARY)
+    dimage = cv2.distanceTransform(img2, cv2.DIST_L2,5)
+    dimage = dimage/dimage.max()
+    R00 = cv2.filter2D(dimage, cv2.CV_32F, L0)
+    R45 = cv2.filter2D(dimage, cv2.CV_32F, L45)
+    R90 = cv2.filter2D(dimage, cv2.CV_32F, L90)
+    R135= cv2.filter2D(dimage, cv2.CV_32F, L135)
+    #MultiView
+    canvas = np.zeros([x*2 for x in img1.shape], dtype=np.float32 )
+    canvas[0:int(canvas.shape[0]/2), 0:int(canvas.shape[1]/2)] = img1/255.0
+    canvas[0:int(canvas.shape[0]/2), int(canvas.shape[1]/2):] = img2/255.0
+    canvas[int(canvas.shape[0]/2):, 0:int(canvas.shape[1]/2)] = dimage
+    canvas[int(canvas.shape[0]/2):, int(canvas.shape[1]/2):] = R00+R45+R90+R135
+    cv2.imshow('multi',canvas)
+    key = cv2.waitKey(10)
 cv2.destroyAllWindows()
 ```
