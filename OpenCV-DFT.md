@@ -9,101 +9,101 @@ cv::dft, cvDFTを使った2次元フーリエ。簡単に出来るかと思っ�
 
 ##    cv::dft の使用例(OpenCV 2.xのサンプル説明)
 ```C++
-      #include "opencv2/core/core.hpp"
-      #include "opencv2/imgproc/imgproc.hpp"
-      #include "opencv2/highgui/highgui.hpp"
+#include "opencv2/core/core.hpp"
+#include "opencv2/imgproc/imgproc.hpp"
+#include "opencv2/highgui/highgui.hpp"
 
-      #include <stdio.h>
+#include <stdio.h>
 
-      using namespace cv;
-      using namespace std;
+using namespace cv;
+using namespace std;
 
-      static void help()
-      {
-          printf("\nThis program demonstrated the use of the discrete Fourier transform (dft)\n"
-                 "The dft of an image is taken and it's power spectrum is displayed.\n"
-                 "Usage:\n"
-                  "./dft [image_name -- default lena.jpg)]\n");
-      }
+static void help()
+{
+    printf("\nThis program demonstrated the use of the discrete Fourier transform (dft)\n"
+           "The dft of an image is taken and it's power spectrum is displayed.\n"
+           "Usage:\n"
+            "./dft [image_name -- default lena.jpg)]\n");
+}
 
-      const char* keys =
-      {
-          "{1| |lena.jpg)|input image file}"
-      };
+const char* keys =
+{
+    "{1| |lena.jpg)|input image file}"
+};
 
-      int main(int argc, const char ** argv)
-      {
-          help();
-          CommandLineParser parser(argc, argv, keys);
-          string filename = parser.get<string>("1");
+int main(int argc, const char ** argv)
+{
+    help();
+    CommandLineParser parser(argc, argv, keys);
+    string filename = parser.get<string>("1");
 
-          //画像をグレースケールで読み込む+エラー処理
-          Mat img = imread(filename.c_str(), CV_LOAD_IMAGE_GRAYSCALE);
-          if( img.empty() )
-          {
-              help();
-              printf("Cannot read image file: %s\n", filename.c_str());
-              return -1;
-          }
-          //DFTに最適なサイズを取得
-          int M = getOptimalDFTSize( img.rows );
-          int N = getOptimalDFTSize( img.cols );
-          //最適なサイズはimgより大きいので周辺を0で埋めたMatを作成
-          Mat padded;
-          copyMakeBorder(img, padded, 0, M - img.rows, 0, N - img.cols, BORDER_CONSTANT, Scalar::all(0));
-          //複素数画像(実部チャネルと虚部チャネルの2チャネル)の準備
-          Mat planes[] = {Mat_<float>(padded), Mat::zeros(padded.size(), CV_32F)};
-          //2枚のMatをmergeしてcomplexImgへ収める
-          Mat complexImg;
-          merge(planes, 2, complexImg);
-          //DFT処理
-          dft(complexImg, complexImg);
+    //画像をグレースケールで読み込む+エラー処理
+    Mat img = imread(filename.c_str(), CV_LOAD_IMAGE_GRAYSCALE);
+    if( img.empty() )
+    {
+        help();
+        printf("Cannot read image file: %s\n", filename.c_str());
+        return -1;
+    }
+    //DFTに最適なサイズを取得
+    int M = getOptimalDFTSize( img.rows );
+    int N = getOptimalDFTSize( img.cols );
+    //最適なサイズはimgより大きいので周辺を0で埋めたMatを作成
+    Mat padded;
+    copyMakeBorder(img, padded, 0, M - img.rows, 0, N - img.cols, BORDER_CONSTANT, Scalar::all(0));
+    //複素数画像(実部チャネルと虚部チャネルの2チャネル)の準備
+    Mat planes[] = {Mat_<float>(padded), Mat::zeros(padded.size(), CV_32F)};
+    //2枚のMatをmergeしてcomplexImgへ収める
+    Mat complexImg;
+    merge(planes, 2, complexImg);
+    //DFT処理
+    dft(complexImg, complexImg);
 
-          // DFTの結果は値の幅が大きいのでlogにするが，値が0だとエラーになるので全体に1を加えてから
-          // DFTの結果は√((実部)^2+(虚部)^2) とする
-          // compute log(1 + sqrt(Re(DFT(img))**2 + Im(DFT(img))**2))
-          split(complexImg, planes);
-          //要素を2乗したものをplanes[0]に上書きで収める
-          magnitude(planes[0], planes[1], planes[0]);
-          Mat mag = planes[0];
-          // 1足してlog
-          mag += Scalar::all(1);
-          log(mag, mag);
+    // DFTの結果は値の幅が大きいのでlogにするが，値が0だとエラーになるので全体に1を加えてから
+    // DFTの結果は√((実部)^2+(虚部)^2) とする
+    // compute log(1 + sqrt(Re(DFT(img))**2 + Im(DFT(img))**2))
+    split(complexImg, planes);
+    //要素を2乗したものをplanes[0]に上書きで収める
+    magnitude(planes[0], planes[1], planes[0]);
+    Mat mag = planes[0];
+    // 1足してlog
+    mag += Scalar::all(1);
+    log(mag, mag);
 
-          // crop the spectrum, if it has an odd number of rows or columns
-          // 大きさが奇数の場合削る
-          mag = mag(Rect(0, 0, mag.cols & -2, mag.rows & -2));
+    // crop the spectrum, if it has an odd number of rows or columns
+    // 大きさが奇数の場合削る
+    mag = mag(Rect(0, 0, mag.cols & -2, mag.rows & -2));
 
-          int cx = mag.cols/2;
-          int cy = mag.rows/2;
+    int cx = mag.cols/2;
+    int cy = mag.rows/2;
 
-          // rearrange the quadrants of Fourier image
-          // so that the origin is at the image center
-          //低周波が四隅になっているので入れ替えて中心を直流に
-          // MATLABならfftshiftで済むが
-          // OpenCVの場合はMatにRectを指定してROI(Region of Interest)
-          // をq0-3の4つ作成し入れ替える
-          Mat tmp;
-          Mat q0(mag, Rect(0, 0, cx, cy));
-          Mat q1(mag, Rect(cx, 0, cx, cy));
-          Mat q2(mag, Rect(0, cy, cx, cy));
-          Mat q3(mag, Rect(cx, cy, cx, cy));
+    // rearrange the quadrants of Fourier image
+    // so that the origin is at the image center
+    //低周波が四隅になっているので入れ替えて中心を直流に
+    // MATLABならfftshiftで済むが
+    // OpenCVの場合はMatにRectを指定してROI(Region of Interest)
+    // をq0-3の4つ作成し入れ替える
+    Mat tmp;
+    Mat q0(mag, Rect(0, 0, cx, cy));
+    Mat q1(mag, Rect(cx, 0, cx, cy));
+    Mat q2(mag, Rect(0, cy, cx, cy));
+    Mat q3(mag, Rect(cx, cy, cx, cy));
 
-          q0.copyTo(tmp);
-          q3.copyTo(q0);
-          tmp.copyTo(q3);
+    q0.copyTo(tmp);
+    q3.copyTo(q0);
+    tmp.copyTo(q3);
 
-          q1.copyTo(tmp);
-          q2.copyTo(q1);
-          tmp.copyTo(q2);
+    q1.copyTo(tmp);
+    q2.copyTo(q1);
+    tmp.copyTo(q2);
 
-          //最小最大を0-1に割当てるよう正規化
-          normalize(mag, mag, 0, 1, CV_MINMAX);
+    //最小最大を0-1に割当てるよう正規化
+    normalize(mag, mag, 0, 1, CV_MINMAX);
 
-          imshow("spectrum magnitude", mag);
-          waitKey();
-          return 0;
-      }
+    imshow("spectrum magnitude", mag);
+    waitKey();
+    return 0;
+}
 ```
 
 ## Python cv2
@@ -116,41 +116,41 @@ C++のサンプルのdft.cppを基に作成
 
 ### ソース
 ```Python
-      #!/usr/bin/env python
-      # -*- coding: utf-8 -*-
-      # dft.py
-      # 2011/8/29 ScyPyを使った方が速そうだが samples/cpp/dft.cpp に似せて作成
-      # Eiichiro Momma
-      import cv2 as cv
-      import numpy as np
-      #今のところcv２ではMatはndarrayそのもの
-      if __name__ == '__main__':
-          img = cv.imread("cos2img.jpg)",0)
-          M = cv.getOptimalDFTSize(img.shape[0])
-          N = cv.getOptimalDFTSize(img.shape[1])
-          padded = np.zeros([M, N], dtype=float)
-          complexImg = np.zeros([M, N, 2], dtype=float)
-          #copyMakeBorderは無駄にややこしいので使わない
-          complexImg[ (M-img.shape[0])/2: (M-img.shape[0])/2+img.shape[0], \
-                  (N-img.shape[1])/2: (N-img.shape[1])/2+img.shape[1], 0 ] = img/255.0
-          cv.dft(complexImg, complexImg)
-          #planesに分ける作業は不要
-          padded = cv.magnitude(complexImg[:,:,0], complexImg[:,:,1])
-          padded = cv.log(padded+1)
-          padded = padded[0:padded.shape[0] & -2, 0:padded.shape[1] & -2]
-          cv.normalize(padded, padded, 0, 1, cv.NORM_MINMAX)
-          #象限の入れ替え。恐らくもっとエレガントなやり方がある
-          cr = padded.shape[0]/2
-          cc = padded.shape[1]/2
-          tmp = padded[0:cr, 0:cc].copy()
-          padded[0:cr, 0:cc] = padded[cr: cr*2, cc: cc*2].copy()
-          padded[cr: cr*2, cc: cc*2] = tmp.copy()
-          tmp = padded[0:cr, cc: cc*2].copy()
-          padded[0:cr, cc: cc*2] = padded[cr: cr*2, 0: cc].copy()
-          padded[cr: cr*2, 0:cc] = tmp.copy()
-          cv.imshow("org", img)
-          cv.imshow("DFT",padded)
-          cv.waitKey(0)
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+# dft.py
+# 2011/8/29 ScyPyを使った方が速そうだが samples/cpp/dft.cpp に似せて作成
+# Eiichiro Momma
+import cv2 as cv
+import numpy as np
+#今のところcv２ではMatはndarrayそのもの
+if __name__ == '__main__':
+    img = cv.imread("cos2img.jpg)",0)
+    M = cv.getOptimalDFTSize(img.shape[0])
+    N = cv.getOptimalDFTSize(img.shape[1])
+    padded = np.zeros([M, N], dtype=float)
+    complexImg = np.zeros([M, N, 2], dtype=float)
+    #copyMakeBorderは無駄にややこしいので使わない
+    complexImg[ (M-img.shape[0])/2: (M-img.shape[0])/2+img.shape[0], \
+            (N-img.shape[1])/2: (N-img.shape[1])/2+img.shape[1], 0 ] = img/255.0
+    cv.dft(complexImg, complexImg)
+    #planesに分ける作業は不要
+    padded = cv.magnitude(complexImg[:,:,0], complexImg[:,:,1])
+    padded = cv.log(padded+1)
+    padded = padded[0:padded.shape[0] & -2, 0:padded.shape[1] & -2]
+    cv.normalize(padded, padded, 0, 1, cv.NORM_MINMAX)
+    #象限の入れ替え。恐らくもっとエレガントなやり方がある
+    cr = padded.shape[0]/2
+    cc = padded.shape[1]/2
+    tmp = padded[0:cr, 0:cc].copy()
+    padded[0:cr, 0:cc] = padded[cr: cr*2, cc: cc*2].copy()
+    padded[cr: cr*2, cc: cc*2] = tmp.copy()
+    tmp = padded[0:cr, cc: cc*2].copy()
+    padded[0:cr, cc: cc*2] = padded[cr: cr*2, 0: cc].copy()
+    padded[cr: cr*2, 0:cc] = tmp.copy()
+    cv.imshow("org", img)
+    cv.imshow("DFT",padded)
+    cv.waitKey(0)
 ```          
 ### 結果
 [[OpenCV 窓関数]]から流用
