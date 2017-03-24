@@ -1,4 +1,4 @@
-# ([[Python]]) OpenCV
+# ([[Python]]) OpenCV旧情報
 
 PythonでOpenCV
 
@@ -64,38 +64,6 @@ IPythonを使っている場合、
 
 .pyファイルは頭からドバーっと書いても問題無く動くものの、見易さが著しく低下する。
 実行させるコードの領域を明確にする方が良い。
-
-### main関数
-
-```Python
-    if __name__ == '__main__':
-      処理
-```
-
-のように書く。グローバルに実行される領域については内部変数として__name__に"__main__"が与えられるらしい。
-
-### PyScripter推奨のmain関数
-更にCっぽく書く場合
-
-
-```Python
-    def main():
-        処理
-    if __name__ == '__main__':
-        main()
-```
-
-処理はmain()関数に書き、最後に下記でmainを呼び出す。
-
-```Python
-    if __name__ == '__main__':
-        main()
-```
-
-### コマンドラインオプション
-
-[[Python/argv]]と[[Python/PyScripter]] を参照
-
 
 ## 旧情報
 ### インストール
