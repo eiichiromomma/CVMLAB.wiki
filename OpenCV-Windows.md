@@ -39,6 +39,7 @@ OpenCV-2.3.1-win-superpack.exeを[配布元](http://sourceforge.net/projects/ope
 ドキュメントやsampleは必須ではないが参考にすることが多い
 
 ####フォルダ構成
+```
     opencv
     ├─3rdparty #リビルド用
     ├─android #Androidプラットフォーム用ファイル
@@ -100,7 +101,7 @@ OpenCV-2.3.1-win-superpack.exeを[配布元](http://sourceforge.net/projects/ope
     ├─include #リビルド用ヘッダ
     ├─modules #リビルド用ソース
     └─samples #各環境、言語でのサンプル(推奨)
-
+```
 ####PATHの設定
 コントロールパネルのシステムの詳細設定から環境変数の設定を開きPATHにc:\local\binを追加する。
 
