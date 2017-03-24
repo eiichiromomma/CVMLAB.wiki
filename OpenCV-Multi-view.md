@@ -180,45 +180,45 @@ C++ APIではROIをReleaseする必要が無いので，ROIを複数設定する
 最後は適当
 
 ```Python
-      import cv2
-      import numpy as np
-      
-      L0 = np.array(
-      [-1,-1,-1,-1,-1,
-      0, 0, 0, 0, 0,
-      2, 2, 2, 2, 2,
-      0, 0, 0, 0, 0,
-      -1,-1,-1,-1,-1], np.float32).reshape(5,5)
-      L45 = np.array(
-      [0,-1,-1, 0, 2,
-      -1,-1, 0, 2, 0,
-      -1, 0, 2, 0,-1,
-      0, 2, 0,-1,-1,
-      2, 0,-1,-1, 0], np.float32).reshape(5,5)
-      L90 = np.array(
-      [-1, 0, 2, 0,-1,
-      -1, 0, 2, 0,-1,
-      -1, 0, 2, 0,-1,
-      -1, 0, 2, 0,-1,
-      -1, 0, 2, 0,-1], np.float32).reshape(5,5)
-      L135 = np.array(
-      [ 2, 0,-1,-1, 0,
-      0, 2, 0,-1,-1,
-      -1, 0, 2, 0,-1,
-      -1,-1, 0, 2, 0,
-      0,-1,-1, 0, 2], np.float32).reshape(5,5)
-      
-      img1 = cv2.imread('OpenCVKasvandTest.png)', cv2.IMREAD_GRAYSCALE)
-      cv2.imshow('Src',img1)
-      th, img2 = cv2.threshold(img1, 128, 255, cv2.THRESH_BINARY)
-      dimage = cv2.distanceTransform(img2, cv2.cv.CV_DIST_L2,5)
-      dimage = dimage/dimage.max()
-      cv2.imshow('dist',dimage)
-      R00 = cv2.filter2D(dimage, cv2.CV_32F, L0)
-      R45 = cv2.filter2D(dimage, cv2.CV_32F, L45)
-      R90 = cv2.filter2D(dimage, cv2.CV_32F, L90)
-      R135= cv2.filter2D(dimage, cv2.CV_32F, L135)
-      cv2.imshow('Result', R00+R45+R90+R135)
-      cv2.waitKey(0)
-      cv2.destroyAllWindows()
+import cv2
+import numpy as np
+
+L0 = np.array(
+[-1,-1,-1,-1,-1,
+0, 0, 0, 0, 0,
+2, 2, 2, 2, 2,
+0, 0, 0, 0, 0,
+-1,-1,-1,-1,-1], np.float32).reshape(5,5)
+L45 = np.array(
+[0,-1,-1, 0, 2,
+-1,-1, 0, 2, 0,
+-1, 0, 2, 0,-1,
+0, 2, 0,-1,-1,
+2, 0,-1,-1, 0], np.float32).reshape(5,5)
+L90 = np.array(
+[-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1,
+-1, 0, 2, 0,-1], np.float32).reshape(5,5)
+L135 = np.array(
+[ 2, 0,-1,-1, 0,
+0, 2, 0,-1,-1,
+-1, 0, 2, 0,-1,
+-1,-1, 0, 2, 0,
+0,-1,-1, 0, 2], np.float32).reshape(5,5)
+
+img1 = cv2.imread('OpenCVKasvandTest.png)', cv2.IMREAD_GRAYSCALE)
+cv2.imshow('Src',img1)
+th, img2 = cv2.threshold(img1, 128, 255, cv2.THRESH_BINARY)
+dimage = cv2.distanceTransform(img2, cv2.cv.CV_DIST_L2,5)
+dimage = dimage/dimage.max()
+cv2.imshow('dist',dimage)
+R00 = cv2.filter2D(dimage, cv2.CV_32F, L0)
+R45 = cv2.filter2D(dimage, cv2.CV_32F, L45)
+R90 = cv2.filter2D(dimage, cv2.CV_32F, L90)
+R135= cv2.filter2D(dimage, cv2.CV_32F, L135)
+cv2.imshow('Result', R00+R45+R90+R135)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
 ```
