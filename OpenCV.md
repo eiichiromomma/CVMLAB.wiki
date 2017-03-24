@@ -38,10 +38,8 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV 教材]]
 * [[OpenCV 謎エラー]]
 
-## Table of Contents
+## C++関係
 * [[OpenCV Labeling]]
-* [[OpenCV OpticalFlow]]
-* [[OpenCV Photron]]
 * [[OpenCV Split-Merge]]
 * [[OpenCV Xcode]]
 * [[OpenCV saturate_cast]]
@@ -59,6 +57,8 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV GLCM]]
 * [[OpenCV OpenMP]]
 * [[OpenCV OpenCVBlobsLib]]
+* [[OpenCV OpticalFlow]]
+* [[OpenCV Photron]]
 * [[OpenCV SIFT_SURF]]
 * [[OpenCV SVM]]
 * [[OpenCV Windows]]
