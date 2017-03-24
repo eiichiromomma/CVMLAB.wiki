@@ -16,6 +16,55 @@ cvThresholdの練習用。
 ## ソース
 結構適当
 
+### Python
+```Python
+#グレースケール
+import numpy as np
+import cv2
+xpos = 10 + np.linspace(0, 560, 16, dtype=np.uint16)
+ypos = 20 + np.linspace(0, 320, 16, dtype=np.uint16)
+src = np.zeros((350, 610), dtype=np.uint8)
+for r in range(16):
+    for c in range(16):
+        src = cv2.putText(src, str(c+r*16), (xpos[c], ypos[r]), cv2.FONT_HERSHEY_PLAIN,
+                          1, c+r*16, 1, cv2.LINE_8)
+cv2.imshow('test', src)
+cv2.waitKey(0)
+cv2.imwrite('numImg.png', src)
+```
+カラー
+```Python
+#カラー
+import numpy as np
+import cv2
+xpos = 10 + np.linspace(0, 560, 16, dtype=np.uint16)
+ypos = 20 + np.linspace(0, 320, 16, dtype=np.uint16)
+src = np.zeros((350*2, 610*2,3), dtype=np.uint8)
+for r in range(16):
+    for c in range(16):
+        src = cv2.putText(src, str(c+r*16), (xpos[c], ypos[r]),
+                          cv2.FONT_HERSHEY_PLAIN,1, (c+r*16,c+r*16,c+r*16), 1, cv2.LINE_8)
+for r in range(16):
+    for c in range(16):
+        src = cv2.putText(src, str(c+r*16), (610+xpos[c], ypos[r]),
+                          cv2.FONT_HERSHEY_PLAIN,1, (c+r*16,0,0), 1, cv2.LINE_8)
+
+for r in range(16):
+    for c in range(16):
+        src = cv2.putText(src, str(c+r*16), (xpos[c], 350+ypos[r]),
+                          cv2.FONT_HERSHEY_PLAIN,1, (0,c+r*16,0), 1, cv2.LINE_8)
+
+for r in range(16):
+    for c in range(16):
+        src = cv2.putText(src, str(c+r*16), (610+xpos[c], 350+ypos[r]),
+                          cv2.FONT_HERSHEY_PLAIN,1, (0,0,c+r*16), 1, cv2.LINE_8)
+
+cv2.imshow('test', src)
+cv2.waitKey(0)
+cv2.imwrite('numImg_c.png', src)
+```
+
+### C(旧)
 ```C++
     #include <cv.h>
     #include <highgui.h>
