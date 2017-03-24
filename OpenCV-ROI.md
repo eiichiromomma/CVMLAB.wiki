@@ -5,10 +5,54 @@ Region Of Interest:着目領域(要するにウィンドウ)を使うと楽に�
 ## ROI
 ROIはある領域だけ処理を施したい場合に指定する。OpenCVでは矩形のみ指定可能。
 
-大きい画像を幾つかの領域に分けて処理をしたい時に有用かも？
-IplImageはROIが指定でき、随時変更、リセットができる。
+大きい画像を幾つかの領域に分けて処理をしたい時に有用
+
+
+## C++でのROI
+### 使い方
+Matが標準になったのでcheatsheetより
+
+    Mat imageroi = image(Rect(10,20,100,100));
+
+としてimageroiを弄るとimageへ変更が反映される。
+
+処理後にIplImageのようなResetは不要。
+
+### 注意点
+MatにはROIの概念が無いので，Rectで絞った領域を新たなMatとして処理する。
+
+    Mat imageroi1 = image1(Rect(10,20,100,100));
+    Mat imageroi2 = image2(Rect(30,40,100,100));
+
+のように2つのROIを設定し，ROIの内容をコピーしたい場合には
+
+    imageroi1.copyTo(imageroi2);
+
+のようにROIとしたMat同士で処理する。
+
+##    Python cv2でのROI
+```Python
+import cv2
+import numpy as np
+img = cv2.imread('lena.jpg',cv2.IMREAD_ANYCOLOR)
+cv2.imshow('src',img)
+# (10,50)-(20,80)の矩形をROIとする
+imgROI1 = img[50:80, 10:20]
+cv2.imshow('roi',imgROI1)
+# ROIを0で塗り潰す
+imgROI1[:,:,:] = 0
+# 再表示するとROIの操作が反映されているのが分かる
+cv2.imshow('src',img)
+```
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/cv2ROI.png)
+
+## PythonでのROI (旧)
+cv.GetSubRectを使う。感覚としてはC++に近い。
 
 ## SetImageROIでの方法
+IplImageはROIが指定でき、随時変更、リセットができる。
+
 ### 指定方法
     cvSetImageROI(画像, 矩形情報);
 画像imgに(10,10)を始点とした幅、高さが50pixelのROIを指定すると
@@ -92,45 +136,3 @@ IplImageはROIが指定でき、随時変更、リセットができる。
 こんな感じの結果になる。
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenCV02.jpg)
-
-## C++でのROI
-### 使い方
-Matが標準になったのでcheatsheetより
-
-    Mat imageroi = image(Rect(10,20,100,100));
-
-としてimageroiを弄るとimageへ変更が反映される。
-
-処理後にIplImageのようなResetは不要。
-
-### 注意点
-MatにはROIの概念が無いので，Rectで絞った領域を新たなMatとして処理する。
-
-    Mat imageroi1 = image1(Rect(10,20,100,100));
-    Mat imageroi2 = image2(Rect(30,40,100,100));
-
-のように2つのROIを設定し，ROIの内容をコピーしたい場合には
-
-    imageroi1.copyTo(imageroi2);
-
-のようにROIとしたMat同士で処理する。
-
-##    Python cv2でのROI
-```Python
-    import cv2
-    import numpy as np
-    img = cv2.imread('lena.jpg)',cv2.IMREAD_ANYCOLOR)
-    cv2.imshow('src',img)
-    # (10,50)-(20,80)の矩形をROIとする
-    imgROI1 = img[50:80, 10:20]
-    cv2.imshow('roi',imgROI1)
-    # ROIを0で塗り潰す
-    imgROI1[:,:,:] = 0
-    # 再表示するとROIの操作が反映されているのが分かる
-    cv2.imshow('src',img)
-```
-
-![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/cv2ROI.png)
-
-## PythonでのROI (旧)
-cv.GetSubRectを使う。感覚としてはC++に近い。
