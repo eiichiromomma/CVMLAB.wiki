@@ -27,4 +27,4 @@ Pythonに関して色々
 * [[Python Pythonxy]]
 * [[Python MacOSX]]
 * [[Python Windows]]
-* [[Python OpenCV旧情報]]
+* [[Python OpenCV旧情報|Python OpenCV Old]]
