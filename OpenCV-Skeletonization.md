@@ -28,7 +28,11 @@ cvFilter2Dによる2次元フィルタ処理の練習も兼用
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenCVKasvandOut.png)
 
-## ソース
+
+## PythonやC++
+[[OpenCV Multi-View]]参照
+
+## ソース(旧)
 ```C++
     //Kasvandの反復型線検出オペレータ 作成:Eiichiro Momma
     //2008.1.21 ざっくり実装 
@@ -132,6 +136,3 @@ cvFilter2Dによる2次元フィルタ処理の練習も兼用
       cvSaveImage("out.png)",src);
     }
 ```
-
-## Python
-[[OpenCV Multi-View]]参照
