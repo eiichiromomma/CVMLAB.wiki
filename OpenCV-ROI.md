@@ -2,6 +2,8 @@
 
 Region Of Interest:着目領域(要するにウィンドウ)を使うと楽になる？
 
+[[OpenCV Multi-view]]も参照
+
 ## ROI
 ROIはある領域だけ処理を施したい場合に指定する。OpenCVでは矩形のみ指定可能。
 
