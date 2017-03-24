@@ -2,17 +2,9 @@
 
 PythonでOpenCV3を使う際の作業メモ
 
-[[Python/OpenCV]], [[OpenCV]]も参照
+[[OpenCV]]も参照
 
 ## 移行時のポイント
-
-### homebrewを使う
-
-opencv3が登場したのでそれを使うのが手っ取り早い。
-
-  brew options opencv3
-
-でオプションを確認して必要なものを指定する。
 
 ### 変数の変更
 
