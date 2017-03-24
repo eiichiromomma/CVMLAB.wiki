@@ -5,6 +5,7 @@ Pythonに関して色々
 
 * [[Python Anaconda]] Windows/Mac/Linuxで簡単にPython環境を作れるパッケージ
 * [[Python Jupyter]] ブラウザ上でPythonの開発ができる
+* [[Python Idiom]] Pythonによくある表現
 
 ## その他パッケージ関係
 
