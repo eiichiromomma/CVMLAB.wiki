@@ -134,7 +134,7 @@ priあたりでTabキーを押すと入力候補も出てくるので便利。
 
 ### OpenCVのテスト
 
-まず、AnacondaでOpenCVを導入しておく。
+まず、AnacondaでOpenCVを導入しておく。([[Jupyter|Python Jupyter]]のところを参照)
 
 デフォルトの起動フォルダはc:\Users\"UserName"。ひとまずそこに[lena.jpg](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/lena.jpg)を置いておく。
 
