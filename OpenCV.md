@@ -25,36 +25,49 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 
 * [[OpenCV 16bitImage]]
 * [[OpenCV CV_32F]]
+* [[OpenCV DFT]]
+* [[OpenCV GaborFilter]]
+* [[OpenCV Memo]]
+* [[OpenCV Multi-view]]
+* [[OpenCV HSVtoRGB]]
+* [[OpenCV Jetson TK1]]
+* [[OpenCV ROI]]
+* [[OpenCV Stitching]]
+* [[OpenCV Skeletonization]]
+* [[OpenCV Thinning]]
 
 ## Table of Contents
+* [[OpenCV Labeling]]
+* [[OpenCV OpticalFlow]]
+* [[OpenCV Photron]]
+* [[OpenCV Split-Merge]]
+* [[OpenCV Xcode]]
+* [[OpenCV saturate_cast]]
+* [[OpenCV v1tov2]]
+* [[OpenCV 教材]]
+* [[OpenCV 窓関数]]
+* [[OpenCV 動画保存]]
+* [[OpenCV 機械学習]]
+* [[OpenCV 縮小表示]]
+* [[OpenCV 距離計測]]
+* [[OpenCV 画素値参照]]
+* [[OpenCV 謎エラー]]
+
+## 旧情報
+
 * [[OpenCV ARTRAY-SDK]]
 * [[OpenCV C++_CLR]]
 * [[OpenCV CvCalibFilter]]
 * [[OpenCV CvHistogram]]
 * [[OpenCV CvPoint]]
-* [[OpenCV DFT]]
 * [[OpenCV DirectShow]]
 * [[OpenCV FractalDimension]]
 * [[OpenCV GLCM]]
-* [[OpenCV GaborFilter]]
-* [[OpenCV HSVtoRGB]]
-* [[OpenCV Jetson TK1]]
-* [[OpenCV Labeling]]
-* [[OpenCV Memo]]
-* [[OpenCV Multi-view]]
-* [[OpenCV OpenCVBlobsLib]]
 * [[OpenCV OpenMP]]
-* [[OpenCV OpticalFlow]]
-* [[OpenCV Photron]]
-* [[OpenCV ROI]]
+* [[OpenCV OpenCVBlobsLib]]
 * [[OpenCV SIFT_SURF]]
-* [[OpenCV Stitching]]
 * [[OpenCV SVM]]
-* [[OpenCV Skeletonization]]
-* [[OpenCV Split-Merge]]
-* [[OpenCV Thinning]]
 * [[OpenCV Windows]]
-* [[OpenCV Xcode]]
 * [[OpenCV cvCaptureFromCAM]]
 * [[OpenCV cvCvtColor]]
 * [[OpenCV cvFindStereoCorrespondance]]
@@ -72,24 +85,13 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV n-fold_cross_validation]]
 * [[OpenCV package化]]
 * [[OpenCV samples]]
-* [[OpenCV saturate_cast]]
-* [[OpenCV v1tov2]]
 * [[OpenCV videoInput]]
-* [[OpenCV 教材]]
-* [[OpenCV 窓関数]]
-* [[OpenCV 動画保存]]
-* [[OpenCV 機械学習]]
-* [[OpenCV 縮小表示]]
-* [[OpenCV 距離計測]]
-* [[OpenCV 画素値参照]]
-* [[OpenCV 謎エラー]]
 
-
-# 基本的な使い方
+## 基本的な使い方 (C++)
 
 imread, imshow, imwrite, Mat, split, mergeなど
 
-## ソース
+### ソース
 8x8のモザイクにして横方向の濃淡変化を各チャネルについて128を中心とした±で示して合成。
 
 ```C++
@@ -160,7 +162,7 @@ imread, imshow, imwrite, Mat, split, mergeなど
     }
 ```
 
-## 結果
+### 結果
 原画像
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/lenna.png)
