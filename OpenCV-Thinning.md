@@ -12,128 +12,128 @@
 ###  2.x
 
 ```C++
-    //
-    //  main.cpp
-    //  Thinning
-    //
-    //  Created by Eiichiro Momma on 2014/08/11.
-    //  Copyright (c) 2014 Eiichiro Momma. All rights reserved.
-    //
+//
+//  main.cpp
+//  Thinning
+//
+//  Created by Eiichiro Momma on 2014/08/11.
+//  Copyright (c) 2014 Eiichiro Momma. All rights reserved.
+//
 
-    #include <iostream>
-    #include <stdio.h>
-    #include <opencv2/opencv.hpp>
+#include <iostream>
+#include <stdio.h>
+#include <opencv2/opencv.hpp>
 
-    int main(int argc, const char * argv[])
-    {
-        cv::Mat *kpb = new cv::Mat[8];
-        cv::Mat *kpw = new cv::Mat[8];
-        kpb[0]=(cv::Mat_<float>(3,3) << 1,1,0,1,0,0,0,0,0);
-        kpb[1]=(cv::Mat_<float>(3,3) << 1,1,1,0,0,0,0,0,0);
-        kpb[2]=(cv::Mat_<float>(3,3) << 0,1,1,0,0,1,0,0,0);
-        kpb[3]=(cv::Mat_<float>(3,3) << 0,0,1,0,0,1,0,0,1);
-        kpb[4]=(cv::Mat_<float>(3,3) << 0,0,0,0,0,1,0,1,1);
-        kpb[5]=(cv::Mat_<float>(3,3) << 0,0,0,0,0,0,1,1,1);
-        kpb[6]=(cv::Mat_<float>(3,3) << 0,0,0,1,0,0,1,1,0);
-        kpb[7]=(cv::Mat_<float>(3,3) << 1,0,0,1,0,0,1,0,0);
+int main(int argc, const char * argv[])
+{
+    cv::Mat *kpb = new cv::Mat[8];
+    cv::Mat *kpw = new cv::Mat[8];
+    kpb[0]=(cv::Mat_<float>(3,3) << 1,1,0,1,0,0,0,0,0);
+    kpb[1]=(cv::Mat_<float>(3,3) << 1,1,1,0,0,0,0,0,0);
+    kpb[2]=(cv::Mat_<float>(3,3) << 0,1,1,0,0,1,0,0,0);
+    kpb[3]=(cv::Mat_<float>(3,3) << 0,0,1,0,0,1,0,0,1);
+    kpb[4]=(cv::Mat_<float>(3,3) << 0,0,0,0,0,1,0,1,1);
+    kpb[5]=(cv::Mat_<float>(3,3) << 0,0,0,0,0,0,1,1,1);
+    kpb[6]=(cv::Mat_<float>(3,3) << 0,0,0,1,0,0,1,1,0);
+    kpb[7]=(cv::Mat_<float>(3,3) << 1,0,0,1,0,0,1,0,0);
 
-        kpw[0]=(cv::Mat_<float>(3,3) << 0,0,0,0,1,1,0,1,0);
-        kpw[1]=(cv::Mat_<float>(3,3) << 0,0,0,0,1,0,1,1,0);
-        kpw[2]=(cv::Mat_<float>(3,3) << 0,0,0,1,1,0,0,1,0);
-        kpw[3]=(cv::Mat_<float>(3,3) << 1,0,0,1,1,0,0,0,0);
-        kpw[4]=(cv::Mat_<float>(3,3) << 0,1,0,1,1,0,0,0,0);
-        kpw[5]=(cv::Mat_<float>(3,3) << 0,1,1,0,1,0,0,0,0);
-        kpw[6]=(cv::Mat_<float>(3,3) << 0,1,0,0,1,1,0,0,0);
-        kpw[7]=(cv::Mat_<float>(3,3) << 0,0,0,0,1,1,0,0,1);
+    kpw[0]=(cv::Mat_<float>(3,3) << 0,0,0,0,1,1,0,1,0);
+    kpw[1]=(cv::Mat_<float>(3,3) << 0,0,0,0,1,0,1,1,0);
+    kpw[2]=(cv::Mat_<float>(3,3) << 0,0,0,1,1,0,0,1,0);
+    kpw[3]=(cv::Mat_<float>(3,3) << 1,0,0,1,1,0,0,0,0);
+    kpw[4]=(cv::Mat_<float>(3,3) << 0,1,0,1,1,0,0,0,0);
+    kpw[5]=(cv::Mat_<float>(3,3) << 0,1,1,0,1,0,0,0,0);
+    kpw[6]=(cv::Mat_<float>(3,3) << 0,1,0,0,1,1,0,0,0);
+    kpw[7]=(cv::Mat_<float>(3,3) << 0,0,0,0,1,1,0,0,1);
 
-        cv::Mat src = cv::imread("thinning_test.png",cv::IMREAD_GRAYSCALE);
-        cv::Mat src_w(src.rows,src.cols, CV_32FC1);
-        cv::Mat src_b(src.rows,src.cols, CV_32FC1);
-        cv::Mat src_f(src.rows,src.cols, CV_32FC1);
-        src.convertTo(src_f, CV_32FC1);
-        src_f.mul(1./255.);
-        cv::threshold(src_f, src_f, 0.5, 1.0, CV_THRESH_BINARY);
-        cv::threshold(src_f, src_w, 0.5, 1.0, CV_THRESH_BINARY);
-        cv::threshold(src_f, src_b, 0.5, 1.0, CV_THRESH_BINARY_INV);
-        
-        double sum=1;
-        while (sum>0) {
-            sum=0;
-            for (int i=0; i<8; i++) {
-                cv::filter2D(src_w, src_w, CV_32FC1, kpw[i]);
-                cv::filter2D(src_b, src_b, CV_32FC1, kpb[i]);
-                cv::threshold(src_w, src_w, 2.99, 1.0, CV_THRESH_BINARY);
-                cv::threshold(src_b, src_b, 2.99, 1.0, CV_THRESH_BINARY);
-                cv::bitwise_and(src_w, src_b, src_w);
-                sum += cv::sum(src_w).val[0];
-                cv::bitwise_xor(src_f, src_w, src_f);
-                src_f.copyTo(src_w);
-                cv::threshold(src_f, src_b, 0.5, 1.0, CV_THRESH_BINARY_INV);
-            }
+    cv::Mat src = cv::imread("thinning_test.png",cv::IMREAD_GRAYSCALE);
+    cv::Mat src_w(src.rows,src.cols, CV_32FC1);
+    cv::Mat src_b(src.rows,src.cols, CV_32FC1);
+    cv::Mat src_f(src.rows,src.cols, CV_32FC1);
+    src.convertTo(src_f, CV_32FC1);
+    src_f.mul(1./255.);
+    cv::threshold(src_f, src_f, 0.5, 1.0, CV_THRESH_BINARY);
+    cv::threshold(src_f, src_w, 0.5, 1.0, CV_THRESH_BINARY);
+    cv::threshold(src_f, src_b, 0.5, 1.0, CV_THRESH_BINARY_INV);
+    
+    double sum=1;
+    while (sum>0) {
+        sum=0;
+        for (int i=0; i<8; i++) {
+            cv::filter2D(src_w, src_w, CV_32FC1, kpw[i]);
+            cv::filter2D(src_b, src_b, CV_32FC1, kpb[i]);
+            cv::threshold(src_w, src_w, 2.99, 1.0, CV_THRESH_BINARY);
+            cv::threshold(src_b, src_b, 2.99, 1.0, CV_THRESH_BINARY);
+            cv::bitwise_and(src_w, src_b, src_w);
+            sum += cv::sum(src_w).val[0];
+            cv::bitwise_xor(src_f, src_w, src_f);
+            src_f.copyTo(src_w);
+            cv::threshold(src_f, src_b, 0.5, 1.0, CV_THRESH_BINARY_INV);
         }
-        cv::imshow("Result", src_f);
-        cv::waitKey(0);
-        return 0;
-        
     }
+    cv::imshow("Result", src_f);
+    cv::waitKey(0);
+    return 0;
+    
+}
 ```
 
 ## Python (cv2)
 
 ```Python
-      # encoding: utf-8
-      # thinning.py
-      # Hilditch Thinning Algorithms
-      # 2012-3-6
-      # Eiichiro Momma
-      __author__ = 'momma'
-      import cv2 as cv
-      import numpy as np
-      
-      def Init(kpw, kpb):
-          kpw.append(np.array([[0.,0.,0.],[0.,1.,1.],[0.,1.,0.]]))
-          kpw.append(np.array([[0.,0.,0.],[0.,1.,0.],[1.,1.,0.]]))
-          kpw.append(np.array([[0.,0.,0.],[1.,1.,0.],[0.,1.,0.]]))
-          kpw.append(np.array([[1.,0.,0.],[1.,1.,0.],[0.,0.,0.]]))
-          kpw.append(np.array([[0.,1.,0.],[1.,1.,0.],[0.,0.,0.]]))
-          kpw.append(np.array([[0.,1.,1.],[0.,1.,0.],[0.,0.,0.]]))
-          kpw.append(np.array([[0.,1.,0.],[0.,1.,1.],[0.,0.,0.]]))
-          kpw.append(np.array([[0.,0.,0.],[0.,1.,1.],[0.,0.,1.]]))
-          kpb.append(np.array([[1.,1.,0.],[1.,0.,0.],[0.,0.,0.]]))
-          kpb.append(np.array([[1.,1.,1.],[0.,0.,0.],[0.,0.,0.]]))
-          kpb.append(np.array([[0.,1.,1.],[0.,0.,1.],[0.,0.,0.]]))
-          kpb.append(np.array([[0.,0.,1.],[0.,0.,1.],[0.,0.,1.]]))
-          kpb.append(np.array([[0.,0.,0.],[0.,0.,1.],[0.,1.,1.]]))
-          kpb.append(np.array([[0.,0.,0.],[0.,0.,0.],[1.,1.,1.]]))
-          kpb.append(np.array([[0.,0.,0.],[1.,0.,0.],[1.,1.,0.]]))
-          kpb.append(np.array([[1.,0.,0.],[1.,0.,0.],[1.,0.,0.]]))
-      
-      if __name__ == '__main__':
-          kpw = []
-          kpb = []
-          Init(kpw, kpb)
-          src = cv.imread('thinning_test.jpg)',0)
-          src_w = np.array(src, dtype=np.float32)/255.
-          thresh, src_b = cv.threshold(src_w, 0.5, 1.0, cv.THRESH_BINARY_INV)
-          thresh, src_f = cv.threshold(src_w, 0.5, 1.0, cv.THRESH_BINARY)
-          thresh, src_w = cv.threshold(src_w, 0.5, 1.0, cv.THRESH_BINARY)
-          th = 1.
-          while th > 0:
-              th = 0.
-              for i in range(8):
-                  src_w = cv.filter2D(src_w, cv.CV_32F, kpw[i])
-                  src_b = cv.filter2D(src_b, cv.CV_32F, kpb[i])
-                  thresh, src_w = cv.threshold(src_w, 2.99, 1, cv.THRESH_BINARY)
-                  thresh, src_b = cv.threshold(src_b, 2.99, 1, cv.THRESH_BINARY)
-                  src_w = np.array(np.logical_and(src_w,src_b), dtype=np.float32)
-                  th += np.sum(src_w)
-                  src_f = np.array(np.logical_xor(src_f, src_w), dtype=np.float32)
-                  src_w = src_f.copy()
-                  thresh, src_b = cv.threshold(src_f, 0.5, 1.0, cv.THRESH_BINARY_INV)
-                  cv.imshow('result', src_w)
-                  cv.waitKey(10)
-          cv.imshow('result', src_f)
-          cv.waitKey(0)
+# encoding: utf-8
+# thinning.py
+# Hilditch Thinning Algorithms
+# 2012-3-6
+# Eiichiro Momma
+__author__ = 'momma'
+import cv2
+import numpy as np
+
+def Init(kpw, kpb):
+    kpw.append(np.array([[0.,0.,0.],[0.,1.,1.],[0.,1.,0.]]))
+    kpw.append(np.array([[0.,0.,0.],[0.,1.,0.],[1.,1.,0.]]))
+    kpw.append(np.array([[0.,0.,0.],[1.,1.,0.],[0.,1.,0.]]))
+    kpw.append(np.array([[1.,0.,0.],[1.,1.,0.],[0.,0.,0.]]))
+    kpw.append(np.array([[0.,1.,0.],[1.,1.,0.],[0.,0.,0.]]))
+    kpw.append(np.array([[0.,1.,1.],[0.,1.,0.],[0.,0.,0.]]))
+    kpw.append(np.array([[0.,1.,0.],[0.,1.,1.],[0.,0.,0.]]))
+    kpw.append(np.array([[0.,0.,0.],[0.,1.,1.],[0.,0.,1.]]))
+    kpb.append(np.array([[1.,1.,0.],[1.,0.,0.],[0.,0.,0.]]))
+    kpb.append(np.array([[1.,1.,1.],[0.,0.,0.],[0.,0.,0.]]))
+    kpb.append(np.array([[0.,1.,1.],[0.,0.,1.],[0.,0.,0.]]))
+    kpb.append(np.array([[0.,0.,1.],[0.,0.,1.],[0.,0.,1.]]))
+    kpb.append(np.array([[0.,0.,0.],[0.,0.,1.],[0.,1.,1.]]))
+    kpb.append(np.array([[0.,0.,0.],[0.,0.,0.],[1.,1.,1.]]))
+    kpb.append(np.array([[0.,0.,0.],[1.,0.,0.],[1.,1.,0.]]))
+    kpb.append(np.array([[1.,0.,0.],[1.,0.,0.],[1.,0.,0.]]))
+
+if __name__ == '__main__':
+    kpw = []
+    kpb = []
+    Init(kpw, kpb)
+    src = cv2.imread('thinning_test.jpg)',0)
+    src_w = np.array(src, dtype=np.float32)/255.
+    thresh, src_b = cv2.threshold(src_w, 0.5, 1.0, cv2.THRESH_BINARY_INV)
+    thresh, src_f = cv2.threshold(src_w, 0.5, 1.0, cv2.THRESH_BINARY)
+    thresh, src_w = cv2.threshold(src_w, 0.5, 1.0, cv2.THRESH_BINARY)
+    th = 1.
+    while th > 0:
+        th = 0.
+        for i in range(8):
+            src_w = cv2.filter2D(src_w, cv2.CV_32F, kpw[i])
+            src_b = cv2.filter2D(src_b, cv2.CV_32F, kpb[i])
+            thresh, src_w = cv2.threshold(src_w, 2.99, 1, cv2.THRESH_BINARY)
+            thresh, src_b = cv2.threshold(src_b, 2.99, 1, cv2.THRESH_BINARY)
+            src_w = np.array(np.logical_and(src_w,src_b), dtype=np.float32)
+            th += np.sum(src_w)
+            src_f = np.array(np.logical_xor(src_f, src_w), dtype=np.float32)
+            src_w = src_f.copy()
+            thresh, src_b = cv2.threshold(src_f, 0.5, 1.0, cv2.THRESH_BINARY_INV)
+            cv2.imshow('result', src_w)
+            cv2.waitKey(10)
+    cv2.imshow('result', src_f)
+    cv2.waitKey(0)
 ```
 
 
