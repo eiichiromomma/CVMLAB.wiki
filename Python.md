@@ -3,8 +3,8 @@ Pythonに関して色々
 
 ## まずやること
 
-* [[Python Anaconda]] Windows/Mac/Linuxで簡単にPython環境を作れるパッケージ
-* [[Python Jupyter]] ブラウザ上でPythonの開発ができる
+* [[Anaconda|Python Anaconda]] Windows/Mac/Linuxで簡単にPython環境を作れるパッケージ
+* [[Jupyter|Python Jupyter]] ブラウザ上でPythonの開発ができる
 * [[Python Idiom]] Pythonによくある表現
 
 ## 小ネタ
@@ -15,11 +15,12 @@ Pythonに関して色々
 
 ## パッケージ関係
 
+* [[Dlib| dlib python]] Computer Vision関係の詰め合わせ
 * [[Python OpenCV3]] OpenCV3への移行
-* [[Python OpenNI2]]
-* [[Python VTK]]
+* [[Python OpenNI2]] KinectやXtion Pro
+* [[Python VTK]] 可視化ライブラリ
 * [[Python pyglet]] 画像、動画の表示、音声の再生、OpenGLの描画を行なうライブラリ
-* [[Python pylearn2]]
+* [[Python pylearn2]] 機械学習
 
 ## 旧情報
 
