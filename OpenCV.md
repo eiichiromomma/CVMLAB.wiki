@@ -1,5 +1,5 @@
 # OpenCV
-Intelがオープンソース化し，Willow Garage→itseez→Intelと堂々巡りの画像処理ライブラリ． ([公式サイト](http://opencv.org/)
+Intelがオープンソース化し，Willow Garage→itseez→Intelと堂々巡りの画像処理ライブラリ． ([公式サイト](http://opencv.org/) )
 
 基本的なフィルタ処理は勿論のこと、オープンソース化した恩恵としてSnakesやら顔の認識やらオプティカルフローやら[[OpenCV 距離計測]]やら様々な機能が追加されている。
 画像を扱うにあたり、車輪の再発明を避けるためにも外部ライブラリの積極利用は必須となる。
