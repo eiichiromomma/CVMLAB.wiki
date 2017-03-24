@@ -38,7 +38,7 @@ OpenCV-2.3.1-win-superpack.exeを[配布元](http://sourceforge.net/projects/ope
 
 ドキュメントやsampleは必須ではないが参考にすることが多い
 
-####フォルダ構成
+#### フォルダ構成
 ```
     opencv
     ├─3rdparty #リビルド用
@@ -102,14 +102,14 @@ OpenCV-2.3.1-win-superpack.exeを[配布元](http://sourceforge.net/projects/ope
     ├─modules #リビルド用ソース
     └─samples #各環境、言語でのサンプル(推奨)
 ```
-####PATHの設定
+####  PATHの設定
 コントロールパネルのシステムの詳細設定から環境変数の設定を開きPATHにc:\local\binを追加する。
 
 PATHは設定した後に起動したプログラムに対しては有効となる事に注意。
 ログインしなおすか再起動が確実。
 
 ### プログラム作成の練習
-####Visual Studioのプロジェクトの作成
+#### Visual Studioのプロジェクトの作成
 1. Win32コンソールアプリケーションの空のプロジェクトを作成
 1. ソースファイルフォルダで右クリックして追加->既存の項目を選びsamples\cpp\image.cppを選択
 1. プロジェクトのプロパティの「C/C++->全般」から追加のインクルードディレクトリにc:\local\includeとc:\local\include\opencvを追加
@@ -126,7 +126,7 @@ PATHは設定した後に起動したプログラムに対しては有効とな�
 プロジェクトのプロパティから「デバッグ->コマンド引数」に適当な画像ファイルのフルパスを入力してデバッグで実行する。画像が表示されれば成功。
 (例えばc:\にsuperpackを展開した場合はc:\opencv\samples\cpp\lena.jpg)
 
-####tbb_debug.dllが無い
+#### tbb_debug.dllが無い
 Debugの場合tbb_debug.dllが何故か含まれていないのでエラーが出る。
 [TBB Download](http://threadingbuildingblocks.org/ver.php?fid=171)からtbb30_20110427oss_win.zipを入手して適切なフォルダからtbb_debug.dllをc:\local\binにコピーすると動くようになる。
 
@@ -140,7 +140,7 @@ Debugの場合tbb_debug.dllが何故か含まれていないのでエラーが�
 ### VisualC++ 2005のインストール(旧情報)
 コンパイラが無いと話にならないので、持ってない場合は[[VisualC Install]]を参照。
 
-####Platform SDKのインストール(Visual C++ 2005のみ)
+#### Platform SDKのインストール(Visual C++ 2005のみ)
 highgui.hがwindows.hを必要とするので、ウィンドウを開くアプリケーションはPlatform SDKが必須となる。
 
 詳細は[[PlatformSDK]]参照
