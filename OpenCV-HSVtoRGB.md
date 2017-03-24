@@ -5,48 +5,48 @@ HSV表色系の値をRGBへ変換
 cv::COLOR_HSV2BGR_FULLだと色相Hの0-360を第1チャネル0-255に割当てる。(COLOR_HSV2BGRだと0-180)
 
 ```C++
-      #include <stdio.h>
-      #include <opencv2/opencv.hpp>
+#include <stdio.h>
+#include <opencv2/opencv.hpp>
 
-      int main(int argc, const char * argv[])
-      {
-          cv::Mat img1(256,256,CV_8UC3);
-          cv::Mat img2(256,256,CV_8UC3);
-          for (int y=0; y<img1.rows; y++) {
-              for (int x=0; x<img1.cols; x++) {
-                  //結果は同じ
-                  img1.at<cv::Vec3b>(y,x)[0] = x; // cv::COLOR_HSV2BGR_FULLの場合
-      //            img1.at<cv::Vec3b>(y,x)[0] = x*(180./255.); //cv::COLOR_HSV2BGRの場合
-                  img1.at<cv::Vec3b>(y,x)[1] = y;
-                  img1.at<cv::Vec3b>(y,x)[2] = 255;
-              }
-          }
-          cv::cvtColor(img1, img2, cv::COLOR_HSV2BGR_FULL);
-          cv::imshow("test", img2);
-          cv::waitKey(0);
-          cv::destroyAllWindows();
-          return 0;
-      }
+int main(int argc, const char * argv[])
+{
+    cv::Mat img1(256,256,CV_8UC3);
+    cv::Mat img2(256,256,CV_8UC3);
+    for (int y=0; y<img1.rows; y++) {
+        for (int x=0; x<img1.cols; x++) {
+            //結果は同じ
+            img1.at<cv::Vec3b>(y,x)[0] = x; // cv::COLOR_HSV2BGR_FULLの場合
+//            img1.at<cv::Vec3b>(y,x)[0] = x*(180./255.); //cv::COLOR_HSV2BGRの場合
+            img1.at<cv::Vec3b>(y,x)[1] = y;
+            img1.at<cv::Vec3b>(y,x)[2] = 255;
+        }
+    }
+    cv::cvtColor(img1, img2, cv::COLOR_HSV2BGR_FULL);
+    cv::imshow("test", img2);
+    cv::waitKey(0);
+    cv::destroyAllWindows();
+    return 0;
+}
 ```
 
 
 ##    やり方 (Python, cv2)
 
 ```Python
-      import numpy as np
-      import cv2
-      
-      if __name__=='__main__':
-          img1 = np.zeros((256,256,3),np.uint8)
-          y,x = np.indices(img1.shape[:2])
-          # x = x*(180./255.) #COLOR_HSV2BGRの場合
-          img1[:,:,0] = x
-          img1[:,:,1] = y
-          img1[:,:,2] = 255
-          img2 = cv2.cvtColor(img1,cv2.COLOR_HSV2BGR_FULL)
-          cv2.imshow('HSV2BGR',img2)
-          cv2.waitKey(0)
-          cv2.destroyAllWindows()
+import numpy as np
+import cv2
+
+if __name__=='__main__':
+    img1 = np.zeros((256,256,3),np.uint8)
+    y,x = np.indices(img1.shape[:2])
+    # x = x*(180./255.) #COLOR_HSV2BGRの場合
+    img1[:,:,0] = x
+    img1[:,:,1] = y
+    img1[:,:,2] = 255
+    img2 = cv2.cvtColor(img1,cv2.COLOR_HSV2BGR_FULL)
+    cv2.imshow('HSV2BGR',img2)
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()
 ```
 
 ## やり方 (旧)
