@@ -3,8 +3,6 @@
 
 cvFilter2Dによる2次元フィルタ処理の練習も兼用
 
-[[OpenCV/OpenCV2.x/C++ API/例02)C++ APIの例 も参照。
-
 ## やり方
 1. cvDistTransformで距離変換(尾根=スケルトン になる)
 1. Kasvandの反復型線検出オペレータを適用した画像S0,S45,S90,S135を求める
@@ -134,3 +132,6 @@ cvFilter2Dによる2次元フィルタ処理の練習も兼用
       cvSaveImage("out.png)",src);
     }
 ```
+
+## Python
+[[OpenCV Multi-View]]参照
