@@ -24,16 +24,20 @@ Gabor Filterで遊んでみた
 
 ### Pythonの場合
 
-    getGaborKernel(...)
-      getGaborKernel(ksize, sigma, theta, lambd, gamma[, psi[, ktype]]) -> retval
-
+```Python
+getGaborKernel(...)
+  getGaborKernel(ksize, sigma, theta, lambd, gamma[, psi[, ktype]]) -> retval
+```
 が定義されていて
 
-    kern = cv2.getGaborKernel((21,21), 5,np.pi/2, 50, 5/21., ktype=cv2.CV_32F)
-
+```Python
+kern = cv2.getGaborKernel((21,21), 5,np.pi/2, 50, 5/21., ktype=cv2.CV_32F)
+```
 のような感じで
 
-    plt.imshow(kern)
+```Python
+plt.imshow(kern)
+```
 とすると
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/GaborCV24.png)
@@ -43,8 +47,10 @@ ksizeがカーネルサイズのtupleな点と角度はラジアン表記な点�
 
 作成されるカーネルは値が小さいのでsamples/python2/gabor_threads.pyでも
 
-    kern = cv2.getGaborKernel((ksize, ksize), 4.0, theta, 10.0, 0.5, 0, ktype=cv2.CV_32F)
-    kern /= 1.5*kern.sum()
+```Python
+kern = cv2.getGaborKernel((ksize, ksize), 4.0, theta, 10.0, 0.5, 0, ktype=cv2.CV_32F)
+kern /= 1.5*kern.sum()
+```
 
 のようにしている。(下のサンプルではやってない)
 
