@@ -35,6 +35,8 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV Stitching]]
 * [[OpenCV Skeletonization]]
 * [[OpenCV Thinning]]
+* [[OpenCV 教材]]
+* [[OpenCV 謎エラー]]
 
 ## Table of Contents
 * [[OpenCV Labeling]]
@@ -44,14 +46,6 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV Xcode]]
 * [[OpenCV saturate_cast]]
 * [[OpenCV v1tov2]]
-* [[OpenCV 教材]]
-* [[OpenCV 窓関数]]
-* [[OpenCV 動画保存]]
-* [[OpenCV 機械学習]]
-* [[OpenCV 縮小表示]]
-* [[OpenCV 距離計測]]
-* [[OpenCV 画素値参照]]
-* [[OpenCV 謎エラー]]
 
 ## 旧情報
 
@@ -86,7 +80,12 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV package化]]
 * [[OpenCV samples]]
 * [[OpenCV videoInput]]
-
+* [[OpenCV 窓関数]]
+* [[OpenCV 動画保存]]
+* [[OpenCV 機械学習]]
+* [[OpenCV 縮小表示]]
+* [[OpenCV 距離計測]]
+* [[OpenCV 画素値参照]]
 ## 基本的な使い方 (C++)
 
 imread, imshow, imwrite, Mat, split, mergeなど
