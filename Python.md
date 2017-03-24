@@ -7,17 +7,19 @@ Pythonに関して色々
 * [[Python Jupyter]] ブラウザ上でPythonの開発ができる
 * [[Python Idiom]] Pythonによくある表現
 
-## その他パッケージ関係
+## 小ネタ
 
-* [[Python OpenCV]]
-* [[Python OpenCV3]]
-* [[Python OpenNI2]]
-* [[Python VTK]]
 * [[Python argv]]
 * [[Python enumerate]]
-* [[Python pyglet]]
-* [[Python pylearn2]]
 * [[Python sort]]
+
+## パッケージ関係
+
+* [[Python OpenCV3]] OpenCV3への移行
+* [[Python OpenNI2]]
+* [[Python VTK]]
+* [[Python pyglet]] 画像、動画の表示、音声の再生、OpenGLの描画を行なうライブラリ
+* [[Python pylearn2]]
 
 ## 旧情報
 
@@ -25,4 +27,4 @@ Pythonに関して色々
 * [[Python Pythonxy]]
 * [[Python MacOSX]]
 * [[Python Windows]]
-
+* [[Python OpenCV旧情報]]
