@@ -38,10 +38,10 @@ PATHを$HOME/binに通し，MANPATHに$HOME/share/manを加える。
 echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 echo 'export MANPATH=$HOME/share/man:$MANPATH' >> ~/.bashrc
 source ~/.bashrc
-cp ~/share/nano/nanorc.nanorc ~/.nanorc
+cp doc/sample.nanorc.in ~/.nanorc
 ```
 
-json.nanorcでエラーが出るので削除
+json.nanorcでエラーが出る場合は削除
 
 ```bash
 rm ~/share/nano/json.nanorc
