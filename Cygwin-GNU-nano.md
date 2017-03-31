@@ -1,4 +1,4 @@
-# ([[Cygwin]]) GNU nano
+# ([[Cygwin]]) GNU [[nano]]
 
 nanoが無いCygwin環境に、諸事情でnanoをパッケージインストール出来ない場合の手動インストール方法。
 
