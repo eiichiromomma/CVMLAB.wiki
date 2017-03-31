@@ -16,6 +16,7 @@ echo "# set casesensitive" >> .nanorc
 echo set linenumbers >> .nanorc
 echo set positionlog >> .nanorc
 echo "# set rebindkeypad" >> .nanorc
+
 ```
 
 上からバックアップファイルの作成、大文字小文字を加味した検索(#で無効にしてる)、行番号を表示、カーソル位置を記憶、テンキーの調整(テンキーでの入力が変なときに#を消す)。
