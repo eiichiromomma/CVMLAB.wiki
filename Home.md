@@ -10,26 +10,6 @@ githubにはwikiの検索機能が無いので
 
 RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.com/eiichiromomma/CVMLAB/wiki.atom)から。
 
-# 研究室でのソフト等の利用
-* [[3ds_max]] 3ds maxやPoserに関する話
-* [[coLinux]] Windows上でLinuxを使う
-* [[FDS]] NISTが配布する火災シミュレータ
-* [[gnuplot]] 便利なプロットツール
-* [[OpenOffice]] フリーのオフィススイート
-* [[PowerPoint]] PowerPointにまつわる話
-* [[MSVC]] 無料配布のVisual C++ Express Edition 日本語版を使う
-* [[VMWarePlayer]] 無料配布になったVMWareでLinuxを使う
-* [[立体映像]] 立体映像によるシミュレーションや3Dカメラ(FINEPIX REAL 3D W1)について
-* [[文献調査]] 効率良く文献を探す
-
-# ゼミ資料など
-* [[Books]] 書籍紹介
-* [[LTspice]]
-* [[文書作成]] 原稿作成時の色々
-* [[論文メモ]]
-* [[RSJ2011]] RSJ2011資料
-* [[演習室活用]] 2016-05-23 インセンティブ資料
-
 # プログラミング
 * [[Chainer]] いわゆるDeepLearning
 * [[DICOM]] 昔作ったDICOM関係のソース
@@ -42,6 +22,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[LaTeX]] プログラミングじゃないけど気に入った小技など。
 * [[MATLAB]] 商用数値計算ソフト。最近は何でもアリ
 * [[Mono]] Linux上でWindows.Formsアプリケーションを動かす
+* [[nano]] コンソール上で動くエディタ GNU nano
 * [[OpenCV]] Open Sourceな画像処理ライブラリ。
 * [[OpenCVSharp]] OpenCVの.Net Frameworkラッパー
 * [[ODE]] OpenDynamicsEngine: Open Sourceな物理計算エンジン
@@ -79,3 +60,23 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[uEye]] iDS製のGigEカメラ
 * [[Unix]]
 * [[Windows]]
+
+# 研究室でのソフト等の利用
+* [[3ds_max]] 3ds maxやPoserに関する話
+* [[coLinux]] Windows上でLinuxを使う
+* [[FDS]] NISTが配布する火災シミュレータ
+* [[gnuplot]] 便利なプロットツール
+* [[OpenOffice]] フリーのオフィススイート
+* [[PowerPoint]] PowerPointにまつわる話
+* [[MSVC]] 無料配布のVisual C++ Express Edition 日本語版を使う
+* [[VMWarePlayer]] 無料配布になったVMWareでLinuxを使う
+* [[立体映像]] 立体映像によるシミュレーションや3Dカメラ(FINEPIX REAL 3D W1)について
+* [[文献調査]] 効率良く文献を探す
+
+# ゼミ資料など
+* [[Books]] 書籍紹介
+* [[LTspice]]
+* [[文書作成]] 原稿作成時の色々
+* [[論文メモ]]
+* [[RSJ2011]] RSJ2011資料
+* [[演習室活用]] 2016-05-23 インセンティブ資料
