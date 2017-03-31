@@ -9,13 +9,12 @@ GUIで設定ができる各種アプリと違ってホームディレクトリ�
 ホームディレクトリに.nanorcを作成する。 /usr/share/doc/nano にサンプルがあるときはそれをコピーして編集しても良い。以下無い場合
 
 ```bash
-cd
-touch .nanorc
-echo set backup >> .nanorc
-echo "# set casesensitive" >> .nanorc
-echo set linenumbers >> .nanorc
-echo set positionlog >> .nanorc
-echo "# set rebindkeypad" >> .nanorc
+touch ~/.nanorc
+echo set backup >> ~/.nanorc
+echo "# set casesensitive" >> ~/.nanorc
+echo set linenumbers >> ~/.nanorc
+echo set positionlog >> ~/.nanorc
+echo "# set rebindkeypad" >> ~/.nanorc
 
 ```
 
