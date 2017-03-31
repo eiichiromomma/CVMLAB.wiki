@@ -6,12 +6,19 @@ GUIで設定ができる各種アプリと違ってホームディレクトリ�
 
 ## はじめにやること
 
-.nanorcの雛形をホームディレクトリにコピーする。
+ホームディレクトリに.nanorcを作成する。 /usr/share/doc/nano にサンプルがあるときはそれをコピーして編集しても良い。以下無い場合
 
 ```bash
-cp /usr/share/nano/nanorc.nanorc ~/.nanorc
+cd
+touch .nanorc
+echo set backup >> .nanorc
+echo "# set casesensitive" >> .nanorc
+echo set linenumbers >> .nanorc
+echo set positionlog >> .nanorc
+echo "# set rebindkeypad" >> .nanorc
 ```
-※上記以外で/usr/local/share/nano等に置かれている場合もある
+
+上からバックアップファイルの作成、大文字小文字を加味した検索(#で無効にしてる)、行番号を表示、カーソル位置を記憶、テンキーの調整(テンキーでの入力が変なときに#を消す)。
 
 ## ハイライト表示
 
