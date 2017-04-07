@@ -2,25 +2,33 @@
 
 Windowsでの作業メモ
 
-## セットアップ (Anacondaで自分だけ使う場合。参考サイト:[windowsで開発環境を整える](http://chainernlpman.hatenablog.com/entry/2015/11/28/023126))
-Visual Studio, CUDAは入れておく。cuDNNも配布サイトから持ってきて、Program Files内のCUDAのところに配布ファイルの構成でコピーする(cudnn関係のファイルが、bin, include, lib/x64に入っていれば大丈夫)。
+※Visual Studio Community 2015, CUDA8.0の環境
 
 ### Anaconda
 
-[配布サイト](https://www.continuum.io/downloads#_windows)から64bitインストーラを持ってきて実行。Advancedのところで、PATHと標準の両方のチェックを外す。これでAnaconda Promptからしか使えない。
+セットアップは[[Python Anaconda]]を参照
+
+NVIDIAのサイトからcudnn v5.1(CUDA8)をダウンロードして、C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\以下にzipファイルのbin, include, libのファイルを同じ構成になるようコピーする(要管理者権限)。
+
+コントロールパネルのシステムで、「システムの詳細設定」から環境変数の設定ができるので、そこにユーザーの環境変数として
+
+* LIBに C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\lib\x64
+* INCLUDEに C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\include
+
+を割り当てておく。
 
 Anaconda Promptを起動して
 ```
 conda update conda
 conda update anaconda
-set LIB=%LIB%;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\lib\x64
-set INCLUDE=%INCLUDE%;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\include
-"\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
-pip install chainer
+"\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvars64.bat"
+pip install chainer -vvvv
 ```
 で完了。あとはサンプルでテスト。
 
 ### 動作確認
+
+[Git](https://git-for-windows.github.io)をダウンロードして入れておく。途中「Use Git from the Windows Conmmand Prompt」が選ばれているか注意する(デフォルト)。
 Anaconda Promptで
 ```
 cd c:\
@@ -40,7 +48,16 @@ CUDA関係を使うならPATHにVisual Studioのbinを加えるか、
 ```
 を毎度実行する必要がある。
 
-## セットアップ (Python等地道に入れる方法。多人数で使うとき。参考サイト[Windows 7 64bitにChainerをインストール](http://d.hatena.ne.jp/IT7C/20150701/1435758767))
+
+### pipでのアップグレード
+
+pipで入れたものの一括更新はpip-reviewでできるので入れておく。
+
+```
+pip install pip-review
+```
+
+## (旧情報) セットアップ (Python等地道に入れる方法。多人数で使うとき。参考サイト[Windows 7 64bitにChainerをインストール](http://d.hatena.ne.jp/IT7C/20150701/1435758767))
 
 Visual Studio, CUDAは入れておく。cuDNNも配布サイトから持ってきて、Program Files内のCUDAのところに配布ファイルの構成でコピーする(cudnn関係のファイルが、bin, include, lib/x64に入っていれば大丈夫)。
 
