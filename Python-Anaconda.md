@@ -5,9 +5,30 @@
 ## インストール
 [配布サイト](https://www.continuum.io/downloads)から拾ってくる。何かあった時に他の環境との干渉が避けられるので、インストール時にPATHと標準のPythonにするか否かはチェックを外して使っている。どちらかと言うとPython3推奨。
 
+最初にスタートメニューからAnaconda Promptを開いて以下を実行
+
+```bash
+conda update conda
+conda update anaconda
+```
+
+## Python3.6のpip
+
+Python3.6のpipは文字コードのデコードでエラーが出るのでC:\Users\xxxxx\Anaconda3\Lib\site-packages\pip\compatの__init__.pyを加工する。
+
+```Python
+if sys.version_info >= (3,):
+    def console_to_str(s):
+        try:
+            return s.decode(sys.__stdout__.encoding)
+        except UnicodeDecodeError:
+            #return s.decode('utf_8') # <-ここの先頭を#でコメント
+            return s.decode('cp932') # utf_8をcp932にしたものを置く
+```
+
 ## パッケージ管理
 
-スタートメニューからAnaconda プロンプトを起動して、condaコマンドで管理する。
+スタートメニューからAnaconda promptを起動して、condaコマンドで管理する。
 ```
 conda search [探すパッケージ]
 ```
