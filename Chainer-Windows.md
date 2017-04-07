@@ -4,13 +4,15 @@ Windowsでの作業メモ
 
 ※Visual Studio Community 2015, CUDA8.0の環境
 
+VS→CUDAの順で入れておく。
+
 ### Anaconda
 
 セットアップは[[Python Anaconda]]を参照
 
 NVIDIAのサイトからcudnn v5.1(CUDA8)をダウンロードして、C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\以下にzipファイルのbin, include, libのファイルを同じ構成になるようコピーする(要管理者権限)。
 
-コントロールパネルのシステムで、「システムの詳細設定」から環境変数の設定ができるので、そこにユーザーの環境変数として
+コントロールパネルの「システムとセキュリティ」-「システム」で、「システムの詳細設定」から環境変数の設定ができるので、そこにユーザーの環境変数として
 
 * LIBに C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\lib\x64
 * INCLUDEに C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v8.0\include
@@ -18,10 +20,22 @@ NVIDIAのサイトからcudnn v5.1(CUDA8)をダウンロードして、C:\Progra
 を割り当てておく。
 
 Anaconda Promptを起動して
-```
+```bash
 conda update conda
 conda update anaconda
-"\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvars64.bat"
+```
+Visual Studioのビルド環境を有効にするバッチファイルを実行
+```msdos
+"\Program Files (x86)\Microsoft Visual Studio 14.0\vc\bin\amd64\vcvars64.bat"
+```
+※このバッチファイルはAnaconda Promptを起動する度に必ず実行する。
+
+nvccと打ってみて
+```
+nvcc fatal   : No input files specified; use option --help for more information
+```
+と出たら成功あとはchainerをpipでインストール
+```
 pip install chainer -vvvv
 ```
 で完了。あとはサンプルでテスト。
@@ -31,7 +45,6 @@ pip install chainer -vvvv
 [Git](https://git-for-windows.github.io)をダウンロードして入れておく。途中「Use Git from the Windows Conmmand Prompt」が選ばれているか注意する(デフォルト)。
 Anaconda Promptで
 ```
-cd c:\
 git clone https://github.com/pfnet/chainer
 cd chainer
 python examples\mnist\train_mnist.py
@@ -42,12 +55,7 @@ python examples\mnist\train_mnist.py --gpu 0
 ```
 が完走すればGPGPU環境も導入成功。
 
-CUDA関係を使うならPATHにVisual Studioのbinを加えるか、
-```
-"\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
-```
-を毎度実行する必要がある。
-
+GPUの状態を見たいときは[ELSA System Graph](http://www.elsa-jp.co.jp/products/products-top/graphicsboard/geforce/gpu_manager/elsa_system_graph/)がわかりやすい。
 
 ### pipでのアップグレード
 
