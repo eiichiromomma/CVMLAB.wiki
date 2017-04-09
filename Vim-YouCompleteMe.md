@@ -28,7 +28,7 @@ source ~/.bash_profile
 
 .vimrcのvundle#begin()の後に
 ```vim
-Plugin 'VundleVim/Vundle.vim'
+Plugin 'Valloric/YouCompleteMe'
 let g:ycm_confirm_extra_conf = 0
 ```
 を入れてvimを起動し
