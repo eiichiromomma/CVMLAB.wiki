@@ -8,3 +8,4 @@
 * [[Cygwin 旧バージョン]]
 * [[Cygwin GNU nano]]
 * [[Cygwin Vim]]
+* [[Cygwin Vim Setup]]
