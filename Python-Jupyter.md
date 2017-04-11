@@ -8,7 +8,9 @@ Jupyter (旧IPython notebook)で色々
 
 ### Anacondaの場合
 
-スタートメニューのAnaconda Promptを起動する。
+深いことを考えずに取り敢えず使いたい場合はスタートメニューのJupyter Notebookを起動する。
+
+CUDAを使いたい場合や、起動するディレクトリを選びたい場合はAnaconda Promptを起動して以下のように進める
 ```
 C:\Users\xxxx>_
 ```
