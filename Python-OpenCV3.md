@@ -4,6 +4,16 @@ PythonでOpenCV3を使う際の作業メモ
 
 [[OpenCV]]も参照
 
+### WindowsのPython3.6(Anaconda)でのopencv3 (2017/4/11)
+
+Python3.6には非対応なので、whlファイルを拾ってきてpipでインストールする 
+[ここ](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv)からopencv_python‑3.2.0+contrib‑cp36‑cp36m‑win_amd64.whl を拾ってきて(Downloadsにある前提)
+
+```bash
+pip install Downloads\opencv_python‑3.2.0+contrib‑cp36‑cp36m‑win_amd64.whl
+```
+でインストールできる。
+
 ## 移行時のポイント
 
 ### 変数の変更
