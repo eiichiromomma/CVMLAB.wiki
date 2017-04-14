@@ -18,13 +18,13 @@ echo "# set rebindkeypad" >> ~/.nanorc
 echo set tabsize 4 >> ~/.nanorc
 echo set tabstospaces >> ~/.nanorc
 echo set autoindent >> ~/.nanorc
-
+echo 'include "/usr/share/nano/*.nanorc"' >> ~/.nanorc
 ```
 touchコマンドは空ファイルの作成。「echo なんとか >> ~/.nanorc」は「なんとか」をホームディレクトリの.nanorcの最後に追加する命令。
 
 追加している内容は、上からバックアップファイルの作成(~付きのファイルが作成される)、大文字小文字を加味した検索(#で無効にしてる)、行番号を表示、カーソル位置を記憶、テンキーの調整(テンキーでの入力が変なときに#を消す)、Tabサイズを4、Tab文字ではなくスペースでインデントとオートインデント。
 
-## ハイライト表示
+## ハイライト表示(上で追加済み)
 
 各言語のシンタックスを読み込む設定を.nanorcに追加する。
 
@@ -32,7 +32,7 @@ touchコマンドは空ファイルの作成。「echo なんとか >> ~/.nanorc
 echo 'include "/usr/share/nano/*.nanorc"' >> ~/.nanorc
 ```
 
-## プログラミング向け設定
+## プログラミング向け設定(上で追加済み)
 
 先に[[nano howto]]を見ておく。
 
