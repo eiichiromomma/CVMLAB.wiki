@@ -24,6 +24,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 ## Pythonの記述もあるコンテンツ
 
 * [[OpenCV 16bitImage]]
+* [[OpenCV Build]] Githubから持ってきたソースのビルド
 * [[OpenCV CV_32F]]
 * [[OpenCV DFT]]
 * [[OpenCV GaborFilter]]
