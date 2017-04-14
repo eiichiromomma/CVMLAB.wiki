@@ -9,7 +9,7 @@
 
 ### macOS (pyenv)
 
-pyenvでAnaconda2-4.2.0とAnaconda3-4.2.0を入れてる場合(バージョンなりを変えれば他でも問題ない)。Qtは5.7.0。
+pyenvでAnaconda2-4.2.0とAnaconda3-4.2.0を入れてる場合(バージョンなりを変えれば他でも問題ない)。QtはAnacondaの中に入っているのを使う。
 brewとかpyenvとかでグチャグチャなので明示するのが吉。
 
 ```bash
@@ -27,14 +27,16 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D PYTHON3_NUMPY_INCLUDE_DIRS=/Users/username/.pyenv/versions/anaconda3-4.2.0/lib/python3.5/site-packages/numpy/core/include \
 -D OPENCV_EXTRA_MODULES_PATH=/Users/username/sandbox/opencv_contrib/modules \
 -D OPENCV_ENABLE_NONFREE=ON \
--D QT_QMAKE_EXECUTABLE=/usr/local/Cellar/qt5/5.7.0/bin/qmake \
--D Qt5Concurrent_DIR=/usr/local/Cellar/qt5/5.7.0/lib/cmake/Qt5Concurrent \
--D Qt5Core_DIR=/usr/local/Cellar/qt5/5.7.0/lib/cmake/Qt5Core \
--D Qt5Gui_DIR=/usr/local/Cellar/qt5/5.7.0/lib/cmake/Qt5Gui \
--D Qt5Test_DIR=/usr/local/Cellar/qt5/5.7.0/lib/cmake/Qt5Test \
--D Qt5Widgets_DIR=/usr/local/Cellar/qt5/5.7.0/lib/cmake/Qt5Widgets \
--D Qt5OpenGL_DIR=/usr/local/Cellar/qt5/5.7.0/lib/cmake/Qt5OpenGL \
+-D QT_QMAKE_EXECUTABLE=/Users/username/.pyenv/versions/anaconda2-4.2.0/bin/qmake \
+-D Qt5Concurrent_DIR=/Users/username/.pyenv/versions/anaconda2-4.2.0//lib/cmake/Qt5Concurrent \
+-D Qt5Core_DIR=/Users/username/.pyenv/versions/anaconda2-4.2.0/lib/cmake/Qt5Core \
+-D Qt5Gui_DIR=/Users/username/.pyenv/versions/anaconda2-4.2.0/lib/cmake/Qt5Gui \
+-D Qt5Test_DIR=/Users/username/.pyenv/versions/anaconda2-4.2.0/lib/cmake/Qt5Test \
+-D Qt5Widgets_DIR=/Users/username/.pyenv/versions/anaconda2-4.2.0/lib/cmake/Qt5Widgets \
+-D Qt5OpenGL_DIR=/Users/username/.pyenv/versions/anaconda2-4.2.0/lib/cmake/Qt5OpenGL \
+-D BUILD_EXAMPLES=ON \
 -D WITH_MATLAB=OFF -D WITH_CUDA=OFF -D WITH_CUFFT=OFF ..
+make -j8
 sudo make install
 ```
 Pythonのモジュールは
