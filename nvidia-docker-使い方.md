@@ -62,3 +62,18 @@ pip3 install chainer
 ```
 
 でだいたい使える状態になる。
+
+## docker commitで後付けマウント・ポート転送
+
+現在のコンテナの状態をcommitでイメージ化して，それをコンテナにする。当然容量を食うので注意
+
+```bash
+nvidia-docker commit [-m "(説明)"] (ContainerID) (NewImageName)
+nvidia-docker images
+```
+
+commitをやると結構時間がかかる。その後でimagesでNewImageNameが並ぶか確認し，成功してたらコンテナはdocker rmで消して良い(怖いなら後で)。あとは新しいイメージでrunする。
+
+```bash
+nvidia-docker run -it --name ub_pcl -p 2022:22 -v$HOME/dockermount:/mnt (NewImageName) /bin/bash
+```
