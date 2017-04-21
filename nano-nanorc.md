@@ -56,3 +56,19 @@ man nanorc
 ```
 
 で色々と機能がある。(manが入ってれば)
+
+## ハイライトの設定ファイルが無い場合
+
+[例えばCの設定ファイル](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/other/c.nanorc)をダウンロードして、
+
+```bash
+cat c.nanorc >> ~/.nanorc
+```
+で自分の.nanorcに付け足す。
+
+または上記の設定ファイルの内容をコピーして
+```bash
+nano ~/.nanorc
+```
+で編集して貼り付ける。
+
