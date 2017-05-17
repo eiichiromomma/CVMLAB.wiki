@@ -54,6 +54,8 @@ pip install chainer
 
 #### python3の場合
 ```bash
+apt update
+apt install aptitude git libhdf5-dev
 apt install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev 
 apt install python3-dev python3-numpy python3-pip python3-tk python3-matplotlib
 apt install python3-pyqt5 libzmq3-dev python3-scipy
