@@ -11,7 +11,8 @@ githubにはwikiの検索機能が無いので
 RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.com/eiichiromomma/CVMLAB/wiki.atom)から。
 
 # プログラミング
-* [[Chainer]] いわゆるDeepLearning
+* [[Caffe]] 代表的なDeep Learningのフレームワーク
+* [[Chainer]] PFNのDeep Learningフレームワーク
 * [[DICOM]] 昔作ったDICOM関係のソース
 * [[dlib]] Computer Vision関係のライブラリC++やPython
 * [[Excel]]
