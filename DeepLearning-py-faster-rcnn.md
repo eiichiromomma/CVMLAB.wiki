@@ -94,4 +94,4 @@ tools/demo.py
 ```
 で以下のように結果が出てくる。かなり速い。
 
-![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/py-faster-rcnn01.jpg)
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/py-faster-rcnn01.png)
