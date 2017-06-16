@@ -9,6 +9,7 @@
 * [[colinux]]
 * [[Chainer]]
 * [[Cygwin]]
+* [[DeepLearning]]
 * [[DICOM]]
 * [[dlib]]
 * [[Everun]]
