@@ -12,7 +12,7 @@ conda install -c conda-forge dominate
 git clone https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix
 cd pytorch-CycleGAN-and-pix2pix
 ```
-torchvisionが古いらしい。2回アンインストールでとどめを刺してる。([元ネタ](https://discuss.pytorch.org/t/solved-unsupported-operand-type-s-for-list-and-int-when-using-transforms-scale-function/1927/5)
+torchvisionが古いらしい。2回アンインストールでとどめを刺してる。([元ネタ](https://discuss.pytorch.org/t/solved-unsupported-operand-type-s-for-list-and-int-when-using-transforms-scale-function/1927/5))
 
 ```bash
 pip uninstall -y torchvision
