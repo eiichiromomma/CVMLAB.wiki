@@ -13,6 +13,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 # プログラミング
 * [[Caffe]] 代表的なDeep Learningのフレームワーク
 * [[Chainer]] PFNのDeep Learningフレームワーク
+* [[DeepLearning]] Deep Learning関係を色々動かしてみる
 * [[DICOM]] 昔作ったDICOM関係のソース
 * [[dlib]] Computer Vision関係のライブラリC++やPython
 * [[Excel]]
