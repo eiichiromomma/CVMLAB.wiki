@@ -1,4 +1,4 @@
-* ([[DeepLearning]]) OpenAI
+# ([[DeepLearning]]) OpenAI
 
 いろいろ
 
