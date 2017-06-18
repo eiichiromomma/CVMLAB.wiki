@@ -42,7 +42,19 @@ python -m visdom.server
 ```
 でサーバーを起動し、[http://localhost:8097/](http://localhost:8097/)に接続すると、学習の様子が見られる。
 
+mapsでの例
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/pytorch-CycleGAN01.png)
+
+datasetをhorse2zebraにすると例の馬がしまうまに変わるのも試せる
+
+epochが少ないころはあちこち間違えてグロくなる
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/pytorch-CycleGAN02.png)
+
+200 epochの後。
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/pytorch-CycleGAN03.png)
+
 
 ## pix2pix
 データセットのダウンロード
