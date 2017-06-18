@@ -1,4 +1,4 @@
-# (OpenAI) DQN
+# ([[OpenAI]]) DQN
 
 [OpenAIのBaselines](https://github.com/openai/baselines)でDQNを試してみた。(ほぼReadme)
 
