@@ -4,6 +4,7 @@
 
 ## 動かしてみた
 
+* [[OpenAI]] 人工知能関連の非営利団体が提供する色々
 * [[py-faster-rcnn|DeepLearning py-faster-rcnn]] Faster RCNNのpython版
 * [[pytorch CycleGAN and pix2pix|DeepLearning pytorch CycleGAN and pix2pix]] pytorchのCycleGANとpix2pix実装
 
