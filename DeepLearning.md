@@ -13,4 +13,6 @@
 
 * [[Caffe]] 代表的なDeep Learningのフレームワーク
 * [[Chainer]] PFNのDeep Learningフレームワーク
+* [[CUDA|DeepLearning CUDA]] CUDA環境の構築
 * [[nvidia-docker]] GPUが楽に使えるDocker
+
