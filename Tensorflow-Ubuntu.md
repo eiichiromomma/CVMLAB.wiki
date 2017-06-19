@@ -1,5 +1,18 @@
 # ([[Tensorflow]]) [[Ubuntu]]
 
+今は
+```bash
+pip install tensorflow-gpu
+```
+または
+```bash
+pip install tensorflow
+```
+で直ぐ使える。
+
+CUDA環境の構築は[[DeepLearning CUDA]]を参照。
+
+# 旧情報
 [[Ubuntu]] LTS(14.04)での[[Anaconda|Python Anaconda]]用Tensorflow導入メモ (古い)
 
 ## CUDA
