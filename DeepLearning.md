@@ -4,11 +4,12 @@
 
 ## 動かしてみた
 
+* [[chainer-DCGAN |DeepLearning chainer-DCGAN]] DCGANのChainer実装
+* [[face_classification|DeepLearning Keras face_classification]] 顔検知と感情および性別検知をKerasで
 * [[OpenAI]] 人工知能関連の非営利団体が提供する色々
 * [[PointNet|DeepLearning Tensorflow PointNet]] Deep Learningを使った点群のSegmentation
 * [[py-faster-rcnn|DeepLearning py-faster-rcnn]] Faster RCNNのpython版
 * [[pytorch CycleGAN and pix2pix|DeepLearning pytorch CycleGAN and pix2pix]] pytorchのCycleGANとpix2pix実装
-* [[face_classification|DeepLearning Keras face_classification]] 顔検知と感情および性別検知をKerasで
 
 ## 環境
 
