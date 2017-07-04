@@ -27,6 +27,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[nano]] コンソール上で動くエディタ GNU nano
 * [[OpenCV]] Open Sourceな画像処理ライブラリ。
 * [[OpenCVSharp]] OpenCVの.Net Frameworkラッパー
+* [[OpenMVG]] Multi View Geometryをお手軽に
 * [[ODE]] OpenDynamicsEngine: Open Sourceな物理計算エンジン
 * [[OSG]] OpenSceneGraph: 3Dシーングラフライブラリ
 * [[ParaView]] 可視化ツール。Pythonなどでスクリプトも書ける
