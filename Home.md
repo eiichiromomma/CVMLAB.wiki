@@ -52,6 +52,8 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[Everun]]
 * [[FreeBSD]]
 * [[FreeNAS]]
+* [[JetsonTK1]] tegraのテストボード
+* [[JetsonTX2]] tegraのテストボード
 * [[Kinect]]
 * [[MacOSX]]
 * [[MicroEnableIII]] CameraLink用フレームグラバーのSDKの利用
