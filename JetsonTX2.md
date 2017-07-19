@@ -1,4 +1,4 @@
-# [[JestonTX2]]
+# [[JetsonTX2]]
 
 Jetson TX2で色々動かしてみる。
 
