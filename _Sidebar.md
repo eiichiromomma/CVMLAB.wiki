@@ -23,6 +23,8 @@
 * [[FreeNAS]]
 * [[GAlib]]
 * [[gnuplot]]
+* [[JetsonTK1]]
+* [[JetsonTX2]]
 * [[Kinect]]
 * [[LAPACK]]
 * [[LaTeX]]
