@@ -43,3 +43,7 @@ Webcamでリアルタイム処理をしたい場合は
 ./darknet detector demo cfg/coco.data cfg/yolo.cfg yolo.weights -c 1
 ```
 で2.7FPSくらいで動く。
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Yolo01.png)
+
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Yolo02.png)
