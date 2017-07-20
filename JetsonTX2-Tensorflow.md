@@ -183,7 +183,7 @@ wget --no-check-certificate  https://github.com/HIPS/hypergrad/raw/master/data/m
 python mnist_deep.py --data_dir=MNIST_data/
 ```
 
-ちなみにtegrastatusをsudo付きで実行すると、GPUの使用状況が不親切ながらも分かる。(GR3D 60%@140みたいに出てきて、60%稼働率で1.40GHzらしい)
+ちなみにtegrastatusをsudo付きで実行すると、GPUの使用状況が不親切ながらも分かる。(GR3D 89@1122みたいに出てきて、89%稼働率で1.122GHzらしい)
 
 ```bash
 sudo ./tegrastatus
