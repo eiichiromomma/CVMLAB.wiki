@@ -47,3 +47,5 @@ Webcamでリアルタイム処理をしたい場合は
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Yolo01.png)
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Yolo02.png)
+
+部屋が汚いのはご愛嬌
