@@ -46,6 +46,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV Xcode]]
 * [[OpenCV saturate_cast]]
 * [[OpenCV v1tov2]]
+* [[JetsonTX2|JetsonTX2 OpenCV]] Jetson TX2で最新のOpenCVを使う
 
 ## 旧情報
 
