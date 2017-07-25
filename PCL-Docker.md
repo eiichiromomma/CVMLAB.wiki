@@ -23,26 +23,29 @@ makeで-j指定する数はこのCPU数が限界。
 
 とりあえずコンテナを作る。--security-opt seccomp=unconfinedオプションを付けないとgdbが動かない(セキュリティレベルを下げることになるので他の用途に使わない)
 
-#### dockerの場合
+#### docker(Ubuntu)の場合
+
+Ubuntuの場合、[元ネタ](http://postd.cc/running-gui-apps-with-docker/)にあるようにX11のソケットを共有するのが手っ取り早い。
+
 ```bash
-docker run -it --name ub_pcl --security-opt seccomp=unconfined -v$HOME/dockermount:/mnt ubuntu /bin/bash
+docker run -it --name ub_pcl --security-opt seccomp=unconfined -e DISPLAY=$DISPLAY -v/tmp/.X11-unix:/tmp/.X11-unix -v$HOME/dockermount:/mnt ubuntu /bin/bash
 ```
-#### macOSの場合
+#### docker for macOSの場合
 
 ```bash
 docker run -it --name ub_pcl --security-opt seccomp=unconfined -p 2022:22 -v$HOME/dockermount:/mnt ubuntu /bin/bash
 ```
 
-#### nvidia-dockerの場合
+#### nvidia-docker(Ubuntu)の場合
 ```bash
-nvidia-docker run -it --name ub_pcl --security-opt seccomp=unconfined -v$HOME/dockermount:/mnt nvidia/cuda /bin/bash
+nvidia-docker run -it --name ub_pcl --security-opt seccomp=unconfined -e DISPLAY=$DISPLAY -v/tmp/.X11-unix:/tmp/.X11-unix -v$HOME/dockermount:/mnt nvidia/cuda:8.0-devel /bin/bash
 ```
 
 ### コンテナでの作業
 ```bash
 apt update
 apt install -y vim
-vim /etc/src/source.lst
+vim /etc/apt/source.lst
 ```
 として
 ```
@@ -66,7 +69,7 @@ libopenni2-0 openni2-doc cmake \
 cmake-qt-gui cmake-curses-gui python-dev \
 python-sphinx python-sphinxcontrib-docbookrestapi \
 openssh-server libproj-dev libboost-all-dev \
-net-tools vnc4server xfce4 curl
+net-tools curl
 ```
 
 ※VTKは5.8だとTutorialのQtが使える。指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
@@ -94,7 +97,7 @@ libopenni2-0 openni2-doc cmake \
 cmake-qt-gui cmake-curses-gui python-dev \
 python-sphinx python-sphinxcontrib-docbookrestapi \
 openssh-server libproj-dev libboost-all-dev \
-net-tools vnc4server xfce4 curl \
+net-tools curl \
 libqt5x11extras5-dev  libqt5designercomponents5 qttools5-dev-tools \
 qttools5-dev qttools5-private-dev qtxmlpatterns5-dev-tools qtsystems5-dev qtquick1-5-dev
 ```
