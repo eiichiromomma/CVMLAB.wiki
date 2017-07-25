@@ -69,7 +69,7 @@ libopenni2-0 openni2-doc cmake \
 cmake-qt-gui cmake-curses-gui python-dev \
 python-sphinx python-sphinxcontrib-docbookrestapi \
 openssh-server libproj-dev libboost-all-dev \
-net-tools curl
+net-tools curl libsuitesparse-dev
 ```
 
 ※VTKは5.8だとTutorialのQtが使える。指定するとQVTK_INCLUDE_DIRとQVTK_LIBRARYの項目が出てくる。
@@ -97,7 +97,7 @@ libopenni2-0 openni2-doc cmake \
 cmake-qt-gui cmake-curses-gui python-dev \
 python-sphinx python-sphinxcontrib-docbookrestapi \
 openssh-server libproj-dev libboost-all-dev \
-net-tools curl \
+net-tools curl libsuitesparse-dev \
 libqt5x11extras5-dev  libqt5designercomponents5 qttools5-dev-tools \
 qttools5-dev qttools5-private-dev qtxmlpatterns5-dev-tools qtsystems5-dev qtquick1-5-dev
 ```
