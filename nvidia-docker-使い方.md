@@ -48,7 +48,7 @@ apt update
 apt install aptitude python-dev python-numpy python-pip git libhdf5-dev
 apt install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk
 apt install python-matplotlib imagemagick ssh vim pyqt5-dev libzmq3-dev python-scipy
-pip install pillow h5py protobuf jupyter ipython
+pip install pillow h5py protobuf jupyter ipython==5.4.1
 pip install chainer
 ```
 
