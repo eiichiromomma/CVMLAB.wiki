@@ -10,7 +10,7 @@
 
 ```bash
 mkdir  dockermount
-sudo nvidia-docker run -it --name nv-chainer -v $HOME/dockermount/:/mnt nvidia/cuda:cudnn-devel /bin/bash
+sudo nvidia-docker run -it --name nv-chainer -v $HOME/dockermount/:/mnt nvidia/cuda:8.0-cudnn6-devel /bin/bash
 ```
 といった感じでコンテナnv-chainerが作れる。$HOMEのdockermountフォルダがコンテナの/mntにマウントされる。
 一旦コンテナを作ったら
