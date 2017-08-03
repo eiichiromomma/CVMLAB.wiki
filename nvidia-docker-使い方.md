@@ -4,7 +4,7 @@
 
 ## イメージの選択
 
-[ここ](https://github.com/NVIDIA/nvidia-docker/wiki/CUDA)にある中から選ぶ。基本的にnvidia/cuda:cudnn-develで良い。(HOST機のGPU次第)
+[ここ](https://github.com/NVIDIA/nvidia-docker/wiki/CUDA)にある中から選ぶ。基本的にnvidia/cuda:8.0-cudnn6-develで良い。(HOST機のGPU次第。古いイメージが残っているとそのまま古いのが使われることもあるのでバージョン指定した方が良い。)
 
 ## chainer用のコンテナ
 
