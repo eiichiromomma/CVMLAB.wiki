@@ -104,7 +104,7 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D Qt5Widgets_DIR=$HOME/anaconda/lib/cmake/Qt5Widgets \
 -D Qt5OpenGL_DIR=$HOME/anaconda/lib/cmake/Qt5OpenGL ..
 make -j4
-sudo make install
+make install
 ```
 
 #### pyenv + Anaconda3の場合
@@ -131,7 +131,7 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D Qt5Widgets_DIR=$HOME/.pyenv/versions/anaconda3-4.2.0/lib/cmake/Qt5Widgets \
 -D Qt5OpenGL_DIR=$HOME/.pyenv/versions/anaconda3-4.2.0/lib/cmake/Qt5OpenGL ..
 make -j4
-sudo make install
+make install
 ```
 
 
