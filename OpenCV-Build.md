@@ -93,7 +93,6 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D BUILD_TESTS=OFF \
 -D WITH_QT=ON \
 -D WITH_OPENGL=ON \
--D BUILD_EXAMPLES=ON \
 -D OPENCV_EXTRA_MODULES_PATH=$HOME/sandbox/opencv_contrib/modules \
 -D OPENCV_ENABLE_NONFREE=ON \
 -D QT_QMAKE_EXECUTABLE=$HOME/anaconda/bin/qmake \
@@ -106,6 +105,37 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 make -j4
 make install
 ```
+#### Anacondaの仮想環境の場合
+
+上のanacondaをanaconda/envs/envnameに置き換えれば良い。
+但し、CMakeCache.txtを削除しておかないと、Python Interpreterが更新されないので注意。
+例えば、
+```bash
+rm CMakeCache.txt
+conda create -n ocv numpy scipy jupyter ipython matplotlib
+source activate ocv
+```
+のように環境ocvを作った場合
+
+```bash
+cmake -D CMAKE_BUILD_TYPE=RELEASE \
+-D CMAKE_INSTALL_PREFIX=$HOME/anaconda/envs/ocv/ \
+-D PYTHON_EXECUTABLE=$HOME/anaconda/envs/ocv/bin/python3 \
+-D BUILD_PERF_TESTS=OFF \
+-D BUILD_TESTS=OFF \
+-D WITH_QT=ON \
+-D WITH_OPENGL=ON \
+-D OPENCV_EXTRA_MODULES_PATH=$HOME/sandbox/opencv_contrib/modules \
+-D OPENCV_ENABLE_NONFREE=ON \
+-D QT_QMAKE_EXECUTABLE=$HOME/anaconda/envs/ocv/bin/qmake \
+-D Qt5Core_DIR=$HOME/anaconda/envs/ocv/lib/cmake/Qt5Core \
+-D Qt5Concurrent_DIR=$HOME/anaconda/envs/ocv//lib/cmake/Qt5Concurrent \
+-D Qt5Gui_DIR=$HOME/anaconda/envs/ocv/lib/cmake/Qt5Gui \
+-D Qt5Test_DIR=$HOME/anaconda/envs/ocv/lib/cmake/Qt5Test \
+-D Qt5Widgets_DIR=$HOME/anaconda/envs/ocv/lib/cmake/Qt5Widgets \
+-D Qt5OpenGL_DIR=$HOME/anaconda/envs/ocv/lib/cmake/Qt5OpenGL ..
+```
+とする。
 
 #### pyenv + Anaconda3の場合
 
@@ -120,7 +150,6 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D BUILD_TESTS=OFF \
 -D WITH_QT=ON \
 -D WITH_OPENGL=ON \
--D BUILD_EXAMPLES=ON \
 -D OPENCV_EXTRA_MODULES_PATH=$HOME/sandbox/opencv_contrib/modules \
 -D OPENCV_ENABLE_NONFREE=ON \
 -D QT_QMAKE_EXECUTABLE=$HOME/.pyenv/versions/anaconda3-4.2.0/bin/qmake \
