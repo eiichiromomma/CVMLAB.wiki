@@ -36,6 +36,8 @@ cmake -D OPENCV_ENABLE_NONFREE=ON -D OPENCV_EXTRA_MODULES_PATH=../../opencv_cont
 
 ## [[Python]] module
 
+※基本的にAnaconda, Homebrew, apt等のパッケージを使うのがオススメだが、[[OpenCV-謎エラー]]を回避したり、最新版を使いたい時はビルドが必要。
+
 過去に色々書いたがPython moduleについてはややこしいので再整理。
 
 1. cv2が参照するライブラリ(libopencv_*)はビルド時に生成・参照したもの(or 同条件で生成・参照したもの)でないと動かない
