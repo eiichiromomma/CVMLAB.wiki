@@ -2,6 +2,8 @@
 
 ## Pythonモジュールのcv2のMatcher付近
 
+※OpenCV 3.3でようやく修正されたので、それ以前のバージョンでは下記の対策が必要。
+
 ```
 opencv-3.1.0/modules/python/src2/cv2.cpp:163: error: (-215) The data should normally be NULL! in function allocate
 ```
