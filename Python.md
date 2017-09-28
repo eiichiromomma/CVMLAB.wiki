@@ -16,6 +16,7 @@ Pythonに関して色々
 ## パッケージ関係
 
 * [[Dlib| dlib python]] Computer Vision関係の詰め合わせ
+* [[cv2 macOS|Python cv2 macOS]] macOSでのインポートエラー
 * [[Python OpenCV3]] OpenCV3への移行
 * [[Python OpenNI2]] KinectやXtion Pro
 * [[Python VTK]] 可視化ライブラリ
