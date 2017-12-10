@@ -1,4 +1,4 @@
-([[Python]]) Kivy
+# ([[Python]]) Kivy
 
 マルチプラットフォームなPython用GUIフレームワーク
 
