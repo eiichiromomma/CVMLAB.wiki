@@ -17,11 +17,12 @@ Pythonに関して色々
 
 * [[Dlib| dlib python]] Computer Vision関係の詰め合わせ
 * [[cv2 macOS|Python cv2 macOS]] macOSでのインポートエラー
-* [[Python OpenCV3]] OpenCV3への移行
-* [[Python OpenNI2]] KinectやXtion Pro
-* [[Python VTK]] 可視化ライブラリ
-* [[Python pyglet]] 画像、動画の表示、音声の再生、OpenGLの描画を行なうライブラリ
-* [[Python pylearn2]] 機械学習
+* [[Kivy|Python Kivy]] Windows, macOS, Linuxで使えるGUIフレームワーク
+* [[OpenCV3 |Python OpenCV3]] OpenCV3への移行
+* [[OpenNI2| Python OpenNI2]] KinectやXtion Pro
+* [[VTK|Python VTK]] 可視化ライブラリ
+* [[pyglet|Python pyglet]] 画像、動画の表示、音声の再生、OpenGLの描画を行なうライブラリ
+* [[pylearn2|Python pylearn2]] 機械学習
 
 ## 旧情報
 
