@@ -56,7 +56,7 @@ anaconda show 配布者/パッケージ名
 ```
 を打つとインストール方法を表示してくれる。配布者については画像関係の場合menpoが確実。
 
-##### 例 OpenCVの場合
+### 例 OpenCVの場合
 
 ```
 conda search opencv
@@ -92,6 +92,14 @@ conda install -c https://conda.anaconda.org/menpo opencv3
 
 ### WindowsのPython3.6(Anaconda)でのopencv3 (2017/4/11)
 
+#### pipで入る (2017/12)
+
+```
+pip install opencv-contrib-python
+```
+下の最新版が入る。
+
+#### 旧情報
 Python3.6には非対応なので、whlファイルを拾ってきてpipでインストールする 
 [ここ](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv)からopencv_python‑3.2.0+contrib‑cp36‑cp36m‑win_amd64.whl を拾ってきて(Downloadsにある前提)
 
