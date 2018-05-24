@@ -52,6 +52,8 @@
 * [[Python]]
 * [[R]]
 * [[RaspberryPi]]
+* [[Realsense]]
+* [[ROS]]
 * [[RSJ2011]]
 * [[Ruby]]
 * [[Scilab]]
