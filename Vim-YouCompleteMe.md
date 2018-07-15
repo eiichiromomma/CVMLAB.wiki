@@ -3,7 +3,14 @@
 様々な言語に対応した補完機能Plugin
 
 ## Macでの注意
+### homebrewでHEADを使う場合
 
+```bash
+brew install --HEAD --with-gettext --with-override-system-vi vim
+```
+でvimをHEADで入れる。
+
+### MacVimを使う場合
 Homebrewのvimはダメなのでアンインストールしておく。
 
 MacVim kaoriya版をインストールして/usr/local/binにシンボリックリンクを貼る
