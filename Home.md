@@ -26,6 +26,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[MATLAB]] 商用数値計算ソフト。最近は何でもアリ
 * [[Mono]] Linux上でWindows.Formsアプリケーションを動かす
 * [[nano]] コンソール上で動くエディタ GNU nano
+* [[Open3D]] Point CloudをPythonで手軽に扱える
 * [[OpenCV]] Open Sourceな画像処理ライブラリ。
 * [[OpenCVSharp]] OpenCVの.Net Frameworkラッパー
 * [[OpenMVG]] Multi View Geometryをお手軽に
