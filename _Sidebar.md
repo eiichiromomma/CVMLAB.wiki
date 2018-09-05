@@ -39,6 +39,7 @@
 * [[nano]]
 * [[nvidia-docker]]
 * [[ODE]]
+* [[Open3D]]
 * [[OpenCV]]
 * [[OpenCVSharp]]
 * [[OpenMVG]]
