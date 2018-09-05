@@ -9,6 +9,7 @@
 * [[Caffe]]
 * [[Chainer]]
 * [[colinux]]
+* [[colmap]]
 * [[Cygwin]]
 * [[DeepLearning]]
 * [[DICOM]]
