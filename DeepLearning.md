@@ -20,4 +20,5 @@
 * [[CUDA|DeepLearning CUDA]] CUDA環境の構築
 * [[JetsonTX2]] tegraのテストボード
 * [[nvidia-docker]] GPUが楽に使えるDocker
+* [[Tensorflow]] Googleのフレームワーク
 
