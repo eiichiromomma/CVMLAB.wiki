@@ -1,4 +1,4 @@
-([[PlaidML]])
+([[DeepLearning]])-([[PlaidML]])
 ---
 
 マルチプラットフォームなDeep Learningフレームワーク。metail対応なのでmacOSのAMDのGPUもそれなりの速さで使える。
