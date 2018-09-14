@@ -48,6 +48,7 @@
 * [[ParaView]]
 * [[PCL]]
 * [[Phidgets]]
+* [[PlaidML]]
 * [[PLplot]]
 * [[POVRay]]
 * [[PowerPoint]]
