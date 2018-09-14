@@ -1,7 +1,7 @@
 ([[DeepLearning]]) [[PlaidML]]
 ---
 
-マルチプラットフォームなDeep Learningフレームワーク。metail対応なのでmacOSのAMDのGPUもそれなりの速さで使える。
+マルチプラットフォームなDeep Learningフレームワーク。Metal対応なのでmacOSのAMDのGPUもそれなりの速さで使える。
 
 * [配布元](https://github.com/plaidml/plaidml)
 * [[plaidvision | PlaidML-plaidvision]] WebCAMを使ったPlaidMLの物体認識サンプル
