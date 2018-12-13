@@ -26,13 +26,13 @@ gitから拾ってきてそのまま使おうとすると
 #### 解決法
 
 ```bash
- $ git clone https://github.com/DeNA/PyTorch_YOLOv3.git
- $ cd PyTorch_YOLOv3
- $ conda create -n PyTorchYOLOv3 python==3.6.7 numpy cython
- $ pip install 
- $ pip install -r requirements/requirements.txt
- $ pip uninstall torch
- $ conda install pytorch torchvision cuda90 -c pytorch
+$ git clone https://github.com/DeNA/PyTorch_YOLOv3.git
+$ cd PyTorch_YOLOv3
+$ conda create -n PyTorchYOLOv3 python==3.6.7 numpy cython
+$ source activate PyTorchYOLOv3
+$ pip install -r requirements/requirements.txt
+$ pip uninstall torch
+$ conda install pytorch torchvision cuda90 -c pytorch
 ```
 でようやく使える準備が整う。
 
