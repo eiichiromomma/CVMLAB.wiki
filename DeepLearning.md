@@ -11,7 +11,7 @@
 * [[PointNet|DeepLearning Tensorflow PointNet]] Deep Learningを使った点群のSegmentation
 * [[py-faster-rcnn|DeepLearning py-faster-rcnn]] Faster RCNNのpython版
 * [[pytorch CycleGAN and pix2pix|DeepLearning pytorch CycleGAN and pix2pix]] pytorchのCycleGANとpix2pix実装
-* [[PyTorch YOLOv3][DeepLearning PyTorch YOLOv3]] PyTorchでのYOLOv3実装を動かす
+* [[PyTorch YOLOv3|DeepLearning PyTorch YOLOv3]] PyTorchでのYOLOv3実装を動かす
 * [[Yolo|JetsonTX2 Yolo]] YOLO: Real-Time Object Detection (Jetson TX2)
 
 ## 環境
