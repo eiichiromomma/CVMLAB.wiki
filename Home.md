@@ -72,6 +72,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 
 # 研究室でのソフト等の利用
 * [[3ds_max]] 3ds maxやPoserに関する話
+* [[CloudCompare]] PCLデータも扱える点群処理ソフト
 * [[coLinux]] Windows上でLinuxを使う
 * [[FDS]] NISTが配布する火災シミュレータ
 * [[gnuplot]] 便利なプロットツール
