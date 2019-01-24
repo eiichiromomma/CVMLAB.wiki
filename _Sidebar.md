@@ -8,6 +8,7 @@
 * [[Books]]
 * [[Caffe]]
 * [[Chainer]]
+* [[CloudCompare]]
 * [[colinux]]
 * [[colmap]]
 * [[Cygwin]]
