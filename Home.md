@@ -85,6 +85,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 
 # ゼミ資料など
 * [[Books]] 書籍紹介
+* [[gasyori100]] [画像処理100本ノック](https://github.com/yoyoyo-yo/Gasyori100knock) の準備 (Anaconda3)
 * [[LTspice]]
 * [[文書作成]] 原稿作成時の色々
 * [[論文メモ]]
