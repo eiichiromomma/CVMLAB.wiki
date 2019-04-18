@@ -32,7 +32,7 @@ cd Documents\Gasyori100knock-master
 pipコマンドで必要なパッケージをインストール
 
 ```bash
-pip install -r requirement.txt
+pip install -r requirements.txt
 ```
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/IP100-06.PNG)
