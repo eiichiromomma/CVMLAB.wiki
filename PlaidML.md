@@ -11,7 +11,7 @@
 配布元に書いてある通りにやればpipだけで導入できる。virtualenvのところだけcondaに置き換えて作業する。
 
 ```bash
-conda create -n plaidml python==3.6
+conda create -n plaidml python=3.6
 source activate plaidml
 pip install plaidml-keras plaidbench
 ```
