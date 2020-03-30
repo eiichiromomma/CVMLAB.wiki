@@ -3,7 +3,7 @@
 WindowsのLinux環境の側面だけならWSLも便利だが，コンテナは使えた方が何かと便利
 
 ## トピック
-
+* [[Docker CEでDeep Learning環境の構築(Ubuntu)|DeepLearning-DockerCE]] 新しいDockerでGPUも使う方法
 * [[PCLでのDockerによる環境構築|PCL-Docker]] (ほぼここの内容を分離しただけ)
 
 ## 起動時の注意
