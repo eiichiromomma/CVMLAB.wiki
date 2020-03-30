@@ -19,6 +19,7 @@
 * [[Caffe]] 代表的なDeep Learningのフレームワーク
 * [[Chainer]] PFNのDeep Learningフレームワーク
 * [[CUDA|DeepLearning CUDA]] CUDA環境の構築
+* [[DockerCE|DeepLearning DockerCE]] Docker CE+CUDA+リモート環境の構築
 * [[JetsonTX2]] tegraのテストボード
 * [[nvidia-docker]] GPUが楽に使えるDocker
 * [[PlaidML]] macOSのMetal対応フレームワーク
