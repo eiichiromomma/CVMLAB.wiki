@@ -93,4 +93,4 @@ iPadで色々(Apple Pencilはあった方が良い)
 
 10. 「写真」アプリに保存されるので，動画を確認
 
-11. 共有なりiCloudなりでPCへ取り込んで編集あるいはアップロード。
+11. 共有なりiCloudなりでPCへ取り込んで編集あるいはアップロード。 (容量がデカいので[Handbrake](https://github.com/eiichiromomma/CVMLAB/wiki/%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E8%AC%9B%E7%BE%A9-macOS#handbrake)を使うと圧縮できる)
