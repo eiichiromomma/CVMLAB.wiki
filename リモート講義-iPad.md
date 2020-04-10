@@ -4,25 +4,32 @@ iPadで色々(Apple Pencilはあった方が良い)
 
 ## 推奨アプリ
 
+手書きソフトに関しては
+* PDFインポートが出来るか (Whiteboardはできない)
+* 強制終了したときに書いていたデータが残るか(iCloud同期等)
+* PDFエクスポートできるか
+* Apple Pencilに対応しているか(当たり前のレベルで対応している)
+あたりがポイント
+
 ### Keynote
 
 * 講義をKeynoteでやっていた人には向いている
 * ペンの利用はスムースだがプレゼンで書き込んだ内容は保持されない
 
-### PowerPoint
+### [PowerPoint](https://apps.apple.com/jp/app/microsoft-powerpoint/id586449534)
 
 * 講義をPowerPointでやっていた人には向いている
 * ペンの利用は多少慣れが必要
 * ペンでの描画がイマイチ
 
-### Noteshelf (要スライドのPDF変換), GoodNotes
+### [Noteshelf](https://apps.apple.com/jp/app/noteshelf/id1271086060) (要スライドのPDF変換), [GoodNotes](https://apps.apple.com/jp/app/goodnotes-5/id1444383602)
 
 * 有料
 * ドキュメントとしてPDFをインポートでき，自動保存されるのでペン入れと同じ感覚で使える
 * PDFでのエクスポートも可能なのでAnnotatedな資料として後で配布できる(背景を含めた保存が必要)
 * ペンの種類が豊富，選択しての移動等も可能
 
-### Microsoft Whiteboard
+### [Microsoft Whiteboard](https://apps.apple.com/jp/app/microsoft-whiteboard/id1352499399)
 * 無料
 * 板書オンリー向け
 * 画像は1枚ずつなら貼れる
@@ -38,7 +45,7 @@ iPadで色々(Apple Pencilはあった方が良い)
 * エクスポートが謎
 * 使い勝手はそこそこ良い
 
-### Note Always
+### [Note Always](https://apps.apple.com/jp/app/note-always/id1108733742)
 * 有料
 * 使い勝手はかなり良い
 * 板書オンリー向け
