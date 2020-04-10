@@ -34,7 +34,7 @@ Macを使って講義をする
 
 ### [Handbrake](https://handbrake.fr/)
 * 定番のエンコーダ [[iPad|リモート講義 iPad]]で作成した動画の圧縮に使える
-* 起動してpresetからFast 480p30やVery Fast 480p30あたりを選択して，Startすると，Save asの場所に圧縮された動画が保存される。
+* 起動して動画を選び，presetからFast 480p30やVery Fast 480p30あたりを選択して，Startすると，Save asの場所に圧縮された動画が保存される。
 
 ## 非GUI
 
