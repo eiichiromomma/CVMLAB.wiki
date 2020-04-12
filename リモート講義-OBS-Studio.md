@@ -1,4 +1,4 @@
-# ([[リモート講義]]) OBS
+# ([[リモート講義]]) OBS Studio
 
 PIP(いわゆるワイプ)でスライドにペンも記録したい場合は[OBS Studio](https://obsproject.com/ja )を使う
 
