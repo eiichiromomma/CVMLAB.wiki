@@ -5,7 +5,7 @@ Macを使って講義をする
 ## 動画作成でのメモ
 
 ### [[Youtube Studio|リモート講義 Youtube Studio]]
-* 別途記載
+* 別途記載予定
 
 ### [[OBS Studio|リモート講義 OBS Studio]]
 * 別途記載
