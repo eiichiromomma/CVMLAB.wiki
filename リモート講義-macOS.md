@@ -58,3 +58,9 @@ ffmpeg -safe 0 -f concat -i concat.txt -c:v copy -c:a copy -map 0:v -map 0:a tes
 ```
 のようにconcat命令でくっつけたファイルをtest.mkvに保存する。
 なので，間違えたりしたときも，そこで録画を止めずに撮り流して後でカットすれば良い。
+
+で，mp4にしたい場合は
+```bash
+ffmpeg -i test.mkv out.mp4
+```
+で変換できる。(concatで出力をmp4にすると音声が消えたので分けて使っている)
