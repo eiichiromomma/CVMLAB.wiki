@@ -128,6 +128,7 @@ FPS(共通値): frames / secondの略で，講義配信なので29.97で十分
 
 ## OBS-VirtualCam
 
+* Windows専用 (macOS用で[似たもの](https://github.com/johnboiles/obs-mac-virtualcam)もあるがまだ制約が多い
 * WebCAMのフリをしてくれるので，Google Hangouts meet, MS Teams, Zoom等のビデオデバイス設定からOBS Studioの映像を選べるようになる
 * 動作が変なときはOSごと再起動すると直る
 
