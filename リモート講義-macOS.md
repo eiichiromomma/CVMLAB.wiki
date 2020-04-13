@@ -47,8 +47,14 @@ ffmpeg -ss 00:00 -i take1.mkv -t 00:02:46 test-1.mkv
 ffmpeg -ss 03:40 -i take1.mkv  test-2.mkv
 ```
 で，くっつけるには
-```bash
-ffmpeg -i "concat:test-1.mkv|test-2.mkv" test.mkv
 ```
-のようにconcat命令でくっつける。
+file test-1.mkv
+file test-2.mkv
+```
+というテキストファイルを作り(ここではconcat.txtと名付ける)
+
+```bash
+ffmpeg -safe 0 -f concat -i concat.txt -c:v copy -c:a copy -map 0:v -map 0:a test.mkv
+```
+のようにconcat命令でくっつけたファイルをtest.mkvに保存する。
 なので，間違えたりしたときも，そこで録画を止めずに撮り流して後でカットすれば良い。
