@@ -87,7 +87,7 @@ FPS(共通値): frames / secondの略で，講義配信なので29.97で十分
 ![](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/OBS12.png)
 
 2. 「エフェクトフィルタ」の「+」ボタンから「クロマキー」を選ぶ
-![](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/OBS012-2.png)
+![](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/OBS12-2.png)
 
 3. デフォルトが緑なので，緑の布を使っている場合はその場所がグレーに変わり透過していることを表している。任意の色も指定可能だが，ビビットな色の背景を使わないと，自分も透過するので注意
 ![](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/OBS13.png)
