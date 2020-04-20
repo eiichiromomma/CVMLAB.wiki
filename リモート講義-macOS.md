@@ -35,6 +35,8 @@ Macを使って講義をする
 ### [Handbrake](https://handbrake.fr/)
 * 定番のエンコーダ [[iPad|リモート講義 iPad]]で作成した動画の圧縮に使える
 * 起動して動画を選び，presetからFast 480p30やVery Fast 480p30あたりを選択して，Startすると，Save asの場所に圧縮された動画が保存される。
+* ※色々試した結果，Gmail Medium 5Minutes 480p30あたりが良い感じになる
+* 拡張子m4vはmp4に書き換えて問題無い。
 
 ## 非GUI
 
