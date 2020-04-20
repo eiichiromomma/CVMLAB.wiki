@@ -2,7 +2,7 @@
 
 みんな使っているので一応書いておく。
 
-## 推奨ソフトはOffice365のPowerPoint一択
+## 推奨ソフトはOffice365のPowerPoint一択 (Office 2019以降)
 ### 気に入ってる点
 * デフォルトでスライドショーを記録しようとするとWebCAMの映像をPIPで表示してくれる
     * サイズ変更や場所は変えられない(やりたければ[[OBS Studio|リモート講義 OBS Studio]])
