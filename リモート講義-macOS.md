@@ -42,27 +42,4 @@ Macを使って講義をする
 
 ### ffmpeg
 * [Homebrew](https://brew.sh/index_ja)でインストール可能
-
-例えば，take1.mkvファイルの02:46から03:40を削除したい場合，面倒だが00:00から02:46までと，03:40から最後までを切り抜き，くっ付ければ良い -ss は開始時間の指定，-iは入力ファイル，-tは長さ，最後は出力ファイルを意味する。
-```bash
-ffmpeg -ss 00:00 -i take1.mkv -t 00:02:46 test-1.mkv
-ffmpeg -ss 03:40 -i take1.mkv  test-2.mkv
-```
-で，くっつけるには
-```
-file test-1.mkv
-file test-2.mkv
-```
-というテキストファイルを作り(ここではconcat.txtと名付ける)
-
-```bash
-ffmpeg -safe 0 -f concat -i concat.txt -c:v copy -c:a copy -map 0:v -map 0:a test.mkv
-```
-のようにconcat命令でくっつけたファイルをtest.mkvに保存する。
-なので，間違えたりしたときも，そこで録画を止めずに撮り流して後でカットすれば良い。
-
-で，mp4にしたい場合は
-```bash
-ffmpeg -i test.mkv out.mp4
-```
-で変換できる。(concatで出力をmp4にすると音声が消えたので分けて使っている)
+* [[こっち|リモート講義 ffmpeg]]に移動
