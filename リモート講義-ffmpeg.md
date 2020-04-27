@@ -5,9 +5,9 @@
 ## 事例いろいろ
 
 ### 特定時間のみ抽出
-take1.mkvの00:00から02分46秒抽出してtest-1.mkvに保存したい場合
+take1.mkvの10:02から02分44秒抽出してtest-1.mkvに保存したい場合。-tは抽出する長さな点に注意
 ```bash
-ffmpeg -ss 00:00 -i take1.mkv -t 00:02:46 test-1.mkv
+ffmpeg -ss 00：10:02 -i take1.mkv -t 00:02:44 test-1.mkv
 ```
 
 ### 特定時間のカット
