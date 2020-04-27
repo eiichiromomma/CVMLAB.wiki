@@ -56,6 +56,16 @@ ffmpeg -i test.mkv out.mp4
 ```
 で変換できる。(concatで出力をmp4にすると音声が消えたので分けて使っている)
 
+### 圧縮
+640x480の講義動画だと 200kbpsくらいで十分なのでvbrを-vbで指定する
+
+```bash
+ffmpeg -i test.mkv -vb 200k out.mp4
+```
+GPUを使いたいときは
+```bash
+ffmpeg -i test.mkv -c:v h264_nvenc -vb 200k out.mp4
+```
 ### 音量調整
 take1.mkvの音量を1.5倍してtake1-1.mkvに保存する
 
