@@ -90,3 +90,44 @@ take1.mp4のアスペクト比は維持して高さを480pixelにしてtake1_480
 ```bash
 ffmpeg -i take1.mp4 -vf scale=-1:480 take1_480p.mp4
 ```
+
+### 字幕の追加(埋め込み)
+下のような.srtファイルを作る。ここではiPhoneCP01.srtというファイル名。
+
+srtファイルは雰囲気で作る。
+
+```
+1
+00:00:00,000 --> 00:00:09,000
+Koderで左下の+を押し，New Fileを選択してhelloworld.cと入力
+
+2
+00:00:09,000 --> 00:01:15,000
+右上のCreateを押して，表示されたファイルを選択し，プログラムを書く
+
+3
+00:01:15,000 --> 00:01:22,000
+キーボードを消して左上の←を押し，左上の家アイコンを押す
+
+4
+00:01:22,000 --> 00:01:24,000
+ファイルを左にスワイプしてManageを選ぶ
+
+5
+00:01:24,000 --> 00:01:37,000
+Shareを選んで"Save to Files"を選択し保存したい場所を選び右上の保存
+
+6
+00:01:37,000 --> 00:01:43,000
+※ideoneで使うのでhelloworld.cを開いてソースを全文コピーしておく
+```
+
+まずass形式に変換
+```bash
+ffmpeg -i iPhoneCP01.srt iPhoneCP01.ass
+```
+tmp.mp4にiPhoneCP01.assを字幕として書き込んで，iPhoneCP01.mp4に保存する例
+
+```bash
+ffmpeg -i tmp.mp4 -vf ass=iPhoneCP01.ass iPhoneCP01.mp4
+```
