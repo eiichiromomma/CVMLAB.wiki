@@ -4,11 +4,12 @@
 
 GUIで設定ができる各種アプリと違ってホームディレクトリに.nanorcというファイルを置き、そこに設定を記述する必要がある。
 
-※homebrewでインストールした場合は/usr/shareを/usr/local/shareに読み替え・書き換える。
-
 ## はじめにやること
 
-ホームディレクトリに.nanorcを作成する。 /usr/share/doc/nano にサンプルがあるときはそれをコピーして編集しても良い。以下無い場合
+### Cygwinの人
+
+ホームディレクトリに.nanorcを作成する。 /usr/share/doc/nano にサンプルがあるときはそれをコピーして編集しても良い。
+無い場合は以下をCygwin64ターミナルにコピペする。
 
 ```bash
 touch ~/.nanorc
@@ -22,6 +23,25 @@ echo set tabstospaces >> ~/.nanorc
 echo set autoindent >> ~/.nanorc
 echo 'include "/usr/share/nano/*.nanorc"' >> ~/.nanorc
 ```
+
+### macOS (Homebrewでインストールしたnano)の人
+上記設定から/usr/shareを/usr/local/shareに変えれば良く，以下をターミナルにコピペする。
+
+```bash
+touch ~/.nanorc
+echo set backup >> ~/.nanorc
+echo "# set casesensitive" >> ~/.nanorc
+echo set linenumbers >> ~/.nanorc
+echo set positionlog >> ~/.nanorc
+echo "# set rebindkeypad" >> ~/.nanorc
+echo set tabsize 4 >> ~/.nanorc
+echo set tabstospaces >> ~/.nanorc
+echo set autoindent >> ~/.nanorc
+echo 'include "/usr/local/share/nano/*.nanorc"' >> ~/.nanorc
+```
+
+### 説明
+
 touchコマンドは空ファイルの作成。「echo なんとか >> ~/.nanorc」は「なんとか」をホームディレクトリの.nanorcの最後に追加する命令。
 
 追加している内容は、上からバックアップファイルの作成(~付きのファイルが作成される)、大文字小文字を加味した検索(#で無効にしてる)、行番号を表示、カーソル位置を記憶、テンキーの調整(テンキーでの入力が変なときに#を消す)、Tabサイズを4、Tab文字ではなくスペースでインデントとオートインデント。
