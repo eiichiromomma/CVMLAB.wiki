@@ -22,7 +22,9 @@ echo set tabsize 4 >> ~/.nanorc
 echo set tabstospaces >> ~/.nanorc
 echo set autoindent >> ~/.nanorc
 echo 'include "/usr/share/nano/*.nanorc"' >> ~/.nanorc
+echo 'color ,red "[　]"' >> /usr/share/nano/c.nanorc
 ```
+※最後の1行は全角スペースを赤く表示する
 
 ### macOS (Homebrewでインストールしたnano)の人
 上記設定から/usr/shareを/usr/local/shareに変えれば良く，以下をターミナルにコピペする。
@@ -38,7 +40,9 @@ echo set tabsize 4 >> ~/.nanorc
 echo set tabstospaces >> ~/.nanorc
 echo set autoindent >> ~/.nanorc
 echo 'include "/usr/local/share/nano/*.nanorc"' >> ~/.nanorc
+echo 'color ,red "[　]"' >> /usr/local/share/nano/c.nanorc
 ```
+※最後の1行は全角スペースを赤く表示する
 
 ### 説明
 
