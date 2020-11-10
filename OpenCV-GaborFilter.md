@@ -67,7 +67,6 @@ __author__ = 'momma'
 import numpy as np
 import cv2 as cv
 
-src_f = 0
 kernel_size =21
 pos_sigma = 5
 pos_lm = kernel_size-2
@@ -81,7 +80,7 @@ def Process():
     th = pos_th*np.pi/180.
     gm = pos_gam/100.
     ps = (pos_psi-180)*np.pi/180
-    print 'kern_size=' + str(kernel_size) + ', sig=' + str(sig) + ', th=' + str(th) + ', lm=' + str(lm) +', gm=' + str(gm) + ', ps=' + str(ps)
+    print ('kern_size=' + str(kernel_size) + ', sig=' + str(sig) + ', th=' + str(th) + ', lm=' + str(lm) +', gm=' + str(gm) + ', ps=' + str(ps))
     kernel = cv.getGaborKernel((kernel_size,kernel_size),sig,th,lm,gm,ps)
     kernelimg = kernel/2.+0.5
     global src_f
@@ -129,7 +128,7 @@ if __name__ == '__main__':
         kernel_size += 1
 
     cv.namedWindow('Process window',1)
-    cv.createTrackbar('Sigma','Process window',pos_sigma,kernel_size/2,cb_sigma)
+    cv.createTrackbar('Sigma','Process window',pos_sigma,kernel_size//2,cb_sigma)
     cv.createTrackbar('Lambda', 'Process window', pos_lm, kernel_size-2, cb_lm)
     cv.createTrackbar('Theta', 'Process window', pos_th, 360, cb_th)
     cv.createTrackbar('gamma', 'Process window', pos_psi, 300, cb_gam)
