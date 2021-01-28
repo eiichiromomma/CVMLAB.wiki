@@ -87,3 +87,8 @@ libusbでエラーが出るが特に問題ない。
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/cygwin13.PNG)
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/cygwin14.PNG)
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/cygwin15.PNG)
+
+## 動作確認
+
+1. [libpng01.c](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/other/libpng01.c)をホームディレクトリ(c:\cygwin64\home\username)に置く
+2. [このファイル](https://github.com/eiichiromomma/CVMLAB/blob/master/other/CygwinConfirmation.pdf)に従って作業する
