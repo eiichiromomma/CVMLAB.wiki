@@ -87,7 +87,7 @@ export ROS_IP="172.16.80.59"
 rosrun jetbot_ros jetbot_camera
 ```
 
-ちなみに[[OpenVSLAM]]は/camera/image_rawしか見ないので，例えば/jetbot_camera/rawの場合
+ちなみに[[OpenVSLAM]]は/camera/image_rawしか見ないので，例えば[jetbot_ros](https://github.com/eiichiromomma/CVMLAB/wiki/JetsonNano-ORB_SLAM2#%E7%A2%BA%E8%AA%8D-jetson%E3%81%AEcsi%E3%82%AB%E3%83%A1%E3%83%A9)場合
 ```bash
 rosrun image_transport republish raw in:=/jetbot_camera/raw out:=/camera/image_raw
 ```
