@@ -30,6 +30,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[OpenCV]] Open Sourceな画像処理ライブラリ。
 * [[OpenCVSharp]] OpenCVの.Net Frameworkラッパー
 * [[OpenMVG]] Multi View Geometryをお手軽に
+* [[OpenVSLAM]] お手軽VSLAM環境
 * [[ODE]] OpenDynamicsEngine: Open Sourceな物理計算エンジン
 * [[OSG]] OpenSceneGraph: 3Dシーングラフライブラリ
 * [[ParaView]] 可視化ツール。Pythonなどでスクリプトも書ける
@@ -54,6 +55,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[Everun]]
 * [[FreeBSD]]
 * [[FreeNAS]]
+* [[JetsonNano]] raspberry piサイズのJetson
 * [[JetsonTK1]] tegraのテストボード
 * [[JetsonTX2]] tegraのテストボード
 * [[Kinect]]
