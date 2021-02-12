@@ -46,6 +46,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[Tensorflow]] いわゆるGoogleのDeep Learning
 * [[Vim]] vi系エディタ
 * [[VTK]] 可視化ライブラリ
+* [[WSL2]] WSL2でいろいろ
 * [[Memo]] 雑多なメモ
 
 # サーバ運営/OS/HW別index
