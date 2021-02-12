@@ -8,6 +8,9 @@
 [これ](https://hub.docker.com/r/matt0001/openvslam-desktop/tags?page=1&ordering=last_updated) がOpenVSLAMのビルドに完璧な環境なので有り難く使わせてもらう。
 
 前提としてはUbuntuのX環境だが，WSL2+VcXsrvでも動いた。
+![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/OpenvslamOnWSL2.png)
+
+
 ```bash
 sudo docker run --name opvslm --net=host -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -it matt0001/openvslam-desktop:v1.1
 ```
