@@ -39,7 +39,7 @@ chmod 755 xinitrc.sh
 
 * Windows Defender Firewallでport 11311へのアクセスを許可する(受信の規則に追加する)
 * netshで11311へのアクセスをWSL2のUbuntuへ転送する
-* dockerは--net=hostでrunしておいてWSL2のUbuntuと同じIPにしておく(もうやってる)
+* dockerは--net=hostでrunしておいてWSL2のUbuntuと同じIPにしておく(docker runするときしか設定できないので注意(image書き出しが必要になる))
 
 という作業が必要になる。
 
