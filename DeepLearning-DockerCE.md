@@ -29,9 +29,7 @@ sudo shutdown -r now
 
 ## [Docker CE](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
-注: nvidia-dockerはもう古いので解説サイトを調べるときに注意。(もうDockerにマージされている)
-[Quick Start](https://github.com/NVIDIA/nvidia-docker/tree/master#quickstart)にも注意書きがある。
-
+注: nvidia-dockerはもう古いので解説サイトを調べるときに注意。
 
 ```bash
 sudo apt-get -y install \
@@ -51,12 +49,29 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 sudo docker run hello-world
 ```
 
+続けてNVIDIA Container Toolkitを入れる。[ドキュメント](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#install-guide)の通り進める。
+
+```bash
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
+   && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
+   && curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+sudo apt-get update
+sudo apt-get install -y nvidia-docker2
+sudo systemctl restart docker
+```
+
+
+
 使い方も書いてある通り
 
 ```bash
-## Test nvidia-smi with the latest official CUDA image
-sudo docker run --gpus all nvidia/cuda:9.0-base nvidia-smi
+sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
+```
 
+でnvidia-smiの結果が表示されれば成功。複数GPUがある場合は下記のように個別に使うGPUを指定できる。
+
+
+```bash
 ### Start a GPU enabled container on two GPUs
 sudo docker run --gpus 2 nvidia/cuda:9.0-base nvidia-smi
 
