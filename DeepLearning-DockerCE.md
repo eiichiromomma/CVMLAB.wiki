@@ -106,14 +106,21 @@ xhost +
 sudo docker run --privileged=true --name cu10-u18 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v $HOME/dockermount:/mnt --gpus all -it -p 8888:8888 -p 6006:6006 nvidia/cuda:10.1-cudnn7-devel-ubuntu18.04
 ```
 
-でcontainerの中で
+コンテナについてはcuda-cudnnの組合せが良さそうに見えるがOpenGLが必要な状況だと色々ハマるので[cudagl](https://hub.docker.com/r/nvidia/cudagl/tags?page=1&ordering=last_updated) を使うと良い。
+
+```bash
+xhost +
+sudo docker run --privileged=true --name cu11-u18-gl -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v $HOME/dockermount:/mnt --gpus all -it -p 8888:8888 -p 6006:6006 nvidia/cudagl:11.1-devel-ubuntu18.04
+```
+としておいて，コンテナ内でlibcudnn?-devを入れれば良い
+でcontainerの中で↓を実行して環境構築する
 
 ### AnacondaでPython 3.7を仮想環境で使う例(Pythonのバージョンを変えたい場合は仮想環境にした方が楽)
 
 ```bash
-apt update; apt install -y wget git ttf-mscorefonts-installer vim xserver-xorg mesa-utils xvfb python3-opengl
-wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
-sh Anaconda3-2019.03-Linux-x86_64.sh
+apt update; apt install -y wget git ttf-mscorefonts-installer vim xserver-xorg mesa-utils xvfb python3-opengl libcudnn8-dev xkb-data
+wget https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh
+sh Anaconda3-2020.11-Linux-x86_64.sh
 source ~/.bashrc
 conda create -n keraspy37 python=3.7 numpy scipy pillow=6.2.1 matplotlib tensorflow-gpu keras jupyter ipython
 ```
@@ -140,13 +147,19 @@ sudo docker exec -it cu10-u18 /bin/bash
 ```
 としてbashを起動すればよい。
 
-### OpenAI Gym環境の例
+### OpenAI Gym環境の例(OpenGL)
 
 コンテナの中で
 ```bash
-apt update; apt install -y wget git ttf-mscorefonts-installer vim xserver-xorg mesa-utils xvfb python3-opengl
-wget https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
-sh Anaconda3-2019.03-Linux-x86_64.sh
+apt update; apt install -y mesa-utils
+glxgear
+```
+で歯車がグルグル回るウィンドウが出ればGLが使えている状態。(ESCで終了)
+
+```bash
+apt update; apt install -y wget git ttf-mscorefonts-installer vim python3-opengl xkb-data
+wget https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh
+sh Anaconda3-2020.11-Linux-x86_64.sh
 source ~/.bashrc
 conda create -n gympy36 -y python=3.6 numpy scipy matplotlib pillow=6.2.1 tensorflow-gpu keras pydot jupyter ipython pytorch-gpu torchvision
 conda activate gympy36
