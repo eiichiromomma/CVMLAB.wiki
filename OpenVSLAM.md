@@ -33,6 +33,7 @@ source /ros_entrypoint.sh
 ```bash
 cd
 git clone https://github.com/xdspacelab/openvslam
+cd openvslam
 mkdir build && cd build
 cmake \
     -DBUILD_WITH_MARCH_NATIVE=ON \
