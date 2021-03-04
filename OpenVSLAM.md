@@ -112,7 +112,8 @@ rosrun image_transport republish raw in:=/video/image_raw raw out:=/camera/image
 ```
 もう一つ別のターミナルから
 ```bash
-source ~/openvslam/build
+source ~/openvslam/ros/devel/setup.sh
+cd ~/openvslam/build
 rosrun openvslam run_slam -v ./orb_vocab/orb_vocab.dbow2 -c ./aist_living_lab_1/config.yaml
 ```
 でさっきのテストと同じ動きになれば成功。
