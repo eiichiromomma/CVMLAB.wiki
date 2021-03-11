@@ -51,7 +51,7 @@ sudo pip3 install tensorflow-gpu keras
 ```bash
 export TF_FORCE_GPU_ALLOW_GROWTH=true
 ```
-を実行ておかないとcudnnでエラーを吐いて死ぬ。(.bashrcとかに書いておく)
+を実行しておかないとcudnnでエラーを吐いて死ぬ。(.bashrcとかに書いておく)
 
 その後[Keras Code examples](https://keras.io/examples/)からMNISTあたりをコピペして試してみる。デバイスがmodel構築時にエラーが出てないかを確認する(エラーが出るとCPUに切り替わる)。
 
