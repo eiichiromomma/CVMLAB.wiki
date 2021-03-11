@@ -15,10 +15,11 @@
 * [[Yolo|JetsonTX2 Yolo]] YOLO: Real-Time Object Detection (Jetson TX2)
 
 ## 環境
+* [[CUDA|DeepLearning CUDA]] CUDA環境の構築
 
+### 環境(旧情報)
 * [[Caffe]] 代表的なDeep Learningのフレームワーク
 * [[Chainer]] PFNのDeep Learningフレームワーク
-* [[CUDA|DeepLearning CUDA]] CUDA環境の構築
 * [[DockerCE|DeepLearning DockerCE]] Docker CE+CUDA+リモート環境の構築
 * [[JetsonTX2]] tegraのテストボード
 * [[nvidia-docker]] GPUが楽に使えるDocker
