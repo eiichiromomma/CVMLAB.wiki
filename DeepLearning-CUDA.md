@@ -110,13 +110,14 @@ export TF_FORCE_GPU_ALLOW_GROWTH=true
 ```
 で設定完了。exportは.bashrcにでも書いておくと良い。
 ```bash
-glxgear
+glxgears
 ```
 でギアが回るウィンドウが開けばOpenGLでのXの転送も成功。
 
 pythonのバージョンが古いのでAnacondaを入れる。
 ```bash
-apt install wget
+cd
+apt install wget -y
 wget https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh
 sh Anaconda3-2020.11-Linux-x86_64.sh
 source ~/.bashrc 
