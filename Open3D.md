@@ -8,7 +8,7 @@ PCLより手軽な点群処理ライブラリ
 
 ## Installation from PyPi
 
-[ここ](http://www.open3d.org/docs/tutorial/Basic/python_interface.html#install-open3d-from-pypi)の通り， open3d-pythonを指定すればpipでインストールできる。
+[ここ](http://www.open3d.org/docs/release/getting_started.html)の通り， open3d-pythonを指定すればpipでインストールできる。
 
 
 ## Installation from source
