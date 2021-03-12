@@ -16,7 +16,7 @@ grub画面でeを押してずらずらと並んでいる命令からquiet splash
 ```
 nomodeset modprobe.blacklist=nouveau
 ```
-に書き換える。
+に書き換えF10を押してインストールに進む。
 
 インストールの際，"Install third-party software for graphics and Wi-Fi hardware and additional media formats"にチェックを入れる。
 インストールし終えて再起動したら
