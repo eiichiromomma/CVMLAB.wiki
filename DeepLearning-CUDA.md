@@ -11,12 +11,19 @@ CUDA環境の構築
 諸々新しいハードに対応できてない。
 EtherもダメらしいのでUSB3.1(Type C)のEtherを取り敢えず使う。
 
-インストールメディア起動時およびインストール後の再起動時に
+インストールメディア起動時に
 grub画面でeを押してずらずらと並んでいる命令からquiet splash を消して
 ```
 nomodeset modprobe.blacklist=nouveau
 ```
 に書き換える。
+
+インストールし終えて再起動したら
+
+```
+sudo apt update; sudo apt upgrade -y; sudo apt install build-essential -y
+```
+で再起動。
 
 ### CUDA
 素直に入る。
@@ -26,8 +33,7 @@ nomodeset modprobe.blacklist=nouveau
 その後で
 ```bash
 sudo apt-get -y install cuda-drivers
-sudo apt-get -y install libcudnn8-dev libcusolver10
-sudo modprobe nvidia-drm
+sudo apt-get -y install libcudnn8-dev libcusolver10 mesa-utils
 sudo systemctl restart gdm
 ```
 CUDA11にも関わらず，libcusolver10を入れるのはTensorflowの問題で，何故かそっちが参照されるため。(cuda無関係に /usr/lib/x86_64-linux-gnu/libcusolver.so.10
@@ -39,7 +45,7 @@ nvidia-smi
 ```
 でGPUが認識されてるか確認する。
 
-ここらでUbuntuを再起動。
+ここらでUbuntuを再起動。(しなくてもいい)
 
 ### Tensorflow-GPU の確認
 ```bash
