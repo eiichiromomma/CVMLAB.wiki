@@ -4,7 +4,7 @@ PCLより手軽な点群処理ライブラリ
 
 * 法線予測すると読み込んだPCDに直でnormalsに書き込まれるので，PCLみたいなPointNormalのようなデータの変換が不要
 * RANSACやICP使おうとすると結局ソースが長くなる
-* Reconstruction (RGB, Depth画像からのreconstruction) systemは楽だけどICPの繰り返しなので死ぬ程時間がかかる ([ここにサンプル](http://www.open3d.org/docs/tutorial/ReconstructionSystem/system_overview.html#quick-start))
+* Reconstruction (RGB, Depth画像からのreconstruction) systemは楽だけどICPの繰り返しなので死ぬ程時間がかかる ([ここにサンプル](http://www.open3d.org/docs/release/tutorial/reconstruction_system/index.html))
 
 ## Installation from PyPi
 
@@ -41,7 +41,7 @@ make installは/usr/localおよびpythonのモジュールは~/.local下に入�
 * pybind11
 
 ## Reconstruction system
-[サンプル](http://www.open3d.org/docs/tutorial/ReconstructionSystem/system_overview.html#quick-start) ("This is a quick link to download the 016 sequence."のところ)から016.zipを拾ってきて展開。[path_to_dataset]に展開したフォルダを充てる
+[サンプル](http://www.open3d.org/docs/release/tutorial/reconstruction_system/system_overview.html) ("This is a quick link to download the 016 sequence."のところ)から016.zipを拾ってきて展開。[path_to_dataset]に展開したフォルダを充てる
 
 ```bash
 cd <your_path_to_open3d_lib>/Tutorial/ReconstructionSystem/
