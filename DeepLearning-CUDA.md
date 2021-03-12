@@ -18,9 +18,10 @@ nomodeset modprobe.blacklist=nouveau
 ```
 に書き換える。
 
+インストールの際，"Install third-party software for graphics and Wi-Fi hardware and additional media formats"にチェックを入れる。
 インストールし終えて再起動したら
 
-```
+```bash
 sudo apt update; sudo apt upgrade -y; sudo apt install build-essential -y
 ```
 で再起動。
@@ -32,8 +33,7 @@ sudo apt update; sudo apt upgrade -y; sudo apt install build-essential -y
 を選ぶと"Base Installer"が出てくるのでそれに従ってコピペ。
 その後で
 ```bash
-sudo apt-get -y install cuda-drivers
-sudo apt-get -y install libcudnn8-dev libcusolver10 mesa-utils
+sudo apt install cuda-drivers libcudnn8-dev libcusolver10 mesa-utils -y
 sudo systemctl restart gdm
 ```
 CUDA11にも関わらず，libcusolver10を入れるのはTensorflowの問題で，何故かそっちが参照されるため。(cuda無関係に /usr/lib/x86_64-linux-gnu/libcusolver.so.10
@@ -60,6 +60,22 @@ export TF_FORCE_GPU_ALLOW_GROWTH=true
 を実行しておかないとcudnnでエラーを吐いて死ぬ。(.bashrcとかに書いておく)
 
 その後[Keras Code examples](https://keras.io/examples/)からMNISTあたりをコピペして試してみる。デバイスがmodel構築時にエラーが出てないかを確認する(エラーが出るとCPUに切り替わる)。
+
+
+### RTL8125
+```bash
+sudo apt install dkms chromium-browser -y
+```
+でdkmsとchromiumを入れておく。
+RealtekからRTL8125のドライバソースをダウンロードする。ちなみにchromiumを入れるのはFirefoxだとRealtekのサイトのCaptchaが表示されないから。
+[配布ページ](https://www.realtek.com/en/component/zoo/category/network-interface-controllers-10-100-1000m-gigabit-ethernet-pci-express-software)はChromiumで開く。
+で，展開した後に
+```bash
+cd path_to_sources
+sudo sh ./autorun.sh
+```
+でインストールされる。
+
 
 ### Docker のインストール
 
