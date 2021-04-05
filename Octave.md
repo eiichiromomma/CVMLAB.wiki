@@ -78,6 +78,8 @@ addpath(path,genpath(pwd))
 
 optpropに移動してaddpathする作業はOctaveを終了したら再度実行する必要があるので注意すること。
 
+[optpropの動作確認](https://github.com/eiichiromomma/CVMLAB/wiki/Octave#optprop%E3%81%AE%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)に進む
+
 ## インストール (macOS)
 
 ### HomebrewとOctaveのインストール(一回だけやること)
