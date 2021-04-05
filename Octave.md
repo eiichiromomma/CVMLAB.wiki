@@ -180,7 +180,7 @@ hold off
 legend(pbc)
 axis equal
 ```
-![](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/Octave10.png)
+![](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/Octave11.png)
 
 
 File-SaveAsで**Bitmap形式を選んで**fig1.png等名前を付けて保存する。
