@@ -96,7 +96,7 @@ Step 3で表のWeightsファイルをresnet18とdensenet121の両方をダウン
 ブラウザを開いていたら一旦閉じる。(chromeがsandboxを使っていてGPUにアクセスできないため)
 terminalで
 ```bash
-cp Downloads/resnet18-5c106cde.pth ~/.cache/torch/hub/checkpoints/
+cp ~/Downloads/resnet18-5c106cde.pth ~/.cache/torch/hub/checkpoints/
 sudo apt install python3-notebook jupyter-notebook
 chromium-browser --no-sandbox &
 jupyter notebook
