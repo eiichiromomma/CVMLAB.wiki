@@ -39,7 +39,7 @@ OpenCvSharpをGPU対応にする。
 
    ##### Change here #####
 -  $vcpkgPath = "C:\Tools\vcpkg"
-+  $vcpkgPath = "vcpkgをcloneした場所\vcpkg"
++  $vcpkgPath = "vcpkgをcloneした場所"
    $platform = "x64"
    #$platform = "x86"
 ```
