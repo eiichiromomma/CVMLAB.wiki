@@ -5,6 +5,7 @@
 
 # Table of Contents
 
+* [[GPU|OpenCVSharp-GPU]]
 
 # 基本的な使い方
 
@@ -18,6 +19,7 @@ OpenCVSharpの配布ファイルのOpenCVを含めdll一式を作成している
 MATLABで作られてたアインシュタイン+FFTのアレ。動画も試したかったのでカメラの画像を使う。
 
 * [サンプルソース](https://github.com/eiichiromomma/CVMLAB/blob/master/src/CLIDFT.cpp)
+* [Visual Studioな人向け](https://github.com/eiichiromomma/FFTCS)
 
 ポイントは下記の通り
 
