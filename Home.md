@@ -38,6 +38,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[PLplot]]
 * [[POVRay]] レイトレーシング
 * [[Python]] 緩くて拡張性が高い言語。とっつき易い。
+* [[PyPDF2]] PythonでPDFのメタデータを使う
 * [[R]] 統計処理言語のSのクローン。これだけで何でも出来る。
 * [[Ruby]] オブジェクト指向スクリプト言語Ruby
 * [[Scilab]] MATLABクローン
