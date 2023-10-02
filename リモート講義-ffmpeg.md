@@ -131,3 +131,13 @@ tmp.mp4にiPhoneCP01.assを字幕として書き込んで，iPhoneCP01.mp4に保
 ```bash
 ffmpeg -i tmp.mp4 -vf ass=iPhoneCP01.ass iPhoneCP01.mp4
 ```
+
+### ffplayで再生時間の確認
+
+ffplayはffmpegに送る命令を視覚的に確認できるツールでffmpegを入れると通常一緒に入る。
+
+ffmpegで編集する際にmsオーダーでカットしたいときに使う方法。[ここ](https://superuser.com/questions/968685/how-to-display-current-time-with-the-ffplay-exe)が元ネタ。映像フィルタのdrawtextで文字表示が可能なので，そこに流し込む。
+
+```bash
+ffplay -vf "drawtext=text='%{pts\:hms}':box=1:x=(w-tw)/2:y=h-(2*lh)" input.mp4
+```
