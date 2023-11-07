@@ -4,6 +4,7 @@ NISTが配布するオープンソースな火災シミュレータ
 * [[FDS Linux]]
 * [[.fdsファイル|FDS fdsformat]]
 * [[FDS ifort]]
+* [[FDS RESTART]]
 
 ## 関連リンク
 * [FDS/Smokeview Pages](http://www.fire.nist.gov/fds/) 
