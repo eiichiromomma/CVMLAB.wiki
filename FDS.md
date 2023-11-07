@@ -7,6 +7,5 @@ NISTが配布するオープンソースな火災シミュレータ
 * [[FDS RESTART]]
 
 ## 関連リンク
-* [FDS/Smokeview Pages](http://www.fire.nist.gov/fds/) 
-* [Fire Dynamics Simulator and Smokeview - Fire Dynamics Simulator (FDS) and Smokeview (SMV) ](http://www.fds-smv.net/)    
+* [Fire Dynamics Simulator and Smokeview - Fire Dynamics Simulator (FDS) and Smokeview (SMV) ](https://pages.nist.gov/fds-smv/)    
 
