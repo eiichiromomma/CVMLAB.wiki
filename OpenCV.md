@@ -64,6 +64,7 @@ OpenCV本(mycomから)の出版に合わせて(？)公開された、本家の�
 * [[OpenCV OpticalFlow]]
 * [[OpenCV Photron]]
 * [[OpenCV SIFT_SURF]]
+* [[OpenCV Skeletonization]]
 * [[OpenCV SVM]]
 * [[OpenCV Windows]]
 * [[OpenCV cvCaptureFromCAM]]
