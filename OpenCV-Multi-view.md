@@ -219,13 +219,14 @@ R00 = cv2.filter2D(dimage, cv2.CV_32F, L0)
 R45 = cv2.filter2D(dimage, cv2.CV_32F, L45)
 R90 = cv2.filter2D(dimage, cv2.CV_32F, L90)
 R135= cv2.filter2D(dimage, cv2.CV_32F, L135)
-cv2.imshow('Result', R00+R45+R90+R135)
+Racc = R00+R45+R90+R135
+cv2.imshow('Result', Racc/Racc.max())
 #MultiView
 canvas = np.zeros([x*2 for x in img1.shape], dtype=np.float32 )
 canvas[0:int(canvas.shape[0]/2), 0:int(canvas.shape[1]/2)] = img1/255.0
 canvas[0:int(canvas.shape[0]/2), int(canvas.shape[1]/2):] = img2/255.0
 canvas[int(canvas.shape[0]/2):, 0:int(canvas.shape[1]/2)] = dimage
-canvas[int(canvas.shape[0]/2):, int(canvas.shape[1]/2):] = R00+R45+R90+R135
+canvas[int(canvas.shape[0]/2):, int(canvas.shape[1]/2):] = Racc/Racc.max()
 cv2.imshow('multi',canvas)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
@@ -275,12 +276,13 @@ while key!=27:
     R45 = cv2.filter2D(dimage, cv2.CV_32F, L45)
     R90 = cv2.filter2D(dimage, cv2.CV_32F, L90)
     R135= cv2.filter2D(dimage, cv2.CV_32F, L135)
+    Racc = R00+R45+R90+R135
     #MultiView
     canvas = np.zeros([x*2 for x in img1.shape], dtype=np.float32 )
     canvas[0:int(canvas.shape[0]/2), 0:int(canvas.shape[1]/2)] = img1/255.0
     canvas[0:int(canvas.shape[0]/2), int(canvas.shape[1]/2):] = img2/255.0
     canvas[int(canvas.shape[0]/2):, 0:int(canvas.shape[1]/2)] = dimage
-    canvas[int(canvas.shape[0]/2):, int(canvas.shape[1]/2):] = R00+R45+R90+R135
+    canvas[int(canvas.shape[0]/2):, int(canvas.shape[1]/2):] = Racc/Racc.max()
     cv2.imshow('multi',canvas)
     key = cv2.waitKey(10)
 cv2.destroyAllWindows()
