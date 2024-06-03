@@ -14,7 +14,7 @@ docker pull ultralytics/ultralytics:latest-cpu
 yoloコマンドでの推論結果は自分が居る場所のproject/nameに保存されるが，単純にdockerを起動するとWindowsから開けないので```-v```オプションでUbuntuのホームをコンテナの```/mnt/workdir```にマウントして作業する。
 
 ```bash!
-sudo apt install wget
+sudo apt install -y wget
 wget \
 https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/1229px-Collage_of_Nine_Dogs.jpg
 
