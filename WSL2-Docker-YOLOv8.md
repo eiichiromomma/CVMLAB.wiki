@@ -1,4 +1,4 @@
-# YOLOv8
+# ([[WSL2]]) DockerでYOLOv8
 
 [用途一覧](https://docs.ultralytics.com/ja/guides/docker-quickstart/#verify-nvidia-runtime-with-docker)を参考に[tags](https://hub.docker.com/r/ultralytics/ultralytics/tags)から右側のdocker pullのコマンドをコピーして，WSL2(Ubuntu)に貼り付けてイメージを入手する。
 
