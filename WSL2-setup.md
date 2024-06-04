@@ -1,6 +1,6 @@
 # ([[WSL2]])のインストール (DockerとXの導入まで)
 
-## WSL2でのUbuntuとの相違点
+## WSL2でのUbuntu実機との相違点
 * GPU周りはWindows用のCUDA Driverが入っていれば良い(SDKが必要な場合にのみCUDA Toolkitを入れれば良い)
 * DockerはDocker Desktop for Windowsを入れる。nvidia docker toolkitのインストールは不要でそのまま```--gpus all```オプションでGPUが使える
 
