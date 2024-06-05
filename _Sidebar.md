@@ -7,6 +7,7 @@
 * [[Android]]
 * [[Books]]
 * [[Caffe]]
+* [[Canvas]]
 * [[Chainer]]
 * [[CloudCompare]]
 * [[colinux]]
