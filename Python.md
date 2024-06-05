@@ -3,6 +3,14 @@ Pythonに関して色々
 
 ## まずやること
 
+* [オススメのWindows環境](https://eiichiromomma.github.io/2024/06/05/WinPython2024/)
+
+AnacondaがオススメだったがNavigatorがあまりにも重いのとcondaでのパッケージ管理の破綻が多いので，素のPython+venvが現在のオススメ。特にWindowsはPython Launcher(py.exe)が便利。
+
+
+
+## 以下旧情報
+
 * [[Anaconda|Python Anaconda]] Windows/Mac/Linuxで簡単にPython環境を作れるパッケージ
 * [[Jupyter|Python Jupyter]] ブラウザ上でPythonの開発ができる
 * [[Python Idiom]] Pythonによくある表現
