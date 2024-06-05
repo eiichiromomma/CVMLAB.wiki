@@ -8,20 +8,17 @@ Pythonに関して色々
 AnacondaがオススメだったがNavigatorがあまりにも重いのとcondaでのパッケージ管理の破綻が多いので，素のPython+venvが現在のオススメ。特にWindowsはPython Launcher(py.exe)が便利。
 
 
+## 小ネタ
+
+* [[Jupyter|Python Jupyter]] ブラウザ上でPythonの開発ができる
+* [[Python argv]]
+* [[Python enumerate]]
+* [[Python sort]]
+* [[Python Idiom]] Pythonによくある表現
 
 ## 以下旧情報
 
 * [[Anaconda|Python Anaconda]] Windows/Mac/Linuxで簡単にPython環境を作れるパッケージ
-* [[Jupyter|Python Jupyter]] ブラウザ上でPythonの開発ができる
-* [[Python Idiom]] Pythonによくある表現
-
-## 小ネタ
-
-* [[Python argv]]
-* [[Python enumerate]]
-* [[Python sort]]
-
-## パッケージ関係
 
 * [[Dlib| dlib python]] Computer Vision関係の詰め合わせ
 * [[cv2 macOS|Python cv2 macOS]] macOSでのインポートエラー
@@ -31,8 +28,6 @@ AnacondaがオススメだったがNavigatorがあまりにも重いのとconda�
 * [[VTK|Python VTK]] 可視化ライブラリ
 * [[pyglet|Python pyglet]] 画像、動画の表示、音声の再生、OpenGLの描画を行なうライブラリ
 * [[pylearn2|Python pylearn2]] 機械学習
-
-## 旧情報
 
 * [[Python PyScripter]]
 * [[Python Pythonxy]]
