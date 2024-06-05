@@ -74,11 +74,11 @@ sudo apt update
 sudo apt install -y x11-apps mesa-utils
 xeyes
 ```
-でマウスカーソルを目玉が追うxeyesのウィンドウが開いたらGUIアプリケーションの実行は成功。
+でマウスカーソルを目玉が追うxeyesのウィンドウが開いたらGUIアプリケーションの実行は成功。右角の×を押して閉じる。
 ```bash!
 glxgears
 ```
-で、ギアが回るアプリケーションが起動したらOpenGL関係のアプリケーションも使える。
+で、ギアが回るアプリケーションが起動したらOpenGL関係のアプリケーションも使える。右角の×を押して閉じる。
 
 
 
@@ -176,7 +176,7 @@ docker run --rm --gpus all ubuntu nvidia-smi
 後々使うのでxhostを含むx11-xserver-utilsを入れておく
 
 ```bash
-sudo apt install x11-xserver-utils
+sudo apt install -y x11-xserver-utils
 ```
 
 WSL2上でGUIアプリケーションをそのまま実行するだけならWSLgがいい感じにWindowsで表示できるよう扱ってくれているが、Dockerコンテナ上のGUIアプリケーションを起動するには、Dockerのホスト(WSL2)に別ホスト(ここではコンテナ)のアプリケーションを表示させる細工が必要で、具体的には設定ファイルと環境変数の共有が必要となる。[具体的なやりかた](https://zenn.dev/holliy/articles/51012ef059aa9f)はあちこちで紹介されているがDockerやWSLのアップデートによって変わることが多々あるので、極力新しい情報を参考にする。(英語だが公式サイトを見るのが正解)
@@ -209,7 +209,7 @@ apt install -y mesa-utils
 glxgears
 ```
 
-で歯車が動いたら成功。
+で歯車が動いたら成功。×を押して閉じる。
 
 ```bash!
 exit
