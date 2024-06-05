@@ -5,16 +5,11 @@ Jupyter (旧IPython notebook)で色々
 ## Jupyter Notebookの起動
 
 ブラウザ上で入力補完等が働くIPythonのインターフェイスを使えるようになる。
-
-### Anacondaの場合
-
-深いことを考えずに取り敢えず使いたい場合はスタートメニューのJupyter Notebookを起動する。
-
-CUDAを使いたい場合や、起動するディレクトリを選びたい場合はAnaconda Promptを起動して以下のように進める
+コマンドプロンプトを起動すると
 ```
 C:\Users\xxxx>_
 ```
-のような黒い画面が出てくる。これはWindowsのコマンドプロンプトと呼ばれるものにAnacondaの実行環境を有効にしたものなので、基本的な操作はWindowsのコマンドプロンプトに従う。(\と￥は基本的に同じもので処理環境によって異なる)
+のような黒い画面が出てくる。基本的な操作は下記(\と￥は基本的に同じもので処理環境によって異なる)
 
 コマンド | 説明 | 例
 --- | --- | ---
@@ -43,14 +38,10 @@ cd \Doc
 Jupyter Notebookを使うには処理したいデータのある場所にcdコマンドで移動した後に
 
 ```msdos
-jupyter notebook
+jupyter-notebook
 ```
 
 とすると、デフォルトのブラウザが起動してJupyter Notebookが使える状態になる。
-
-### Python(x,y)の場合(古い)
-
-スタートメニューの"IPython notebook server"を起動すると，コマンドプロンプトが開きサーバが起動し暫くしてデフォルトのブラウザ上にIPython Notebookが現われる。
 
 ## Jupyter Notebookの使い方
 
@@ -132,17 +123,25 @@ priあたりでTabキーを押すと入力候補も出てくるので便利。
 
 ### OpenCVのテスト
 
-まず、AnacondaでOpenCVを導入しておく。([[Jupyter|Python Jupyter]]のところを参照)
+まず、OpenCVを導入しておく。
+```msdos
+py -m pip install opencv-python
+```
+または
+```bash
+python3 -m pip install opencv-python
+```
 
 デフォルトの起動フォルダはc:\Users\\"UserName"。ひとまずそこに[lena.jpg](https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/img/lena.jpg)を置いておく。
 
+code セルに
 ```Python
 import cv2
 img = cv2.imread('lena.jpg')
 cv2.imshow('Lena', img)
 cv2.waitKey(0)
 ```
-でAlt+Enterとして別ウィンドウが開いてlena.jpgが表示されれば成功。
+でAlt+Enterとして別ウィンドウが開いてlena.jpgが表示されれば成功。通常こういう使い方はしない。
 
 インラインで表示したい場合は
 
@@ -182,7 +181,7 @@ Githubのアカウントさえあれば.ipynbファイルをアップロード�
 ```sh
 $ python setup.py install
 ```
-とするだけ(WindowsのAnacondaならAnacondaコマンドプロンプト)で、jupyter notebookにプレゼンテーションボタン(グラフのボタン)が加わる。
+とするだけで、jupyter notebookにプレゼンテーションボタン(グラフのボタン)が加わる。
 プレゼンで使いたいnotebookを開いてメニューから、View-Cell Toolbar-Slideshowとすると各CellにSlide Typeドロップダウンメニューが出てくるので選択。
 あとはプレゼンテーションボタンを押せばよい。
 
