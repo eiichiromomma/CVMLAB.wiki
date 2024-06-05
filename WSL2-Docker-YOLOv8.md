@@ -1,6 +1,6 @@
 # ([[WSL2]]) DockerでYOLOv8
 
-[用途一覧](https://docs.ultralytics.com/ja/guides/docker-quickstart/#verify-nvidia-runtime-with-docker)を参考に[tags](https://hub.docker.com/r/ultralytics/ultralytics/tags)から右側のdocker pullのコマンドをコピーして，WSL2(Ubuntu)に貼り付けてイメージを入手する。
+[用途一覧](https://docs.ultralytics.com/ja/guides/docker-quickstart/#verify-nvidia-runtime-with-docker)の```-cpu```とかが[tags](https://hub.docker.com/r/ultralytics/ultralytics/tags)での付帯文字を意味する。右側のdocker pullのコマンドをコピーして，WSL2(Ubuntu)に貼り付けてイメージを入手する。
 
 ここではCPUでの推論のlatest-cpuを持ってくる。(latest-pythonはいきなりpythonのインタプリタが開くので微妙)
 
