@@ -17,7 +17,7 @@
 ```Python
 thermal_0 = unit.get(unit.THERMAL, unit.PORTA)
 ```
-で取得してループの中で```thermal_0.update_temperature()```をするのだが，この```update_temperature()```が内部バッファの更新だと思ったら768個(32x24画素)の温度のリストを返してくる仕様らしい。インタプリタで受け取る変数を指定せずに```update_temperature()```を実行すると高確率でThonnyが死ぬ。
+で取得してループの中で```thermal_0.update_temperature()```をするのだが，この```update_temperature()```は返り値を持たないブロックでPython翻訳後もそのように書かれるところから内部バッファの更新だと思ったら768個(32x24画素)の温度のリストを返してくる仕様らしい。インタプリタで受け取る変数を指定せずに```update_temperature()```を実行すると高確率でThonnyが死ぬ。
 
 拾ったListをPCのnumpyでreshape((24,32))して表示すると
 
