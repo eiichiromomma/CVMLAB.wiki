@@ -1,0 +1,9 @@
+# [M5Stack](https://m5stack.com/)
+
+某イベントでのデモ等兼リハビリのような感じで触っているESP32系マイコンボード。
+
+UIFlowのBlocklyで十分事足りるのかと思ったら公式ドキュメント更新されておらず，今更Arduinoは触りたくないので全部CircuitPythonで弄った話の予定。
+
+CircuitPython向けのドキュメントも十分ではないがBlocklyのPython翻訳を見て何となくで書いているので，もっとスマートな方法があると思われる。
+
+* [[Thermal|M5Stack-Thermal]] 古い方のをCore2で無理矢理可視化
