@@ -10,6 +10,7 @@ AnacondaがオススメだったがNavigatorがあまりにも重いのとconda�
 
 ## 小ネタ
 
+* [[Apple Silicon|Python Apple Silicon]] 殆ど問題なくなってきたもののApple SiliconのMacでPythonをx86_64で使わざるを得ない場合の対処法
 * [[Jupyter|Python Jupyter]] ブラウザ上でPythonの開発ができる
 * [[Python argv]]
 * [[Python enumerate]]
