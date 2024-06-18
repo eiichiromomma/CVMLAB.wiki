@@ -2,6 +2,8 @@
 
 Docker Hubに公式イメージは無い。ただし、dockerのレシピはgithubに配布されているのでそれを使う手段もあるがWSL2+WSLgだとGLXのバージョン問題で強引に動かしても何も表示されない。
 
+rootでシステムのpipを弄るのは推奨されていないので一応仮想環境を作ってからインストールしている。Numpyについては依存関係でまだ不安定な筈のver.2がインストールされる(2024/6)のでバージョンを下げている。
+
 ## Open3D GPU (手作業)
 
 ```bash!
@@ -17,12 +19,15 @@ docker run -it --rm --gpus all \
 mkdir ~/.ssh
 echo "Host *" >> ~/.ssh/config
 echo "  IPQoS=0x00" >> ~/.ssh/config
-apt update; apt install -y mesa-utils git python3-pip 
-python3 -m pip install -U pip
-python3 -m pip install open3d
+apt update; apt install -y mesa-utils git python3-pip python3-venv
 cd
 git clone https://github.com/isl-org/Open3D.git
 cd Open3D
+python3 -m venv ENV
+source ENV/bin/activate
+python3 -m pip install -U pip
+python3 -m pip install open3d
+python3 -m pip install "numpy<2"
 python3 examples/python/visualization/draw.py
 ```
 でウィンドウが開くデモになる
@@ -44,12 +49,15 @@ docker run -it --rm \
 mkdir ~/.ssh
 echo "Host *" >> ~/.ssh/config
 echo "  IPQoS=0x00" >> ~/.ssh/config
-apt update; apt install -y mesa-utils git python3-pip 
-python3 -m pip install -U pip
-python3 -m pip install open3d-cpu
+apt update; apt install -y mesa-utils git python3-pip python3-venv
 cd
 git clone https://github.com/isl-org/Open3D.git
 cd Open3D
+python3 -m venv ENV
+source ENV/bin/activate
+python3 -m pip install -U pip
+python3 -m pip install open3d-cpu
+python3 -m pip install "numpy<2"
 python3 examples/python/visualization/draw.py
 ```
 でウィンドウが開くデモになる
