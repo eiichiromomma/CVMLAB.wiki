@@ -1,6 +1,13 @@
 # Python
 Pythonに関して色々
 
+
+最近(2024/6)，Numpyがver.2.0になったために動かないことが多々発生しているので，何かおかしな挙動を示したときは
+```bash
+python3 -m pip install "numpy<2"
+```
+でnumpyのバージョンを下げると動くようになる。
+
 ## まずやること
 
 * [オススメのWindows環境](https://eiichiromomma.github.io/2024/06/05/WinPython2024/)
