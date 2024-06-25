@@ -5,7 +5,7 @@
 python3 -m pip install "numpy<2"
 ```
 でnumpyのバージョンを下げると動くようになる。
-
+* [[Docker|WSL2-Docker]] WSL2に限った話ではないが+αするための話
 * [[setup|WSL2-setup]] DockerとGPU回り含めたインストール
 * [[Docker-Open3D|WSL2-Docker-Open3D]] WSL2とDockerでOpen3D
 * [[Docker-ROS2|WSL2-Docker-ROS2]] WSL2とDockerでROS2
