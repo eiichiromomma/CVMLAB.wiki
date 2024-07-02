@@ -23,7 +23,7 @@ docker start -i コンテナ名
 dockerはコンテナをrunする度にテキトーに名前を付ける。```--rm```を外して起動するときに```--name```で名前を指定すると，そちらが優先される。
 
 ```bash
-docker -it --name myubuntu ubuntu /bin/bash
+docker run -it --name myubuntu ubuntu /bin/bash
 ```
 で
 ```bash
