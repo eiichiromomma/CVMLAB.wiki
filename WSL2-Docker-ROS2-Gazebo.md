@@ -265,7 +265,7 @@ ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 ```bash
 cd ~/turtlebot3_ws
 source ./install/setup.bash
-ros2 launch turtlebot3_bringup [turtlebot3_state_publisher.launch.py](http://turtlebot3_state_publisher.launch.py/)
+ros2 launch turtlebot3_bringup turtlebot3_state_publisher.launch.py
 ```
 
 元ネタではrviz2にロボットモデルが表示されないので```/robot_description```トピックを生成しとあるが，普通に成功しているのでやらなくても良さそう。
@@ -286,7 +286,7 @@ ros2 run turtlebot3_teleop teleop_keyboard
 ```bash
 cd ~/turtlebot3_ws
 source ./install/setup.bash
-ros2 launch turtlebot3_cartographer [cartographer.launch.py](http://cartographer.launch.py/) use_sim_time:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True
 ```
 
 rviz2が起動する。
