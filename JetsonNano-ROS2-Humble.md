@@ -45,7 +45,7 @@ conda config --env --remove channels defaults
 
 ```bash
 mamba install ros-humble-desktop glog==0.6.0 \
-    compilers cmake pkg-config make ninja libglog-dev \
+    compilers cmake pkg-config make ninja \
     colcon-common-extensions catkin_tools rosdep \
     gazebo ros-humble-gazebo-dev ros-humble-gazebo-msgs \
     ros-humble-gazebo-ros-pkgs ros-humble-gazebo-plugins \
