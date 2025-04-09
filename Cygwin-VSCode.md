@@ -22,6 +22,9 @@ set PATH=%PATH%;c:\cygwin64\bin
 ```
 のようにVSCodeを起動するプロセスだけc:\Cygwin64\binにPATHを通す。
 
+
+[ここから先の作業のダダ流し](https://youtu.be/Yf9Q-2_oEBk)
+
 ## ワークスペースへのtasks.jsonとlaunch.jsonの設定
 
 ### tasks.json
