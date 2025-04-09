@@ -22,12 +22,13 @@ set PATH=%PATH%;c:\cygwin64\bin
 ```
 のようにVSCodeを起動するプロセスだけc:\Cygwin64\binにPATHを通す。
 
+## 以降の説明の作業動画
 
-[ここから先の作業のダダ流し](https://youtu.be/Yf9Q-2_oEBk)
+[![ここから先の作業のダダ流し](/eiichiromomma/CVMLAB/blob/master/img/VSCodeGDB.png)](https://youtu.be/Yf9Q-2_oEBk)
 
 ## ワークスペースへのtasks.jsonとlaunch.jsonの設定
 
-### tasks.json
+### [tasks.json](/eiichiromomma/CVMLAB/blob/master/other/tasks.json "tasks.json")
 
 ```/home/username/CP```というフォルダにゴチャっとCのソースを置く前提。
 とりあえずhelloworld.cを書く
@@ -79,7 +80,7 @@ tasks.jsonの編集画面になるので
 ```
 となる。そして保存。
 
-### launch.json
+### [launch.json](/eiichiromomma/CVMLAB/blob/master/other/launch.json "launch.json")
 
 再びhelloworld.cを選んだ状態で「実行」「構成の追加...」を選ぶ。
 上に一覧が出るので「C++(GDB/LLDB)」を選ぶ。
