@@ -14,6 +14,7 @@ setup-x86_64.exe -P gdb=9.2-1
 
 ## CygwinにPATHを通す
 
+### 方法1 正攻法
 VSCodeからgccなりgdbを使う際に```c:\cygwin64\bin```にパスが通ってないとエラーになる。とはいえシステムで定義するとロクなことにならないので都度PATHが通った状態でVSCodeを起動する。コマンドプロンプトを起動してc:\Users\usernameに居る状態で
 
 ```dos
@@ -21,6 +22,17 @@ set PATH=%PATH%;c:\cygwin64\bin
 ".\AppData\Local\Programs\Microsoft VS Code\Code.exe"
 ```
 のようにVSCodeを起動するプロセスだけc:\Cygwin64\binにPATHを通す。
+
+### 方法2 Cygwin64ターミナルからVSCodeを起動する
+
+※usernameが自分のユーザー名とする
+
+Cygwin64ターミナルを開いて
+
+```bash
+/cygdrive/c/Users/username/AppData/Local/Programs/Microsoft\ VS\ Code/Code
+```
+でVSCodeが起動する。あとは同じ
 
 ## 以降の説明の作業動画
 
