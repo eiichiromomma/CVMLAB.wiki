@@ -45,6 +45,31 @@
 
 ## launch.json
 
+### [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
+
+VSCodeの拡張機能で入れておくと，integrated terminalでscanfに対してstdinが受け付けられる
+
+```json
+{
+    // IntelliSense を使用して利用可能な属性を学べます。
+    // 既存の属性の説明をホバーして表示します。
+    // 詳細情報は次を確認してください: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "C/C++: gcc アクティブなファイルのビルド"
+        }
+    ]
+}
+```
+
+### stdinが使えない
 [miDebuggerPathやsetupCommandsがあるとコケる](https://stackoverflow.com/questions/79453726/error-unknown-option-interpreter-mi-trying-to-debug-with-lldb-on-mac)らしいので，それを削ったもの．
 
 ```json
