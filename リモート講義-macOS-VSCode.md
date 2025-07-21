@@ -69,8 +69,10 @@ VSCodeの拡張機能で入れておくと，integrated terminalでscanfに対�
 }
 ```
 
-### stdinが使えない
+### stdinが使えないので外部ターミナル
 [miDebuggerPathやsetupCommandsがあるとコケる](https://stackoverflow.com/questions/79453726/error-unknown-option-interpreter-mi-trying-to-debug-with-lldb-on-mac)らしいので，それを削ったもの．
+
+VSCode上のintegrated terminalでstdinが使えないので外部ターミナルが開くCygwinと同じ使い方
 
 ```json
 {
@@ -88,7 +90,7 @@ VSCodeの拡張機能で入れておくと，integrated terminalでscanfに対�
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
             "environment": [],
-            "externalConsole": false,
+            "externalConsole": true,
             "MIMode": "lldb",
             "preLaunchTask": "C/C++: gcc アクティブなファイルのビルド"
 
