@@ -9,4 +9,5 @@
 * [[Cygwin GNU nano]]
 * [[Cygwin Vim]]
 * [[Cygwin Vim Setup]]
-* [[Cygwin VSCode]]
+* [[Cygwin VSCode CP]] 講義「コンピュータプログラミング」向け設定
+* [[Cygwin VSCode]] 旧版
