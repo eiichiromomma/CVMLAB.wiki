@@ -1,4 +1,4 @@
-# ([[Cygwin]]) VSCode
+# ([[Cygwin]]) VSCode(旧版)
 
 VSCode+Cygwinのgcc, gdbでデバッグする方法
 
