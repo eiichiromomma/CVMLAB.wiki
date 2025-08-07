@@ -120,6 +120,25 @@ gcc HelloWorld.c -o HelloWorld
 ```
 で```Hello, world```と表示されれば成功。
 
+### 5. ロケールの確認
+
+ターミナルで
+```bash
+gcc
+```
+とだけ打ってEnterしたとき，
+```bash
+gcc: fatal error: no input files
+compilation terminated.
+```
+とエラーメッセージが英語で出てくる場合はロケールが英語になっているので(原因不明)
+
+```bash
+export LANG=ja_JP.UTF-8
+```
+と打ってから再度gccだけ打ってみる．これで都度日本語にできる．
+(起動時に上のexportを実行する方法は調べてみましょう)
+
 ## 他の作業
 
 配布される資料に従って作業する
