@@ -41,7 +41,8 @@ VSCodeの左下の歯車アイコンから"Settings"または「設定」を開�
 ```
 terminal integrated profile windows
 ```
-を貼り付ける．"Edit in settings.json"または「settings.jsonを編集」みたいな表記があるのでそれをクリックする．
+を貼り付ける．**Terminal > Integrated > Profiles: Windows**のところに
+"Edit in settings.json"または「settings.jsonを編集」みたいな表記があるのでそれをクリックする．(似たものがあるので注意)
 
 settings.jsonが開くので下にスクロールして，"Git Bash"の下に"Cygwin"があったら閉じて良い．無ければ以下を貼り付ける．最初のカンマを忘れると詰むので注意． **手打しないこと**
 
