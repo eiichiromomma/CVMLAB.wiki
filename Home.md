@@ -62,6 +62,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[JetsonTK1]] tegraのテストボード
 * [[JetsonTX2]] tegraのテストボード
 * [[Kinect]]
+* [[LLM]] 主にローカル運用
 * [[M5Stack]] 
 * [[MacOSX]]
 * [[MicroEnableIII]] CameraLink用フレームグラバーのSDKの利用
