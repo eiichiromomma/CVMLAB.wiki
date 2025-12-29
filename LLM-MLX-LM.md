@@ -61,7 +61,7 @@ Peak memory: 18.606 GB
 python -c "import mlx_lm.server as m; print(m.__file__)"
 ```
 
-で出てきたファイルを開き下記を変更する．
+で出てきたファイルを開き下記を変更する．(repetition_penalty はMoEで遊んでたときのものなのでデフォルトの1.0でもたぶん問題ない)
 
 ```diff
 --- server.py	2025-12-27 11:24:04
