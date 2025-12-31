@@ -34,3 +34,11 @@ Launchした後でWeb UIの方のSettingsで**Mac Output**もデカくする．(
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/koboldcpp03.png)
 
+## koboldcppでVLM
+
+[koboldcpp/mmproj](https://huggingface.co/koboldcpp/mmproj/tree/main)からどれかを持ってきて(例えばgemma3-4b-mmproj.gguf),同じモデル名(mmprojではないもの.例えば [itlwas/gemma-3-4b-it-Q4_K_M-GGUF](https://huggingface.co/itlwas/gemma-3-4b-it-Q4_K_M-GGUF))を用意して,モデルには前者のmmprojが無いものを指定し,mmprojには前者を指定して起動し,Web UIで画像をアップロードしてタイムラインに並んだ画像をクリックしてVision AIをEnabledにしてからプロンプトを投げるとちゃんと答えられた.
+(GUIのLauncherだとLoaded Filesに項目がある)
+
+この状態でChatBoxでgemma3をモデル認識させるとVision可能モデルとなり添付画像についてプロンプトで推論が可能
+
+ちなみに,トロいけど[デカいmmnga/Mistral-Small-3.1-24B-Instruct-2503-HF-gguf](https://huggingface.co/mmnga/Mistral-Small-3.1-24B-Instruct-2503-HF-gguf)とmmproj-mistralai_Mistral-Small-3.1-24B-Instruct-2503-f16.ggufとの組合せでもちゃんと動いた.(20GBくらい占有)
