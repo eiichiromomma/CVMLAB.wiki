@@ -18,7 +18,13 @@ rehash
 ```
 
 で入る．ついでにmlx_lm.*, mlx.*なコマンド群もインストールされるのでrehashしておく．mlx_lm.manageでローカルにキャッシュっされているモデルの管理もできる．
-オススメのモデルは[mlx-community/ABEJA-Qwen2.5-32b-Japanese-v0.1-4bit](https://huggingface.co/mlx-community/ABEJA-Qwen2.5-32b-Japanese-v0.1-4bit)だが，モデルは最初に呼び出したときにダウンロードしてくれるのでhugginfaceから何かする必要はない．
+オススメのモデルは
+
+* [mlx-community/ABEJA-Qwen2.5-32b-Japanese-v0.1-4bit](https://huggingface.co/mlx-community/ABEJA-Qwen2.5-32b-Japanese-v0.1-4bit)
+* [mlx-community/Qwen3-30B-A3B-Thinking-2507-4bit](https://huggingface.co/mlx-community/Qwen3-30B-A3B-Thinking-2507-4bit) ※Thinkingのログは英語か中国語．
+
+だが，モデルは最初に呼び出したときにダウンロードしてくれるのでhugginfaceから何かする必要はない．
+(ダウンロードの際にmacに帯域制限をかけておかないとフルパワーで帯域を使うので(Additional Tools for Xcodeを[開発者サイト](https://developer.apple.com/download/all/?q=additional)から入手して，HardwareにNetwork Link Conditioner.prefPaneがあるので，それをインストールして設定する．)
 
 mlx-mlを選んだ理由としては```--kv-bits 4```でのKVキャッシュ量子化(4bit)がある．再現性に拘らないならこのお陰でメモリの消費が抑えられる．
 
