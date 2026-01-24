@@ -26,7 +26,7 @@ uv python install 3.13
 dir | uvx terminaltexteffects matrix
 ```
 
-を実行したら下記のように映画Matrixふうの画面になったら動作確認完了．Ctrl+Cで停止．
+を実行して下記のように映画Matrixふうの画面になったら動作確認完了．Ctrl+Cで停止．
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/uvx_demo.gif)
 
