@@ -6,4 +6,5 @@ Ryzen AI 7 350 (64GB) とか Mac mini (M4 32GB)とかでのローカル運用
 * [[FastFlowLMとOpenWebUI|LLM FastFlowLMとOpenWebUI]] Ryzen AIのNPUで調査検索エンジン
 * [[koboldcpp|LLM koboldcpp]] Ryzen AI 7 350でのVulkan運用
 * [[MLX-LM|LLM MLX-LM]] Macでの運用
+* [[MLX RAG|LLM MLX RAG]] MacでローカルRAG
 * [[MLX-VLM|LLM MLX-VLM]] MacでVLM
