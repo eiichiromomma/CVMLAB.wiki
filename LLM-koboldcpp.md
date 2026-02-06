@@ -22,7 +22,9 @@ Ryzen AIを直ぐにmROCで使えるかというと最上位機種しか対応�
 
 koboldcppはnocudaのを実行する．コマンド起動も可だが，設定ファイルを保存しておいてLauncher起動が気楽．
 
-**Use Vulkan** と **Use FlashAttention**
+**Use Vulkan** と **Use FlashAttention** と **GPU Layers**
+
+原因不明だが-1で37/37Layersみたいな表記でなく No Offloadみたいな表記だったら99と入れとく．
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/koboldcpp01.png)
 
@@ -30,7 +32,7 @@ koboldcppはnocudaのを実行する．コマンド起動も可だが，設定�
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/koboldcpp02.png)
 
-Launchした後でWeb UIの方のSettingsで**Mac Output**もデカくする．(出力が途中で切れる)
+Launchした後でWeb UIの方のSettingsで**Max Output**もデカくする．(出力が途中で切れる)
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/koboldcpp03.png)
 
