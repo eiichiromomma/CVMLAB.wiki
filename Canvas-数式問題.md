@@ -10,15 +10,16 @@ Quiz (小テスト)の種類の中に数式問題があり，事前に数式で�
 
 あたりが特徴で
 
-* ヘルパー**関数**なのに $e$ だけ()なしで適用される(eという変数を定義していると変数は無視されて2.718...が漏れ無く代入される)
-* 1問題1解答のため，連鎖式に解答させる問題は出題できない
-* 複素数には未対応。[複数選択でやってはという応答](https://community.canvaslms.com/t5/Canvas-Question-Forum/Does-Canvas-support-complex-numbers-for-numerical-questions/m-p/400025), [○○なら1，××なら-1みたいな解答指示にしたらという提案](https://community.canvaslms.com/t5/Canvas-Question-Forum/imaginary-Numbers-generated-numbers-will-multiple-choice/m-p/597773), [要望(2023年)](https://community.canvaslms.com/t5/New-Quizzes-Discussion/New-Quizzes-Formula-questions-randomize-variables-needs-more/m-p/552035)
-* 一旦入力した数式は編集不可で消すしかない
-* 数式の順番入れ替えはできないので序盤の計算を修正するにはその下全て入力し直しになる
-* 日本語訳がプア(英語表示がオススメ)
-* 状態変更に対する応答がプアで謎エラーが起きるときがある(Webサービスなので仕方ないが)
+* [新・旧]ヘルパー**関数**なのに $e$ だけ()なしで適用される(eという変数を定義していると変数は無視されて2.718...が漏れ無く代入される)
+* [新・旧]1問題1解答のため，連鎖式に解答させる問題は出題できない
+* [新・旧]複素数には未対応。[複数選択でやってはという応答](https://community.canvaslms.com/t5/Canvas-Question-Forum/Does-Canvas-support-complex-numbers-for-numerical-questions/m-p/400025), [○○なら1，××なら-1みたいな解答指示にしたらという提案](https://community.canvaslms.com/t5/Canvas-Question-Forum/imaginary-Numbers-generated-numbers-will-multiple-choice/m-p/597773), [要望(2023年)](https://community.canvaslms.com/t5/New-Quizzes-Discussion/New-Quizzes-Formula-questions-randomize-variables-needs-more/m-p/552035)
+* [旧]一旦入力した数式は編集不可で消すしかない
+* [旧]数式の順番入れ替えはできないので序盤の計算を修正するにはその下全て入力し直しになる
+* [新・旧]日本語訳がプア(英語表示がオススメ)
+* [旧]状態変更に対する応答がプアで謎エラーが起きるときがある(Webサービスなので仕方ないが)
 
 が欠点。
+
 ## 1. 新クイズ 
 
 「ビルド」で問題作成に入り，旧クイズより近代的UIで作成していく．数式問題については解答の精度が大事なので，予め推奨する有効桁数を示しておく．
