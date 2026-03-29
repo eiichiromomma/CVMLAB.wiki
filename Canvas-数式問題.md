@@ -89,6 +89,30 @@ VB=((G1+G2+G3)*(E2/R4 - I2)+G3*(I1+E1/R2))/Delta
 課題の場合は逆にチェックを外しておけば，挑戦する度に生成したテーブルから別の組み合わせを使うようになる．(上のやりかたが無効になる)
 ただし，授業内の課題もこの状態にすると，全問正解するまでのハードルが上がり収集が付かなくなる可能性が上がるので注意．
 
+### 不完全な```list```
+
+実装がポンコツ．見えないlist型は存在しているらしく，変数へのlist代入は可能だが，要素への代入や解答にはできない．
+要素または数値を返す処理になっら使える．
+list型の解答を許容してくれれば複素数も解答にできるのだが．
+
+|関数|書式|機能|動作確認できた|
+|---|---|---|---|
+|at|at(list,index)|listのindex番目(0始まり)の要素を返す|✅|
+|count|count(list)|要素数(lengthとの違い不明)||
+|first|first(list)|0番目の要素|✅|
+|last|last(list)|最後の要素|✅|
+|length|length(list)|要素数|✅|
+|max|max(list)|最大の要素|✅|
+|mean|mean(list)|要素の平均|✅|
+|median|median(list)|中央値|✅|
+|min|min(list)|最小の要素|✅|
+|range|range(list)|要素は2個でその差|✅|
+|reverse|reverse(list)|一覧を反転させるが出力は解にはできない(代入は可)|✅|
+|sort|sort(list)|並び換えのはずだが動かない||
+|sum|sum(list)|合計|✅|
+
+
+
 ## 2. 旧クイズ
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/Canvas-FormulaQuiz01.png)
