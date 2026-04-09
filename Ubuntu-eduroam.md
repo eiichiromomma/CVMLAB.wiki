@@ -10,4 +10,4 @@ eduroamをUbuntu 22.04に入れたときの手順
 4. ターミナルを開き```cd Downloads```で```python3 eduroam-linux-ナントカカントカ.py```を実行(ナントカカントカはTabで補完できる)
 5. 確認のダイアログが開き，次にIDとPasswordを入れろと言ってくるので，IDはメールアドレス，パスワードはその組織の自分のパスワードを入れる
 
-で，勝手に繋がる．証明書は```~/.config/cat_installer/pa.pem```に保存される
+で，勝手に繋がる．証明書は```~/.config/cat_installer/ca.pem```に保存される
