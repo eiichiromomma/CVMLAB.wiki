@@ -2,7 +2,11 @@
 
 Debian系Linuxの更新の遅さをカバーしたディストリ。長期サポートも確約されているので期待できる。
 
-## Ubuntu 6.06 以降のバージョンについての話
+## Ubuntu 比較的最近のもの(22.04あたり)
+
+* [[Ubuntu eduroam]] eduroamに接続
+
+## Ubuntu 旧情報
 * [[Ubuntu Bluetooth]]
 * [[Ubuntu BootRepair]]
 * [[Ubuntu BusyBox]]
