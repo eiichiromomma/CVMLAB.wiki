@@ -41,6 +41,7 @@ RSSリーダで更新をチェックする場合は[ATOM Feed](https://github.co
 * [[PyPDF2]] PythonでPDFのメタデータを使う
 * [[R]] 統計処理言語のSのクローン。これだけで何でも出来る。
 * [[Ruby]] オブジェクト指向スクリプト言語Ruby
+* [[Schemdraw]] プログラミングというかスクリプトで回路図の記述
 * [[Scilab]] MATLABクローン
 * [[Shogun]] 様々な言語に対応した機械学習ツール
 * [[SVM]] 優れた分類器のSupport Vector Machineについて
