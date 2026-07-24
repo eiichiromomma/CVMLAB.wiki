@@ -29,6 +29,13 @@ wget https://github.com/eiichiromomma/CVMLAB/raw/master/other/launch.json -O .vs
 ```
 
 これでデバッグも可能になる．
+もし上手く行かなかったらこっちを試す
+
+```bash
+cd
+wget https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/other/tasks.json -O .vscode/tasks.json
+wget https://raw.githubusercontent.com/eiichiromomma/CVMLAB/master/other/launch.json -O .vscode/launch.json
+```
 
 ## 2. VSCodeの設定
 
