@@ -52,6 +52,12 @@ VSCodeでgdbを使う場合にブレークポイントが無視されるとい�
 setup-x86_64.exe -P autoconf,automake,base-cygwin,base-files,bash,binutils,bison,bzip2,ca-certificates,cgdb,clang,cmake,coreutils,cppcheck,cppunit,ctags,curl,cygrunsrv,cygutils,cygwin,cygwin-devel,dash,diffutils,eigen3,emacs,file,findutils,flex,gawk,gcc-core,gcc-fortran,gcc-g++,gdb=9.2-1,geany,gettext,ghostscript,git,grep,groff,gzip,hdf5,ImageMagick,lapack,less,lua,m4,make,man-db,mintty,nano,openssh,openssl,p7zip,patch,perl,pkg-config,python3,python3-devel,python3-pip,python3-numpy,rsync,ruby,sed,tar,unzip,util-linux,vim,wget,which,xz,zip
 ```
 
+※X Window Systemも入れたい場合は
+
+```
+setup-x86_64.exe -P autoconf,automake,base-cygwin,base-files,bash,binutils,bison,bzip2,ca-certificates,cgdb,clang,cmake,coreutils,cppcheck,cppunit,ctags,curl,cygrunsrv,cygutils,cygwin,cygwin-devel,dash,diffutils,eigen3,emacs,file,findutils,flex,gawk,gcc-core,gcc-fortran,gcc-g++,gdb=9.2-1,geany,gettext,ghostscript,git,grep,groff,gzip,hdf5,ImageMagick,lapack,less,lua,m4,make,man-db,mintty,nano,openssh,openssl,p7zip,patch,perl,pkg-config,python3,python3-devel,python3-pip,python3-numpy,rsync,ruby,sed,tar,unzip,util-linux,vim,wget,which,xz,zip,xorg-server,xinit,xterm,xlaunch,noto-japanese-fonts,lxterminal
+```
+
 コマンドプロンプトは右クリックだけで貼り付けになる(こともある)。
 
 ![](https://github.com/eiichiromomma/CVMLAB/blob/master/img/cygwin04.PNG)
